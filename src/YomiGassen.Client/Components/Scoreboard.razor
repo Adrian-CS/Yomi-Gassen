@@ -1,0 +1,21 @@
+@inject GameClient Game
+
+<ol class="scoreboard">
+    @foreach (var player in Players.OrderByDescending(p => p.Score))
+    {
+        var solve = Solves.FirstOrDefault(s => s.PlayerId == player.Id);
+        <li @key="player.Id" class="@(player.Id == Game.PlayerId ? "me" : "") @(player.IsConnected ? "" : "off")">
+            <span class="name">@player.Name</span>
+            <span class="gain">@(solve is null ? "" : $"+{solve.Points}")</span>
+            <span class="score">@player.Score</span>
+        </li>
+    }
+</ol>
+
+@code {
+    [Parameter, EditorRequired]
+    public required IReadOnlyList<PlayerView> Players { get; set; }
+
+    [Parameter]
+    public IReadOnlyList<SolveView> Solves { get; set; } = [];
+}

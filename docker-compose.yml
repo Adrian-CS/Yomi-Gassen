@@ -1,0 +1,55 @@
+# Juego completo en http://localhost:8080 con la muestra de palabras de data/.
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: yomi
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      # Por TCP: durante la inicialización, PostgreSQL solo atiende el socket local.
+      test: pg_isready -h 127.0.0.1 -U postgres -d yomi
+      interval: 2s
+      retries: 30
+
+  importer:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: importer
+    command: --sample data/words-sample.jsonl
+    environment:
+      YOMI_DB: Host=postgres;Username=postgres;Password=postgres;Database=yomi
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  server:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: server
+    environment:
+      ConnectionStrings__Yomi: Host=postgres;Username=postgres;Password=postgres;Database=yomi
+      BehindProxy: "true"
+      # Sin clave propia se genera una en cada arranque y los invitados estrenan identidad.
+      Auth__SigningKey: ${YOMI_SIGNING_KEY:-}
+    depends_on:
+      importer:
+        condition: service_completed_successfully
+
+  client:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: client
+    ports:
+      - "8080:80"
+    depends_on:
+      - server
+
+volumes:
+  postgres:

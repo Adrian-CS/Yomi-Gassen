@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Tagline" xml:space="preserve"><value>Lee el kanji antes que nadie</value></data>
+  <data name="YourName" xml:space="preserve"><value>Tu nombre</value></data>
+  <data name="CreateRoom" xml:space="preserve"><value>Crear sala</value></data>
+  <data name="JoinRoom" xml:space="preserve"><value>Entrar en la sala</value></data>
+  <data name="RoomCode" xml:space="preserve"><value>Código de sala</value></data>
+  <data name="HaveCode" xml:space="preserve"><value>¿Tienes un código?</value></data>
+  <data name="Language" xml:space="preserve"><value>Idioma</value></data>
+  <data name="Connecting" xml:space="preserve"><value>Conectando…</value></data>
+  <data name="Reconnecting" xml:space="preserve"><value>Conexión perdida. Reconectando…</value></data>
+  <data name="ConnectionLost" xml:space="preserve"><value>No hay conexión con el servidor.</value></data>
+  <data name="Retry" xml:space="preserve"><value>Reintentar</value></data>
+  <data name="BackHome" xml:space="preserve"><value>Volver al inicio</value></data>
+  <data name="RoomClosed" xml:space="preserve"><value>La sala se ha cerrado.</value></data>
+  <data name="Replaced" xml:space="preserve"><value>Has abierto esta sala en otra pestaña. Sigue jugando allí.</value></data>
+  <data name="PageNotFound" xml:space="preserve"><value>Aquí no hay nada.</value></data>
+  <data name="Players" xml:space="preserve"><value>Jugadores</value></data>
+  <data name="Host" xml:space="preserve"><value>anfitrión</value></data>
+  <data name="You" xml:space="preserve"><value>tú</value></data>
+  <data name="Ready" xml:space="preserve"><value>Listo</value></data>
+  <data name="NotReady" xml:space="preserve"><value>Esperando</value></data>
+  <data name="Disconnected" xml:space="preserve"><value>Desconectado</value></data>
+  <data name="ImReady" xml:space="preserve"><value>Estoy listo</value></data>
+  <data name="CancelReady" xml:space="preserve"><value>Ya no estoy listo</value></data>
+  <data name="Start" xml:space="preserve"><value>Empezar</value></data>
+  <data name="NeedPlayers" xml:space="preserve"><value>Hace falta al menos otro jugador o un bot.</value></data>
+  <data name="WaitingReady" xml:space="preserve"><value>Falta que todos estén listos.</value></data>
+  <data name="WaitingHost" xml:space="preserve"><value>El anfitrión empezará la partida.</value></data>
+  <data name="CopyLink" xml:space="preserve"><value>Copiar enlace</value></data>
+  <data name="Copied" xml:space="preserve"><value>Enlace copiado</value></data>
+  <data name="AddBot" xml:space="preserve"><value>Añadir bot</value></data>
+  <data name="RemoveBot" xml:space="preserve"><value>Quitar a {0}</value></data>
+  <data name="Bot_Beginner" xml:space="preserve"><value>Principiante</value></data>
+  <data name="Bot_Medium" xml:space="preserve"><value>Medio</value></data>
+  <data name="Bot_Expert" xml:space="preserve"><value>Experto</value></data>
+  <data name="Settings" xml:space="preserve"><value>Ajustes</value></data>
+  <data name="Rounds" xml:space="preserve"><value>Rondas</value></data>
+  <data name="SecondsPerRound" xml:space="preserve"><value>Segundos por ronda</value></data>
+  <data name="MinLevel" xml:space="preserve"><value>Nivel mínimo</value></data>
+  <data name="MaxLevel" xml:space="preserve"><value>Nivel máximo</value></data>
+  <data name="GetReady" xml:space="preserve"><value>Prepárate</value></data>
+  <data name="RoundOf" xml:space="preserve"><value>Ronda {0} de {1}</value></data>
+  <data name="Level" xml:space="preserve"><value>Nivel {0}</value></data>
+  <data name="HardBonus" xml:space="preserve"><value>puntos ×1,5</value></data>
+  <data name="TypeReading" xml:space="preserve"><value>Escribe la lectura en rōmaji</value></data>
+  <data name="Submit" xml:space="preserve"><value>Enviar</value></data>
+  <data name="UseFlick" xml:space="preserve"><value>Usar teclado flick</value></data>
+  <data name="UseRomaji" xml:space="preserve"><value>Usar rōmaji</value></data>
+  <data name="Wrong" xml:space="preserve"><value>No es esa. Prueba otra vez.</value></data>
+  <data name="Solved" xml:space="preserve"><value>¡Acertaste! {0}.º en responder, +{1} puntos</value></data>
+  <data name="NobodySolved" xml:space="preserve"><value>Nadie acertó esta vez.</value></data>
+  <data name="Points" xml:space="preserve"><value>{0} puntos</value></data>
+  <data name="FinalResults" xml:space="preserve"><value>Resultado final</value></data>
+  <data name="Winner" xml:space="preserve"><value>Gana {0}</value></data>
+  <data name="Tie" xml:space="preserve"><value>Empate en cabeza</value></data>
+  <data name="Rematch" xml:space="preserve"><value>Revancha</value></data>
+  <data name="WaitingRematch" xml:space="preserve"><value>El anfitrión puede pedir la revancha.</value></data>
+  <data name="LeaveRoom" xml:space="preserve"><value>Salir de la sala</value></data>
+  <data name="Delete" xml:space="preserve"><value>Borrar</value></data>
+  <data name="Credits" xml:space="preserve"><value>Palabras de JMdict y KANJIDIC2, del</value></data>
+  <data name="Error_WrongState" xml:space="preserve"><value>La partida ya ha empezado.</value></data>
+  <data name="Error_NotHost" xml:space="preserve"><value>Solo puede hacerlo el anfitrión.</value></data>
+  <data name="Error_UnknownPlayer" xml:space="preserve"><value>Ese jugador ya no está en la sala.</value></data>
+  <data name="Error_AlreadyJoined" xml:space="preserve"><value>Ya estás en esta sala.</value></data>
+  <data name="Error_RoomFull" xml:space="preserve"><value>La sala está llena.</value></data>
+  <data name="Error_InvalidName" xml:space="preserve"><value>Escribe un nombre de 1 a 20 caracteres.</value></data>
+  <data name="Error_InvalidSettings" xml:space="preserve"><value>Esos ajustes no son válidos.</value></data>
+  <data name="Error_NotEnoughPlayers" xml:space="preserve"><value>Hace falta al menos otro jugador o un bot.</value></data>
+  <data name="Error_PlayersNotReady" xml:space="preserve"><value>Falta que todos estén listos.</value></data>
+  <data name="Error_InvalidWords" xml:space="preserve"><value>No hay palabras suficientes para esos ajustes. Amplía los niveles.</value></data>
+  <data name="Error_RoomNotFound" xml:space="preserve"><value>No existe ninguna sala con ese código.</value></data>
+  <data name="Error_ServerFull" xml:space="preserve"><value>El servidor está lleno. Prueba dentro de un rato.</value></data>
+</root>

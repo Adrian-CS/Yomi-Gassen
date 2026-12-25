@@ -1,0 +1,64 @@
+@inject IStringLocalizer<Texts> L
+@inject GameClient Game
+
+<section class="round">
+    <p class="meta">
+        @L["RoundOf", Round.Number, Room.Settings.Rounds] · @L["Level", Round.Level]
+        @if (Round.Level >= Word.HardLevel)
+        {
+            <strong>@L["HardBonus"]</strong>
+        }
+    </p>
+
+    <div class="karuta" lang="ja">
+        <span class="word" style="--chars:@Round.Surface.Length">@Round.Surface</span>
+        @if (Result is not null)
+        {
+            <span class="reading">@string.Join("・", Result.Readings)</span>
+        }
+    </div>
+
+    @if (Result is null)
+    {
+        @* Las claves de componentes hermanos no se pueden repetir. *@
+        <TimeBar @key="(nameof(TimeBar), Round.RoundId)" DeadlineMs="Round.DeadlineMs" TotalSeconds="Room.Settings.SecondsPerRound" />
+        @if (MySolve is { } solve)
+        {
+            <p class="solved" role="status">@L["Solved", solve.Order, solve.Points]</p>
+        }
+        else
+        {
+            <AnswerInput @key="(nameof(AnswerInput), Round.RoundId)" Flick="Flick" FlickChanged="FlickChanged"
+                         Submit="answer => Game.SubmitAnswerAsync(Round.RoundId, answer)" />
+        }
+    }
+    else
+    {
+        <div class="result" role="status">
+            <p lang="en">@Result.MeaningEn</p>
+            @if (Game.State.Solves.Count == 0)
+            {
+                <p>@L["NobodySolved"]</p>
+            }
+        </div>
+    }
+
+    <Scoreboard Players="Room.Players" Solves="Game.State.Solves" />
+</section>
+
+@code {
+    [Parameter, EditorRequired]
+    public required RoomView Room { get; set; }
+
+    [Parameter, EditorRequired]
+    public required RoundView Round { get; set; }
+
+    [Parameter]
+    public bool Flick { get; set; }
+
+    [Parameter]
+    public EventCallback<bool> FlickChanged { get; set; }
+
+    private RoundResult? Result => Game.State.Result;
+    private SolveView? MySolve => Game.State.Solves.FirstOrDefault(s => s.PlayerId == Game.PlayerId);
+}

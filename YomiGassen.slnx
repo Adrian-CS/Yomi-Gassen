@@ -1,10 +1,14 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/YomiGassen.Client/YomiGassen.Client.csproj" />
+    <Project Path="src/YomiGassen.Contracts/YomiGassen.Contracts.csproj" />
     <Project Path="src/YomiGassen.Core/YomiGassen.Core.csproj" />
     <Project Path="src/YomiGassen.Importer/YomiGassen.Importer.csproj" />
     <Project Path="src/YomiGassen.Infrastructure/YomiGassen.Infrastructure.csproj" />
+    <Project Path="src/YomiGassen.Server/YomiGassen.Server.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/YomiGassen.Client.Tests/YomiGassen.Client.Tests.csproj" />
     <Project Path="tests/YomiGassen.Core.Tests/YomiGassen.Core.Tests.csproj" />
     <Project Path="tests/YomiGassen.Integration.Tests/YomiGassen.Integration.Tests.csproj" />
   </Folder>

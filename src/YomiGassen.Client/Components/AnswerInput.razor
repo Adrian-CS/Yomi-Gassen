@@ -1,0 +1,108 @@
+@inject IStringLocalizer<Texts> L
+
+<form class="answer" @onsubmit="Send">
+    @* La clave cambia con cada fallo para que la animación vuelva a empezar. *@
+    <output @key="_misses" class="kana @(_wrong ? "wrong" : "")" lang="ja">@Kana</output>
+
+    @if (Flick)
+    {
+        <FlickKeyboard OnKana="k => Edit(_flickText + k)" OnModifier="() => Edit(FlickKeys.ApplyModifier(_flickText))"
+                       OnBackspace="() => Edit(_flickText.Length > 0 ? _flickText[..^1] : _flickText)" OnEnter="Send"
+                       OnRomaji="() => FlickChanged.InvokeAsync(false)" />
+    }
+    else
+    {
+        <div class="row">
+            <input @ref="_input" value="@_romaji" @oninput="OnInput" aria-label="@L["TypeReading"]" placeholder="@L["TypeReading"]"
+                   maxlength="@AnswerValidator.MaxAnswerLength" autocomplete="off" autocorrect="off" autocapitalize="none"
+                   spellcheck="false" enterkeyhint="send" />
+            <button class="primary">@L["Submit"]</button>
+        </div>
+    }
+
+    <p class="hint" role="status">@(_wrong ? L["Wrong"].Value : "")</p>
+    @if (!Flick)
+    {
+        <button type="button" class="link" @onclick="() => FlickChanged.InvokeAsync(true)">@L["UseFlick"]</button>
+    }
+</form>
+
+@code {
+    private ElementReference _input;
+    private string _romaji = "";
+    private string _flickText = "";
+    private bool _wrong;
+    private bool _sending;
+    private int _misses;
+    private bool _focusPending = true;
+
+    [Parameter]
+    public bool Flick { get; set; }
+
+    [Parameter]
+    public EventCallback<bool> FlickChanged { get; set; }
+
+    [Parameter, EditorRequired]
+    public required Func<string, Task<AnswerOutcome>> Submit { get; set; }
+
+    private string Kana => Flick
+        ? _flickText
+        : RomajiConverter.ToHiragana(AnswerValidator.KatakanaToHiragana(_romaji), isFinal: false);
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (Flick)
+        {
+            _focusPending = true;
+        }
+        else if (_focusPending)
+        {
+            _focusPending = false;
+            await _input.FocusAsync();
+        }
+    }
+
+    private void OnInput(ChangeEventArgs e)
+    {
+        _romaji = (string?)e.Value ?? "";
+        _wrong = false;
+    }
+
+    private void Edit(string text)
+    {
+        if (text.Length <= AnswerValidator.MaxAnswerLength)
+        {
+            _flickText = text;
+            _wrong = false;
+        }
+    }
+
+    private async Task Send()
+    {
+        var answer = Flick ? _flickText : _romaji;
+        if (_sending || string.IsNullOrWhiteSpace(answer))
+        {
+            return;
+        }
+
+        _sending = true;
+        try
+        {
+            if (await Submit(answer) == AnswerOutcome.Wrong)
+            {
+                _wrong = true;
+                _misses++;
+                _romaji = "";
+                _flickText = "";
+            }
+        }
+        catch (Exception)
+        {
+            // Conexión caída: la página ya lo avisa y el texto se conserva para reintentar.
+        }
+        finally
+        {
+            _sending = false;
+        }
+    }
+}

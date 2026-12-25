@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Tagline" xml:space="preserve"><value>だれよりも早く漢字を読め</value></data>
+  <data name="YourName" xml:space="preserve"><value>名前</value></data>
+  <data name="CreateRoom" xml:space="preserve"><value>部屋を作る</value></data>
+  <data name="JoinRoom" xml:space="preserve"><value>部屋に入る</value></data>
+  <data name="RoomCode" xml:space="preserve"><value>部屋コード</value></data>
+  <data name="HaveCode" xml:space="preserve"><value>コードをお持ちの方</value></data>
+  <data name="Language" xml:space="preserve"><value>言語</value></data>
+  <data name="Connecting" xml:space="preserve"><value>接続中…</value></data>
+  <data name="Reconnecting" xml:space="preserve"><value>接続が切れました。再接続中…</value></data>
+  <data name="ConnectionLost" xml:space="preserve"><value>サーバーに接続できません。</value></data>
+  <data name="Retry" xml:space="preserve"><value>再試行</value></data>
+  <data name="BackHome" xml:space="preserve"><value>トップへ戻る</value></data>
+  <data name="RoomClosed" xml:space="preserve"><value>部屋は閉じられました。</value></data>
+  <data name="Replaced" xml:space="preserve"><value>別のタブでこの部屋を開きました。そちらで続けてください。</value></data>
+  <data name="PageNotFound" xml:space="preserve"><value>ページが見つかりません。</value></data>
+  <data name="Players" xml:space="preserve"><value>プレイヤー</value></data>
+  <data name="Host" xml:space="preserve"><value>ホスト</value></data>
+  <data name="You" xml:space="preserve"><value>あなた</value></data>
+  <data name="Ready" xml:space="preserve"><value>準備OK</value></data>
+  <data name="NotReady" xml:space="preserve"><value>待機中</value></data>
+  <data name="Disconnected" xml:space="preserve"><value>切断中</value></data>
+  <data name="ImReady" xml:space="preserve"><value>準備OK</value></data>
+  <data name="CancelReady" xml:space="preserve"><value>準備を取り消す</value></data>
+  <data name="Start" xml:space="preserve"><value>スタート</value></data>
+  <data name="NeedPlayers" xml:space="preserve"><value>ほかのプレイヤーかボットが1人以上必要です。</value></data>
+  <data name="WaitingReady" xml:space="preserve"><value>全員の準備を待っています。</value></data>
+  <data name="WaitingHost" xml:space="preserve"><value>ホストが対戦を始めます。</value></data>
+  <data name="CopyLink" xml:space="preserve"><value>リンクをコピー</value></data>
+  <data name="Copied" xml:space="preserve"><value>コピーしました</value></data>
+  <data name="AddBot" xml:space="preserve"><value>ボットを追加</value></data>
+  <data name="RemoveBot" xml:space="preserve"><value>{0}を外す</value></data>
+  <data name="Bot_Beginner" xml:space="preserve"><value>初級</value></data>
+  <data name="Bot_Medium" xml:space="preserve"><value>中級</value></data>
+  <data name="Bot_Expert" xml:space="preserve"><value>上級</value></data>
+  <data name="Settings" xml:space="preserve"><value>設定</value></data>
+  <data name="Rounds" xml:space="preserve"><value>ラウンド数</value></data>
+  <data name="SecondsPerRound" xml:space="preserve"><value>制限時間(秒)</value></data>
+  <data name="MinLevel" xml:space="preserve"><value>最低レベル</value></data>
+  <data name="MaxLevel" xml:space="preserve"><value>最高レベル</value></data>
+  <data name="GetReady" xml:space="preserve"><value>まもなく開始</value></data>
+  <data name="RoundOf" xml:space="preserve"><value>第{0}問 / 全{1}問</value></data>
+  <data name="Level" xml:space="preserve"><value>レベル{0}</value></data>
+  <data name="HardBonus" xml:space="preserve"><value>得点1.5倍</value></data>
+  <data name="TypeReading" xml:space="preserve"><value>読みをローマ字で入力</value></data>
+  <data name="Submit" xml:space="preserve"><value>送信</value></data>
+  <data name="UseFlick" xml:space="preserve"><value>フリック入力にする</value></data>
+  <data name="UseRomaji" xml:space="preserve"><value>ローマ字入力にする</value></data>
+  <data name="Wrong" xml:space="preserve"><value>ちがいます。もう一度!</value></data>
+  <data name="Solved" xml:space="preserve"><value>正解!{0}番目 +{1}点</value></data>
+  <data name="NobodySolved" xml:space="preserve"><value>正解者なし</value></data>
+  <data name="Points" xml:space="preserve"><value>{0}点</value></data>
+  <data name="FinalResults" xml:space="preserve"><value>最終結果</value></data>
+  <data name="Winner" xml:space="preserve"><value>{0}の勝ち</value></data>
+  <data name="Tie" xml:space="preserve"><value>同点首位</value></data>
+  <data name="Rematch" xml:space="preserve"><value>もう一戦</value></data>
+  <data name="WaitingRematch" xml:space="preserve"><value>ホストが再戦を始められます。</value></data>
+  <data name="LeaveRoom" xml:space="preserve"><value>部屋を出る</value></data>
+  <data name="Delete" xml:space="preserve"><value>削除</value></data>
+  <data name="Credits" xml:space="preserve"><value>単語データ: JMdict・KANJIDIC2 ©</value></data>
+  <data name="Error_WrongState" xml:space="preserve"><value>対戦はもう始まっています。</value></data>
+  <data name="Error_NotHost" xml:space="preserve"><value>ホストだけが操作できます。</value></data>
+  <data name="Error_UnknownPlayer" xml:space="preserve"><value>そのプレイヤーは部屋にいません。</value></data>
+  <data name="Error_AlreadyJoined" xml:space="preserve"><value>すでに入室しています。</value></data>
+  <data name="Error_RoomFull" xml:space="preserve"><value>満室です。</value></data>
+  <data name="Error_InvalidName" xml:space="preserve"><value>名前は1〜20文字で入力してください。</value></data>
+  <data name="Error_InvalidSettings" xml:space="preserve"><value>設定が正しくありません。</value></data>
+  <data name="Error_NotEnoughPlayers" xml:space="preserve"><value>ほかのプレイヤーかボットが1人以上必要です。</value></data>
+  <data name="Error_PlayersNotReady" xml:space="preserve"><value>まだ準備できていない人がいます。</value></data>
+  <data name="Error_InvalidWords" xml:space="preserve"><value>この設定では単語が足りません。レベルの範囲を広げてください。</value></data>
+  <data name="Error_RoomNotFound" xml:space="preserve"><value>そのコードの部屋はありません。</value></data>
+  <data name="Error_ServerFull" xml:space="preserve"><value>サーバーが満員です。しばらくしてからお試しください。</value></data>
+</root>

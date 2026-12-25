@@ -9,6 +9,14 @@ public sealed record ImportResult(int Inserted, int Updated, int Deleted, int Un
 /// <summary>Sincroniza una categoría de words con COPY sobre una tabla temporal y un upsert.</summary>
 public static class WordImportStore
 {
+    /// <summary>¿Hay ya palabras de esa categoría? Aplica antes las migraciones pendientes.</summary>
+    public static async Task<bool> HasWordsAsync(string connectionString, string category, CancellationToken ct = default)
+    {
+        await using var db = YomiDbContext.Create(connectionString);
+        await db.Database.MigrateAsync(ct);
+        return await db.Words.AnyAsync(w => w.Category == category, ct);
+    }
+
     public static async Task<ImportResult> SyncAsync(
         string connectionString, string category, IReadOnlyCollection<WordRow> words, CancellationToken ct = default)
     {

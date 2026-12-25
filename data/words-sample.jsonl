@@ -1,0 +1,900 @@
+{"Id":1000220,"Surface":"明白","Readings":["めいはく","あからさま"],"MeaningEn":"obvious; clear; plain","Level":1,"Frequency":10}
+{"Id":1156410,"Surface":"意外","Readings":["いがい"],"MeaningEn":"unexpected; surprising; unanticipated","Level":1,"Frequency":4}
+{"Id":1161310,"Surface":"一回","Readings":["いっかい"],"MeaningEn":"once; one time; one round","Level":1,"Frequency":3}
+{"Id":1163770,"Surface":"一人前","Readings":["いちにんまえ","ひとりまえ"],"MeaningEn":"one portion; one serving; one person","Level":1,"Frequency":16}
+{"Id":1165970,"Surface":"一番","Readings":["いちばん","ひとつがい"],"MeaningEn":"number one; first; first place","Level":1,"Frequency":1}
+{"Id":1169940,"Surface":"飲食","Readings":["いんしょく"],"MeaningEn":"food and drink; eating and drinking","Level":1,"Frequency":6}
+{"Id":1175620,"Surface":"円安","Readings":["えんやす"],"MeaningEn":"depreciation of the yen; weak yen","Level":1,"Frequency":7}
+{"Id":1182680,"Surface":"屋外","Readings":["おくがい","やど"],"MeaningEn":"outdoors; outside","Level":1,"Frequency":12}
+{"Id":1185050,"Surface":"下山","Readings":["げざん","げさん"],"MeaningEn":"descending a mountain; descent","Level":1,"Frequency":19}
+{"Id":1188410,"Surface":"何と","Readings":["なんと"],"MeaningEn":"what; how","Level":1,"Frequency":9}
+{"Id":1191940,"Surface":"家元","Readings":["いえもと"],"MeaningEn":"head of a school (of music, dance); head family of a school","Level":1,"Frequency":19}
+{"Id":1193760,"Surface":"火花","Readings":["ひばな"],"MeaningEn":"spark","Level":1,"Frequency":17}
+{"Id":1198230,"Surface":"会員","Readings":["かいいん"],"MeaningEn":"member; the membership","Level":1,"Frequency":1}
+{"Id":1199510,"Surface":"回数","Readings":["かいすう"],"MeaningEn":"number of times; frequency; count","Level":1,"Frequency":5}
+{"Id":1202680,"Surface":"開港","Readings":["かいこう"],"MeaningEn":"opening a port (seaport, airport, etc.); starting operations at a port","Level":1,"Frequency":12}
+{"Id":1203760,"Surface":"外車","Readings":["がいしゃ"],"MeaningEn":"foreign car; imported car","Level":1,"Frequency":20}
+{"Id":1206730,"Surface":"学校","Readings":["がっこう"],"MeaningEn":"school","Level":1,"Frequency":1}
+{"Id":1208370,"Surface":"活動家","Readings":["かつどうか"],"MeaningEn":"activist","Level":1,"Frequency":9}
+{"Id":1216240,"Surface":"館長","Readings":["かんちょう"],"MeaningEn":"superintendent; director; curator","Level":1,"Frequency":9}
+{"Id":1221330,"Surface":"帰国","Readings":["きこく"],"MeaningEn":"return to one's country","Level":1,"Frequency":3}
+{"Id":1223940,"Surface":"起用","Readings":["きよう"],"MeaningEn":"appointment (to a position, job, etc.); being used for a role; promotion","Level":1,"Frequency":8}
+{"Id":1229880,"Surface":"球","Readings":["きゅう","まり","たま"],"MeaningEn":"sphere; globe; ball","Level":1,"Frequency":4}
+{"Id":1236530,"Surface":"強風","Readings":["きょうふう"],"MeaningEn":"strong wind; high wind; moderate gale","Level":1,"Frequency":10}
+{"Id":1240650,"Surface":"玉虫色","Readings":["たまむしいろ"],"MeaningEn":"iridescent colour","Level":1,"Frequency":19}
+{"Id":1244190,"Surface":"区長","Readings":["くちょう"],"MeaningEn":"head of a ward; mayor of a ward; chief administrator of a ward","Level":1,"Frequency":8}
+{"Id":1249370,"Surface":"係長","Readings":["かかりちょう"],"MeaningEn":"subsection head; assistant manager; chief clerk","Level":1,"Frequency":11}
+{"Id":1255060,"Surface":"血","Readings":["ち"],"MeaningEn":"blood","Level":1,"Frequency":3}
+{"Id":1259550,"Surface":"見合い","Readings":["みあい"],"MeaningEn":"(formal) meeting with a view to marriage; interview with a prospective spouse","Level":1,"Frequency":18}
+{"Id":1260110,"Surface":"見本市","Readings":["みほんいち"],"MeaningEn":"trade fair","Level":1,"Frequency":17}
+{"Id":1262210,"Surface":"原動力","Readings":["げんどうりょく"],"MeaningEn":"motive power; driving force","Level":1,"Frequency":9}
+{"Id":1265540,"Surface":"古書","Readings":["こしょ"],"MeaningEn":"old book; rare book; classic","Level":1,"Frequency":12}
+{"Id":1269620,"Surface":"後見","Readings":["こうけん"],"MeaningEn":"guardianship; guardian","Level":1,"Frequency":21}
+{"Id":1272500,"Surface":"交番","Readings":["こうばん"],"MeaningEn":"police box; koban; small neighborhood police station","Level":1,"Frequency":18}
+{"Id":1274100,"Surface":"公人","Readings":["こうじん"],"MeaningEn":"public character","Level":1,"Frequency":23}
+{"Id":1277250,"Surface":"向上","Readings":["こうじょう"],"MeaningEn":"elevation; rise; improvement","Level":1,"Frequency":3}
+{"Id":1279620,"Surface":"校門","Readings":["こうもん"],"MeaningEn":"school gate","Level":1,"Frequency":20}
+{"Id":1283220,"Surface":"高まる","Readings":["たかまる"],"MeaningEn":"to rise; to swell; to intensify","Level":1,"Frequency":8}
+{"Id":1284480,"Surface":"合わせる","Readings":["あわせる"],"MeaningEn":"to match (rhythm, actions, clothes, etc.); to do in line with; to adapt to","Level":1,"Frequency":8}
+{"Id":1286370,"Surface":"国語","Readings":["こくご"],"MeaningEn":"national language","Level":1,"Frequency":8}
+{"Id":1288850,"Surface":"今","Readings":["いま","こん"],"MeaningEn":"now; the present time; just now","Level":1,"Frequency":7}
+{"Id":1290900,"Surface":"左手","Readings":["ひだりて","ゆんで"],"MeaningEn":"left hand","Level":1,"Frequency":10}
+{"Id":1297510,"Surface":"作家","Readings":["さっか"],"MeaningEn":"author; writer; novelist","Level":1,"Frequency":2}
+{"Id":1302810,"Surface":"山間","Readings":["さんかん","やまあい"],"MeaningEn":"among the mountains","Level":1,"Frequency":12}
+{"Id":1307100,"Surface":"四角い","Readings":["しかくい"],"MeaningEn":"square; rectangular","Level":1,"Frequency":26}
+{"Id":1309180,"Surface":"思いやり","Readings":["おもいやり"],"MeaningEn":"consideration; thoughtfulness; sympathy","Level":1,"Frequency":12}
+{"Id":1311620,"Surface":"紙面","Readings":["しめん"],"MeaningEn":"space on a page (e.g. in a newspaper)","Level":1,"Frequency":8}
+{"Id":1315880,"Surface":"時雨","Readings":["しぐれ","じう"],"MeaningEn":"rain shower in late autumn (fall) or early winter","Level":1,"Frequency":33}
+{"Id":1317890,"Surface":"自首","Readings":["じしゅ"],"MeaningEn":"surrender (to the authorities); giving oneself up; turning oneself in","Level":1,"Frequency":26}
+{"Id":1320800,"Surface":"実","Readings":["じつ","じち","み","まこと","さね","そうじみ","ただみ","むざね"],"MeaningEn":"truth; reality","Level":1,"Frequency":4}
+{"Id":1322830,"Surface":"社外","Readings":["しゃがい"],"MeaningEn":"outside the company","Level":1,"Frequency":16}
+{"Id":1324870,"Surface":"弱点","Readings":["じゃくてん"],"MeaningEn":"weak point; weakness; shortcoming","Level":1,"Frequency":11}
+{"Id":1327590,"Surface":"手口","Readings":["てぐち"],"MeaningEn":"modus operandi; criminal technique; trick","Level":1,"Frequency":9}
+{"Id":1329620,"Surface":"受け皿","Readings":["うけざら"],"MeaningEn":"saucer","Level":1,"Frequency":10}
+{"Id":1333600,"Surface":"集会","Readings":["しゅうかい"],"MeaningEn":"meeting; assembly; gathering","Level":1,"Frequency":2}
+{"Id":1335180,"Surface":"十六","Readings":["じゅうろく"],"MeaningEn":"sixteen; 16","Level":1,"Frequency":11}
+{"Id":1339280,"Surface":"出身者","Readings":["しゅっしんしゃ"],"MeaningEn":"alumnus (alumnae); graduate; old boy (girl)","Level":1,"Frequency":7}
+{"Id":1340570,"Surface":"出来事","Readings":["できごと"],"MeaningEn":"occurrence; happening; incident","Level":1,"Frequency":6}
+{"Id":1344170,"Surface":"書名","Readings":["しょめい"],"MeaningEn":"book title","Level":1,"Frequency":23}
+{"Id":1347310,"Surface":"商品","Readings":["しょうひん"],"MeaningEn":"commodity; article of commerce; goods","Level":1,"Frequency":1}
+{"Id":1349170,"Surface":"少年","Readings":["しょうねん"],"MeaningEn":"boy","Level":1,"Frequency":2}
+{"Id":1353500,"Surface":"上場","Readings":["じょうじょう"],"MeaningEn":"listing (on the stock exchange, etc.); taking (a company) public","Level":1,"Frequency":4}
+{"Id":1357710,"Surface":"色合い","Readings":["いろあい"],"MeaningEn":"colouring; coloring; shade (of colour)","Level":1,"Frequency":16}
+{"Id":1361000,"Surface":"心理","Readings":["しんり"],"MeaningEn":"state of mind; mentality; psychology","Level":1,"Frequency":4}
+{"Id":1362410,"Surface":"新米","Readings":["しんまい"],"MeaningEn":"new rice; first rice crop of the year","Level":1,"Frequency":16}
+{"Id":1365070,"Surface":"親しむ","Readings":["したしむ"],"MeaningEn":"to be intimate with; to befriend","Level":1,"Frequency":12}
+{"Id":1366200,"Surface":"進路","Readings":["しんろ"],"MeaningEn":"route; course; path","Level":1,"Frequency":6}
+{"Id":1369140,"Surface":"人文科学","Readings":["じんぶんかがく"],"MeaningEn":"humanities; arts","Level":1,"Frequency":29}
+{"Id":1372980,"Surface":"数学","Readings":["すうがく"],"MeaningEn":"mathematics","Level":1,"Frequency":9}
+{"Id":1376470,"Surface":"晴れる","Readings":["はれる"],"MeaningEn":"to clear up; to clear away; to be sunny","Level":1,"Frequency":26}
+{"Id":1378770,"Surface":"生まれつき","Readings":["うまれつき"],"MeaningEn":"by nature; by birth; naturally","Level":1,"Frequency":32}
+{"Id":1380470,"Surface":"声楽","Readings":["せいがく"],"MeaningEn":"vocal music","Level":1,"Frequency":12}
+{"Id":1382580,"Surface":"石橋","Readings":["いしばし","せっきょう"],"MeaningEn":"stone bridge","Level":1,"Frequency":10}
+{"Id":1387280,"Surface":"先に","Readings":["さきに","せんに"],"MeaningEn":"previously; before; earlier","Level":1,"Frequency":4}
+{"Id":1389320,"Surface":"千里","Readings":["せんり"],"MeaningEn":"1000 ri; (a) long distance","Level":1,"Frequency":12}
+{"Id":1393990,"Surface":"前文","Readings":["ぜんぶん"],"MeaningEn":"the above sentence; the foregoing remark","Level":1,"Frequency":14}
+{"Id":1397450,"Surface":"組","Readings":["くみ"],"MeaningEn":"class (of students)","Level":1,"Frequency":6}
+{"Id":1402540,"Surface":"走る","Readings":["はしる"],"MeaningEn":"to run","Level":1,"Frequency":10}
+{"Id":1405770,"Surface":"族","Readings":["ぞく","うから","やから"],"MeaningEn":"tribe; race; people","Level":1,"Frequency":11}
+{"Id":1408810,"Surface":"打つ","Readings":["うつ","ぶつ"],"MeaningEn":"to hit; to strike; to knock","Level":1,"Frequency":6}
+{"Id":1411250,"Surface":"引き時","Readings":["ひきどき"],"MeaningEn":"(good) time to quit; (right) time to withdraw; time to pull out","Level":1,"Frequency":17}
+{"Id":1413150,"Surface":"大家","Readings":["たいか","おおや","たいけ"],"MeaningEn":"master; expert; authority","Level":1,"Frequency":19}
+{"Id":1414250,"Surface":"大正","Readings":["たいしょう"],"MeaningEn":"Taishō era (1912.7.30-1926.12.25); Taisho era","Level":1,"Frequency":7}
+{"Id":1415350,"Surface":"第一人者","Readings":["だいいちにんしゃ"],"MeaningEn":"leading person; foremost figure","Level":1,"Frequency":10}
+{"Id":1420580,"Surface":"知事","Readings":["ちじ"],"MeaningEn":"prefectural governor","Level":1,"Frequency":1}
+{"Id":1421500,"Surface":"地名","Readings":["ちめい"],"MeaningEn":"place name; toponym","Level":1,"Frequency":14}
+{"Id":1423910,"Surface":"中京","Readings":["ちゅうきょう"],"MeaningEn":"Nagoya (city)","Level":1,"Frequency":12}
+{"Id":1425390,"Surface":"中部","Readings":["ちゅうぶ"],"MeaningEn":"center; centre; middle","Level":1,"Frequency":6}
+{"Id":1428780,"Surface":"町村","Readings":["ちょうそん"],"MeaningEn":"towns and villages","Level":1,"Frequency":12}
+{"Id":1430130,"Surface":"長方形","Readings":["ちょうほうけい"],"MeaningEn":"rectangle; oblong","Level":1,"Frequency":25}
+{"Id":1433090,"Surface":"通学","Readings":["つうがく"],"MeaningEn":"commuting to school; school commute","Level":1,"Frequency":10}
+{"Id":1437780,"Surface":"鉄","Readings":["てつ","くろがね"],"MeaningEn":"iron (Fe)","Level":1,"Frequency":4}
+{"Id":1441040,"Surface":"転じる","Readings":["てんじる"],"MeaningEn":"to turn; to shift; to switch","Level":1,"Frequency":12}
+{"Id":1444780,"Surface":"登山","Readings":["とざん"],"MeaningEn":"mountain climbing; mountaineering; ascent of a mountain","Level":1,"Frequency":6}
+{"Id":1446070,"Surface":"冬","Readings":["ふゆ"],"MeaningEn":"winter","Level":1,"Frequency":3}
+{"Id":1448230,"Surface":"東洋","Readings":["とうよう"],"MeaningEn":"the East; the Orient; (East) Asia","Level":1,"Frequency":4}
+{"Id":1449530,"Surface":"答え","Readings":["こたえ","いらえ"],"MeaningEn":"answer; reply; response","Level":1,"Frequency":4}
+{"Id":1451730,"Surface":"同","Readings":["どう"],"MeaningEn":"the same; the said","Level":1,"Frequency":32}
+{"Id":1453100,"Surface":"同地","Readings":["どうち"],"MeaningEn":"the same place; that place","Level":1,"Frequency":12}
+{"Id":1456330,"Surface":"読み方","Readings":["よみかた"],"MeaningEn":"pronunciation; reading (e.g. of a kanji)","Level":1,"Frequency":20}
+{"Id":1460280,"Surface":"南口","Readings":["みなみぐち"],"MeaningEn":"south entrance; south exit","Level":1,"Frequency":21}
+{"Id":1463520,"Surface":"肉","Readings":["にく","しし"],"MeaningEn":"flesh","Level":1,"Frequency":5}
+{"Id":1464700,"Surface":"日本人","Readings":["にほんじん","にっぽんじん"],"MeaningEn":"Japanese person","Level":1,"Frequency":1}
+{"Id":1468280,"Surface":"年会","Readings":["ねんかい"],"MeaningEn":"conference; annual convention","Level":1,"Frequency":20}
+{"Id":1470600,"Surface":"農","Readings":["のう"],"MeaningEn":"farming; agriculture","Level":1,"Frequency":5}
+{"Id":1473950,"Surface":"売る","Readings":["うる"],"MeaningEn":"to sell","Level":1,"Frequency":8}
+{"Id":1477350,"Surface":"発言","Readings":["はつげん"],"MeaningEn":"statement; remark; observation","Level":1,"Frequency":1}
+{"Id":1480670,"Surface":"反対","Readings":["はんたい"],"MeaningEn":"opposition; resistance; antagonism","Level":1,"Frequency":1}
+{"Id":1489340,"Surface":"表","Readings":["おもて","ひょう"],"MeaningEn":"surface","Level":1,"Frequency":6}
+{"Id":1499420,"Surface":"部族","Readings":["ぶぞく"],"MeaningEn":"tribe","Level":1,"Frequency":11}
+{"Id":1502920,"Surface":"分かつ","Readings":["わかつ"],"MeaningEn":"to divide; to separate","Level":1,"Frequency":13}
+{"Id":1505420,"Surface":"文字通り","Readings":["もじどおり"],"MeaningEn":"literally; to the letter","Level":1,"Frequency":9}
+{"Id":1514300,"Surface":"歩","Readings":["ほ","ふ","あゆみ","ぶ","かち"],"MeaningEn":"step; stride","Level":1,"Frequency":9}
+{"Id":1516980,"Surface":"方言","Readings":["ほうげん"],"MeaningEn":"dialect; provincialism","Level":1,"Frequency":14}
+{"Id":1522530,"Surface":"本国","Readings":["ほんごく","ほんこく"],"MeaningEn":"home country; one's own country; country of origin","Level":1,"Frequency":7}
+{"Id":1523260,"Surface":"本木","Readings":["もとき"],"MeaningEn":"original stock","Level":1,"Frequency":23}
+{"Id":1531590,"Surface":"名手","Readings":["めいしゅ"],"MeaningEn":"master; expert","Level":1,"Frequency":18}
+{"Id":1533440,"Surface":"面会","Readings":["めんかい"],"MeaningEn":"meeting (face-to-face); seeing; visit","Level":1,"Frequency":10}
+{"Id":1536010,"Surface":"問題","Readings":["もんだい"],"MeaningEn":"question (e.g. on a test); problem","Level":1,"Frequency":1}
+{"Id":1538010,"Surface":"役者","Readings":["やくしゃ"],"MeaningEn":"actor; actress","Level":1,"Frequency":7}
+{"Id":1542750,"Surface":"夕日","Readings":["ゆうひ","せきじつ"],"MeaningEn":"evening sun; setting sun","Level":1,"Frequency":24}
+{"Id":1546310,"Surface":"用心","Readings":["ようじん"],"MeaningEn":"care; precaution; guarding","Level":1,"Frequency":28}
+{"Id":1549900,"Surface":"理科","Readings":["りか"],"MeaningEn":"science (natural sciences and related fields, incl. mathematics, engineering, medicine, etc.)","Level":1,"Frequency":9}
+{"Id":1552350,"Surface":"流出","Readings":["りゅうしゅつ"],"MeaningEn":"outflow; effluence; efflux","Level":1,"Frequency":6}
+{"Id":1555140,"Surface":"力点","Readings":["りきてん"],"MeaningEn":"emphasis; stress; main point","Level":1,"Frequency":16}
+{"Id":1575940,"Surface":"一家","Readings":["いっか","いっけ"],"MeaningEn":"a family; a household; a home","Level":1,"Frequency":4}
+{"Id":1578330,"Surface":"研究所","Readings":["けんきゅうじょ","けんきゅうしょ"],"MeaningEn":"research institute; (research) laboratory","Level":1,"Frequency":1}
+{"Id":1579900,"Surface":"十八番","Readings":["じゅうはちばん","おはこ"],"MeaningEn":"one's favourite party trick (favorite); one's specialty; one's forte","Level":1,"Frequency":15}
+{"Id":1580920,"Surface":"西方","Readings":["せいほう","さいほう","にしがた"],"MeaningEn":"western direction","Level":1,"Frequency":18}
+{"Id":1582460,"Surface":"内海","Readings":["ないかい","うちうみ"],"MeaningEn":"inland sea; inlet; gulf","Level":1,"Frequency":18}
+{"Id":1584170,"Surface":"北国","Readings":["きたぐに","ほっこく"],"MeaningEn":"northern country","Level":1,"Frequency":23}
+{"Id":1587040,"Surface":"言う","Readings":["いう","ゆう"],"MeaningEn":"to say; to utter; to declare","Level":1,"Frequency":1}
+{"Id":1589060,"Surface":"行う","Readings":["おこなう"],"MeaningEn":"to perform; to do; to conduct oneself","Level":1,"Frequency":1}
+{"Id":1590770,"Surface":"代わり","Readings":["かわり","がわり"],"MeaningEn":"substitute; replacement; substituting","Level":1,"Frequency":3}
+{"Id":1593830,"Surface":"様々","Readings":["さまざま","さまさま"],"MeaningEn":"various; varied; diverse","Level":1,"Frequency":8}
+{"Id":1597370,"Surface":"近づき","Readings":["ちかづき"],"MeaningEn":"acquaintance; making someone's acquaintance","Level":1,"Frequency":15}
+{"Id":1599040,"Surface":"取り組み","Readings":["とりくみ"],"MeaningEn":"effort; initiative; dealing with","Level":1,"Frequency":4}
+{"Id":1601600,"Surface":"引き下げる","Readings":["ひきさげる"],"MeaningEn":"to lower (a price, tax, standard, etc.); to bring down; to reduce","Level":1,"Frequency":15}
+{"Id":1604510,"Surface":"三十日","Readings":["みそか","さんじゅうにち"],"MeaningEn":"last day of the month","Level":1,"Frequency":3}
+{"Id":1608090,"Surface":"新橋","Readings":["しんばし"],"MeaningEn":"Shinbashi (Tokyo)","Level":1,"Frequency":10}
+{"Id":1610340,"Surface":"長大","Readings":["ちょうだい","ながだい"],"MeaningEn":"long and large; tall and large; grand","Level":1,"Frequency":25}
+{"Id":1612060,"Surface":"持ち","Readings":["もち"],"MeaningEn":"having; holding; possessing","Level":1,"Frequency":7}
+{"Id":1614800,"Surface":"横ばい","Readings":["よこばい"],"MeaningEn":"sidewise crawl (e.g. of a crab); crawling sideways","Level":1,"Frequency":9}
+{"Id":1630310,"Surface":"近作","Readings":["きんさく"],"MeaningEn":"recent work; latest work","Level":1,"Frequency":24}
+{"Id":1639000,"Surface":"国体","Readings":["こくたい"],"MeaningEn":"national polity","Level":1,"Frequency":9}
+{"Id":1654870,"Surface":"速球","Readings":["そっきゅう"],"MeaningEn":"fastball","Level":1,"Frequency":5}
+{"Id":1658460,"Surface":"持ち味","Readings":["もちあじ"],"MeaningEn":"inherent flavor; inherent flavour; natural taste","Level":1,"Frequency":8}
+{"Id":1660100,"Surface":"お昼","Readings":["おひる"],"MeaningEn":"lunch","Level":1,"Frequency":28}
+{"Id":1720450,"Surface":"新書","Readings":["しんしょ"],"MeaningEn":"new book","Level":1,"Frequency":14}
+{"Id":1749250,"Surface":"相談役","Readings":["そうだんやく"],"MeaningEn":"counselor; counsellor; adviser","Level":1,"Frequency":6}
+{"Id":1773970,"Surface":"場外","Readings":["じょうがい"],"MeaningEn":"outside the hall (or stadium, market, etc.); off the grounds; off the premises","Level":1,"Frequency":19}
+{"Id":1000440,"Surface":"あの人","Readings":["あのひと"],"MeaningEn":"he; she; that person","Level":2,"Frequency":null}
+{"Id":1004550,"Surface":"ことが出来る","Readings":["ことができる"],"MeaningEn":"to be able (to); to be possible (to)","Level":2,"Frequency":null}
+{"Id":1061740,"Surface":"シャボン玉","Readings":["シャボンだま"],"MeaningEn":"soap bubble","Level":2,"Frequency":null}
+{"Id":1151940,"Surface":"悪女","Readings":["あくじょ"],"MeaningEn":"wicked woman","Level":2,"Frequency":29}
+{"Id":1155210,"Surface":"以来","Readings":["いらい"],"MeaningEn":"since; henceforth","Level":2,"Frequency":1}
+{"Id":1161690,"Surface":"一期","Readings":["いちご","いっき"],"MeaningEn":"one's whole life; one's lifetime","Level":2,"Frequency":16}
+{"Id":1163590,"Surface":"一心に","Readings":["いっしんに"],"MeaningEn":"wholeheartedly; single-mindedly; fervently","Level":2,"Frequency":null}
+{"Id":1165570,"Surface":"一年間","Readings":["いちねんかん"],"MeaningEn":"(period of) one year","Level":2,"Frequency":null}
+{"Id":1168960,"Surface":"引き取る","Readings":["ひきとる"],"MeaningEn":"to take into one's possession; to receive; to accept","Level":2,"Frequency":19}
+{"Id":1174340,"Surface":"泳ぐ","Readings":["およぐ"],"MeaningEn":"to swim","Level":2,"Frequency":20}
+{"Id":1181620,"Surface":"王族","Readings":["おうぞく"],"MeaningEn":"royalty; royal family","Level":2,"Frequency":22}
+{"Id":1185290,"Surface":"下宿","Readings":["げしゅく"],"MeaningEn":"boarding; lodging; board and lodging","Level":2,"Frequency":17}
+{"Id":1189240,"Surface":"何日","Readings":["なんにち"],"MeaningEn":"what day","Level":2,"Frequency":null}
+{"Id":1194260,"Surface":"火薬","Readings":["かやく"],"MeaningEn":"gunpowder; powder","Level":2,"Frequency":15}
+{"Id":1199590,"Surface":"回想","Readings":["かいそう"],"MeaningEn":"recollection; retrospection; reflection","Level":2,"Frequency":18}
+{"Id":1202360,"Surface":"絵文字","Readings":["えもじ"],"MeaningEn":"emoji","Level":2,"Frequency":null}
+{"Id":1203840,"Surface":"外信","Readings":["がいしん"],"MeaningEn":"external communication","Level":2,"Frequency":10}
+{"Id":1210520,"Surface":"寒波","Readings":["かんぱ"],"MeaningEn":"cold wave","Level":2,"Frequency":30}
+{"Id":1215770,"Surface":"関","Readings":["せき","ぜき","かん"],"MeaningEn":"barrier; gate","Level":2,"Frequency":2}
+{"Id":1220770,"Surface":"機運","Readings":["きうん"],"MeaningEn":"opportunity; chance; good time (to do)","Level":2,"Frequency":7}
+{"Id":1221810,"Surface":"気まま","Readings":["きまま"],"MeaningEn":"willful; wilful; selfish","Level":2,"Frequency":null}
+{"Id":1223760,"Surface":"起工","Readings":["きこう"],"MeaningEn":"setting to work","Level":2,"Frequency":24}
+{"Id":1226730,"Surface":"客室","Readings":["きゃくしつ"],"MeaningEn":"guest room (at a hotel); guest cabin (on a boat); passenger cabin (on a plane)","Level":2,"Frequency":14}
+{"Id":1230250,"Surface":"給食","Readings":["きゅうしょく"],"MeaningEn":"provision of lunch (e.g. at office, school, etc.); providing a meal; lunch service","Level":2,"Frequency":6}
+{"Id":1235550,"Surface":"協会","Readings":["きょうかい"],"MeaningEn":"association; society; organization","Level":2,"Frequency":1}
+{"Id":1237370,"Surface":"教養","Readings":["きょうよう"],"MeaningEn":"(understanding or appreciation of) culture; (one's) education; cultivation","Level":2,"Frequency":8}
+{"Id":1242390,"Surface":"近世","Readings":["きんせい"],"MeaningEn":"recent past; recent times","Level":2,"Frequency":18}
+{"Id":1244680,"Surface":"苦労","Readings":["くろう"],"MeaningEn":"trouble; hardship; difficulty","Level":2,"Frequency":6}
+{"Id":1247860,"Surface":"軍機","Readings":["ぐんき"],"MeaningEn":"military secret; classified military material","Level":2,"Frequency":9}
+{"Id":1254140,"Surface":"決する","Readings":["けっする"],"MeaningEn":"to decide; to determine; to resolve","Level":2,"Frequency":16}
+{"Id":1255860,"Surface":"月面","Readings":["げつめん"],"MeaningEn":"moon's surface","Level":2,"Frequency":22}
+{"Id":1259770,"Surface":"見晴らし","Readings":["みはらし"],"MeaningEn":"(scenic) view; prospect; outlook","Level":2,"Frequency":40}
+{"Id":1266650,"Surface":"固定","Readings":["こてい"],"MeaningEn":"fixing (in place); being fixed (in place); securing","Level":2,"Frequency":7}
+{"Id":1273650,"Surface":"公庫","Readings":["こうこ"],"MeaningEn":"finance corporation","Level":2,"Frequency":16}
+{"Id":1277490,"Surface":"好ましい","Readings":["このましい"],"MeaningEn":"nice; likeable; desirable","Level":2,"Frequency":11}
+{"Id":1283030,"Surface":"香港","Readings":["ホンコン"],"MeaningEn":"Hong Kong","Level":2,"Frequency":2}
+{"Id":1287070,"Surface":"国民","Readings":["こくみん","くにたみ"],"MeaningEn":"people (of a country); nation; citizen","Level":2,"Frequency":1}
+{"Id":1293700,"Surface":"最も","Readings":["もっとも"],"MeaningEn":"most; extremely","Level":2,"Frequency":1}
+{"Id":1297120,"Surface":"坂道","Readings":["さかみち"],"MeaningEn":"hill road","Level":2,"Frequency":21}
+{"Id":1302090,"Surface":"参加","Readings":["さんか"],"MeaningEn":"participation; joining; entry","Level":2,"Frequency":1}
+{"Id":1304680,"Surface":"残念","Readings":["ざんねん"],"MeaningEn":"regrettable; unfortunate; disappointing","Level":2,"Frequency":3}
+{"Id":1306680,"Surface":"司法","Readings":["しほう"],"MeaningEn":"administration of justice; judicature","Level":2,"Frequency":4}
+{"Id":1308210,"Surface":"市街地","Readings":["しがいち"],"MeaningEn":"town area; urban area; metropolitan area","Level":2,"Frequency":12}
+{"Id":1310020,"Surface":"指名手配","Readings":["しめいてはい"],"MeaningEn":"putting (a named suspect) on the wanted list","Level":2,"Frequency":23}
+{"Id":1313350,"Surface":"歯車","Readings":["はぐるま"],"MeaningEn":"gear; cogwheel","Level":2,"Frequency":18}
+{"Id":1316670,"Surface":"次代","Readings":["じだい"],"MeaningEn":"the next era","Level":2,"Frequency":17}
+{"Id":1318550,"Surface":"自発","Readings":["じはつ"],"MeaningEn":"spontaneity","Level":2,"Frequency":19}
+{"Id":1320850,"Surface":"実る","Readings":["みのる"],"MeaningEn":"to bear fruit; to ripen","Level":2,"Frequency":34}
+{"Id":1324010,"Surface":"借地","Readings":["しゃくち"],"MeaningEn":"leased land","Level":2,"Frequency":11}
+{"Id":1327220,"Surface":"手に入る","Readings":["てにはいる"],"MeaningEn":"to obtain; to come into possession of; to get hold of","Level":2,"Frequency":null}
+{"Id":1329110,"Surface":"酒場","Readings":["さかば"],"MeaningEn":"bar; pub; tavern","Level":2,"Frequency":21}
+{"Id":1332950,"Surface":"終点","Readings":["しゅうてん"],"MeaningEn":"terminus; last stop (e.g. train)","Level":2,"Frequency":24}
+{"Id":1336770,"Surface":"重役","Readings":["じゅうやく"],"MeaningEn":"(company) director; executive; top management","Level":2,"Frequency":17}
+{"Id":1339470,"Surface":"出席者","Readings":["しゅっせきしゃ"],"MeaningEn":"attendee; participant; person present","Level":2,"Frequency":8}
+{"Id":1342980,"Surface":"初日","Readings":["しょにち","しょじつ","はつひ"],"MeaningEn":"first day; opening day","Level":2,"Frequency":4}
+{"Id":1344980,"Surface":"女の人","Readings":["おんなのひと"],"MeaningEn":"woman","Level":2,"Frequency":null}
+{"Id":1348170,"Surface":"小指","Readings":["こゆび"],"MeaningEn":"little finger; pinky; fourth (occ. fifth) finger","Level":2,"Frequency":22}
+{"Id":1350190,"Surface":"消去","Readings":["しょうきょ"],"MeaningEn":"erasure; deletion; elimination","Level":2,"Frequency":30}
+{"Id":1354650,"Surface":"乗じる","Readings":["じょうじる"],"MeaningEn":"to take advantage of; to follow blindly","Level":2,"Frequency":36}
+{"Id":1358670,"Surface":"食料","Readings":["しょくりょう"],"MeaningEn":"food","Level":2,"Frequency":4}
+{"Id":1362640,"Surface":"深い","Readings":["ふかい"],"MeaningEn":"deep (hole, forest, snow, etc.)","Level":2,"Frequency":23}
+{"Id":1363970,"Surface":"真心","Readings":["まごころ"],"MeaningEn":"sincerity; true heart; devotion","Level":2,"Frequency":32}
+{"Id":1365760,"Surface":"身代わり","Readings":["みがわり"],"MeaningEn":"substitution (for someone else); substitute; stand-in","Level":2,"Frequency":23}
+{"Id":1368930,"Surface":"人道的","Readings":["じんどうてき"],"MeaningEn":"humane","Level":2,"Frequency":10}
+{"Id":1372290,"Surface":"水路","Readings":["すいろ"],"MeaningEn":"waterway; canal; channel","Level":2,"Frequency":16}
+{"Id":1376630,"Surface":"正す","Readings":["ただす"],"MeaningEn":"to correct; to rectify; to reform","Level":2,"Frequency":46}
+{"Id":1380980,"Surface":"西側","Readings":["にしがわ"],"MeaningEn":"west side; west bank","Level":2,"Frequency":2}
+{"Id":1386350,"Surface":"節約","Readings":["せつやく"],"MeaningEn":"saving (e.g. time, money, resources); economising; economizing","Level":2,"Frequency":12}
+{"Id":1390340,"Surface":"戦線","Readings":["せんせん"],"MeaningEn":"(war) front","Level":2,"Frequency":4}
+{"Id":1394110,"Surface":"前夜祭","Readings":["ぜんやさい"],"MeaningEn":"event held the night before another event; eve (of a festival) (e.g. Christmas Eve)","Level":2,"Frequency":27}
+{"Id":1400300,"Surface":"早速","Readings":["さっそく"],"MeaningEn":"at once; immediately; without delay","Level":2,"Frequency":36}
+{"Id":1404420,"Surface":"息切れ","Readings":["いきぎれ"],"MeaningEn":"shortness of breath; panting; puffing","Level":2,"Frequency":35}
+{"Id":1409250,"Surface":"体温","Readings":["たいおん"],"MeaningEn":"body temperature","Level":2,"Frequency":14}
+{"Id":1411990,"Surface":"代人","Readings":["だいにん"],"MeaningEn":"substitute; deputy; proxy","Level":2,"Frequency":13}
+{"Id":1414190,"Surface":"大人しい","Readings":["おとなしい"],"MeaningEn":"gentle; quiet; mild","Level":2,"Frequency":null}
+{"Id":1417040,"Surface":"単位","Readings":["たんい"],"MeaningEn":"unit (e.g. meters, grams, etc.); denomination","Level":2,"Frequency":3}
+{"Id":1421150,"Surface":"地主","Readings":["じぬし"],"MeaningEn":"landowner; landlord; landlady","Level":2,"Frequency":14}
+{"Id":1425710,"Surface":"仲","Readings":["なか","すあい"],"MeaningEn":"relation; relationship","Level":2,"Frequency":7}
+{"Id":1430090,"Surface":"長調","Readings":["ちょうちょう"],"MeaningEn":"major key","Level":2,"Frequency":21}
+{"Id":1433490,"Surface":"通帳","Readings":["つうちょう"],"MeaningEn":"passbook; bankbook","Level":2,"Frequency":15}
+{"Id":1438340,"Surface":"天井","Readings":["てんじょう"],"MeaningEn":"ceiling","Level":2,"Frequency":7}
+{"Id":1442100,"Surface":"伝説","Readings":["でんせつ"],"MeaningEn":"legend; folklore; tradition","Level":2,"Frequency":8}
+{"Id":1445030,"Surface":"都道府県","Readings":["とどうふけん"],"MeaningEn":"prefectures (of Japan); largest administrative divisions of Japan: Tokyo-to, Osaka-fu, Kyoto-fu, Hokkaido and the remaining prefectures","Level":2,"Frequency":3}
+{"Id":1448010,"Surface":"東都","Readings":["とうと"],"MeaningEn":"the Eastern Capital (now Tokyo); Yedo; Edo","Level":2,"Frequency":21}
+{"Id":1451310,"Surface":"動機","Readings":["どうき"],"MeaningEn":"motive; incentive","Level":2,"Frequency":6}
+{"Id":1453120,"Surface":"同調","Readings":["どうちょう"],"MeaningEn":"conformity; alignment; agreement","Level":2,"Frequency":14}
+{"Id":1458640,"Surface":"内戦","Readings":["ないせん"],"MeaningEn":"civil war","Level":2,"Frequency":3}
+{"Id":1464090,"Surface":"日産","Readings":["にっさん"],"MeaningEn":"daily output","Level":2,"Frequency":7}
+{"Id":1467760,"Surface":"熱意","Readings":["ねつい"],"MeaningEn":"zeal; enthusiasm; ardor","Level":2,"Frequency":9}
+{"Id":1470770,"Surface":"農民","Readings":["のうみん"],"MeaningEn":"farmer; peasant","Level":2,"Frequency":4}
+{"Id":1473880,"Surface":"売り切れる","Readings":["うりきれる"],"MeaningEn":"to be sold out","Level":2,"Frequency":null}
+{"Id":1477870,"Surface":"発病","Readings":["はつびょう"],"MeaningEn":"onset of an illness; falling ill","Level":2,"Frequency":15}
+{"Id":1483190,"Surface":"悲しい","Readings":["かなしい"],"MeaningEn":"sad; miserable; unhappy","Level":2,"Frequency":35}
+{"Id":1487660,"Surface":"必要","Readings":["ひつよう"],"MeaningEn":"necessary; needed; essential","Level":2,"Frequency":1}
+{"Id":1490360,"Surface":"病人","Readings":["びょうにん"],"MeaningEn":"sick person; patient; invalid","Level":2,"Frequency":15}
+{"Id":1493370,"Surface":"不正","Readings":["ふせい"],"MeaningEn":"injustice; unfairness; wrongdoing","Level":2,"Frequency":4}
+{"Id":1496240,"Surface":"付近","Readings":["ふきん"],"MeaningEn":"neighborhood; neighbourhood; vicinity","Level":2,"Frequency":3}
+{"Id":1500990,"Surface":"服役","Readings":["ふくえき"],"MeaningEn":"penal servitude; serving time in prison","Level":2,"Frequency":18}
+{"Id":1505160,"Surface":"文化的","Readings":["ぶんかてき"],"MeaningEn":"cultural","Level":2,"Frequency":12}
+{"Id":1508750,"Surface":"米","Readings":["こめ","メートル","べい","よね"],"MeaningEn":"(husked grains of) rice","Level":2,"Frequency":null}
+{"Id":1512360,"Surface":"便","Readings":["びん","べん","よすが"],"MeaningEn":"flight (e.g. airline flight); trip (e.g. train trip); sailing (e.g. ferry voyage)","Level":2,"Frequency":10}
+{"Id":1517390,"Surface":"法定","Readings":["ほうてい"],"MeaningEn":"legal; designated by law","Level":2,"Frequency":11}
+{"Id":1523280,"Surface":"本流","Readings":["ほんりゅう"],"MeaningEn":"main course (of a river)","Level":2,"Frequency":15}
+{"Id":1528580,"Surface":"民意","Readings":["みんい"],"MeaningEn":"popular will; will of the people","Level":2,"Frequency":10}
+{"Id":1531440,"Surface":"名曲","Readings":["めいきょく"],"MeaningEn":"famous piece of music; excellent song; (musical) masterpiece","Level":2,"Frequency":15}
+{"Id":1532870,"Surface":"鳴く","Readings":["なく"],"MeaningEn":"to make sound (of an animal); to call; to cry","Level":2,"Frequency":null}
+{"Id":1535650,"Surface":"目標","Readings":["もくひょう","めじるし"],"MeaningEn":"goal; target; aim","Level":2,"Frequency":1}
+{"Id":1540080,"Surface":"友好","Readings":["ゆうこう"],"MeaningEn":"friendship","Level":2,"Frequency":3}
+{"Id":1542820,"Surface":"夕立","Readings":["ゆうだち"],"MeaningEn":"(sudden, heavy) shower (on a summer afternoon or evening); evening shower","Level":2,"Frequency":40}
+{"Id":1546530,"Surface":"羊毛","Readings":["ようもう"],"MeaningEn":"wool","Level":2,"Frequency":27}
+{"Id":1548770,"Surface":"落書き","Readings":["らくがき"],"MeaningEn":"scrawl; scribble; graffiti","Level":2,"Frequency":22}
+{"Id":1551380,"Surface":"立ち上げる","Readings":["たちあげる"],"MeaningEn":"to start (something); to start up; to launch (a business)","Level":2,"Frequency":null}
+{"Id":1554530,"Surface":"良かったら","Readings":["よかったら"],"MeaningEn":"if you like","Level":2,"Frequency":8}
+{"Id":1557500,"Surface":"礼金","Readings":["れいきん"],"MeaningEn":"money (given as thanks); reward money; fee","Level":2,"Frequency":33}
+{"Id":1559960,"Surface":"連立","Readings":["れんりつ"],"MeaningEn":"coalition; alliance; union","Level":2,"Frequency":1}
+{"Id":1562000,"Surface":"和歌","Readings":["わか"],"MeaningEn":"waka; classic Japanese poem, esp. a tanka, often 31 morae","Level":2,"Frequency":14}
+{"Id":1577130,"Surface":"何時でも","Readings":["いつでも","なんどきでも"],"MeaningEn":"always; all the time; at all times","Level":2,"Frequency":null}
+{"Id":1580340,"Surface":"上着","Readings":["うわぎ"],"MeaningEn":"coat; jacket; outerwear","Level":2,"Frequency":17}
+{"Id":1582680,"Surface":"二人前","Readings":["ににんまえ"],"MeaningEn":"for two people; (work) of two; (meals) for two","Level":2,"Frequency":null}
+{"Id":1585030,"Surface":"来客","Readings":["らいきゃく","らいかく"],"MeaningEn":"visitor; caller","Level":2,"Frequency":19}
+{"Id":1587310,"Surface":"位置","Readings":["いち"],"MeaningEn":"place; position; location","Level":2,"Frequency":4}
+{"Id":1589820,"Surface":"香り","Readings":["かおり"],"MeaningEn":"aroma; fragrance; scent","Level":2,"Frequency":6}
+{"Id":1592600,"Surface":"消印","Readings":["けしいん"],"MeaningEn":"postmark; (postal) cancellation mark","Level":2,"Frequency":7}
+{"Id":1597160,"Surface":"度々","Readings":["たびたび","どど"],"MeaningEn":"often; again and again; over and over again","Level":2,"Frequency":23}
+{"Id":1600420,"Surface":"飲み水","Readings":["のみみず"],"MeaningEn":"drinking water; potable water","Level":2,"Frequency":24}
+{"Id":1602380,"Surface":"広々","Readings":["ひろびろ","こうこう"],"MeaningEn":"extensive; spacious","Level":2,"Frequency":null}
+{"Id":1605050,"Surface":"面々","Readings":["めんめん"],"MeaningEn":"every person; each one; everybody","Level":2,"Frequency":21}
+{"Id":1609270,"Surface":"色んな","Readings":["いろんな"],"MeaningEn":"various; a variety of; all sorts of","Level":2,"Frequency":null}
+{"Id":1610770,"Surface":"イスラム教","Readings":["イスラムきょう"],"MeaningEn":"Islam","Level":2,"Frequency":null}
+{"Id":1611850,"Surface":"見る見る","Readings":["みるみる"],"MeaningEn":"very fast; in a twinkle; before one's eyes","Level":2,"Frequency":null}
+{"Id":1613200,"Surface":"ユダヤ教","Readings":["ユダヤきょう"],"MeaningEn":"Judaism","Level":2,"Frequency":null}
+{"Id":1614200,"Surface":"漢方","Readings":["かんぽう"],"MeaningEn":"kampō; traditional (herbal) medicine based on ancient Chinese medicine","Level":2,"Frequency":23}
+{"Id":1623530,"Surface":"大卒","Readings":["だいそつ"],"MeaningEn":"university graduate; having graduated from university","Level":2,"Frequency":5}
+{"Id":1630580,"Surface":"軽自動車","Readings":["けいじどうしゃ"],"MeaningEn":"light motor vehicle (up to 660cc and 64bhp); k-car; kei car","Level":2,"Frequency":13}
+{"Id":1637130,"Surface":"飛ばし","Readings":["とばし"],"MeaningEn":"selling or divesting in unwanted stocks; hiding bad loans","Level":2,"Frequency":9}
+{"Id":1646400,"Surface":"社屋","Readings":["しゃおく"],"MeaningEn":"company office building","Level":2,"Frequency":24}
+{"Id":1657880,"Surface":"昨秋","Readings":["さくしゅう"],"MeaningEn":"autumn of last year; fall of last year","Level":2,"Frequency":6}
+{"Id":1658450,"Surface":"持ち出し","Readings":["もちだし"],"MeaningEn":"taking something out; carrying out","Level":2,"Frequency":19}
+{"Id":1659330,"Surface":"重度","Readings":["じゅうど"],"MeaningEn":"severe (illness, disability, etc.); serious","Level":2,"Frequency":15}
+{"Id":1702610,"Surface":"社会的","Readings":["しゃかいてき"],"MeaningEn":"social; societal; societary","Level":2,"Frequency":4}
+{"Id":1720500,"Surface":"新進","Readings":["しんしん"],"MeaningEn":"rising; up-and-coming","Level":2,"Frequency":17}
+{"Id":1758140,"Surface":"利下げ","Readings":["りさげ"],"MeaningEn":"decrease in interest rates","Level":2,"Frequency":5}
+{"Id":1779460,"Surface":"鉄工","Readings":["てっこう"],"MeaningEn":"ironworking; ironworker","Level":2,"Frequency":23}
+{"Id":1813070,"Surface":"千島列島","Readings":["ちしまれっとう"],"MeaningEn":"Kuril Islands; Kurile Islands; Chishima Islands","Level":2,"Frequency":24}
+{"Id":1839570,"Surface":"食べ歩き","Readings":["たべあるき"],"MeaningEn":"trying the food at various restaurants; eating tour","Level":2,"Frequency":45}
+{"Id":1900970,"Surface":"残った分","Readings":["のこったぶん"],"MeaningEn":"amount left over; remaining portion","Level":2,"Frequency":2}
+{"Id":1952430,"Surface":"初球","Readings":["しょきゅう"],"MeaningEn":"pitcher's first pitch (to batter, or in the game)","Level":2,"Frequency":12}
+{"Id":1956600,"Surface":"対地","Readings":["たいち"],"MeaningEn":"towards the ground; with respect to the ground; ground (speed, attack, etc.)","Level":2,"Frequency":21}
+{"Id":2026830,"Surface":"引き","Readings":["ひき","びき"],"MeaningEn":"pull; patronage; influence","Level":2,"Frequency":null}
+{"Id":2136190,"Surface":"と言っても","Readings":["といっても"],"MeaningEn":"although I say; although one might say; although called","Level":2,"Frequency":null}
+{"Id":1001770,"Surface":"お客様","Readings":["おきゃくさま"],"MeaningEn":"guest; visitor","Level":3,"Frequency":null}
+{"Id":1012210,"Surface":"忠実","Readings":["ちゅうじつ","まめ"],"MeaningEn":"faithful; devoted; loyal","Level":3,"Frequency":11}
+{"Id":1151560,"Surface":"悪気","Readings":["わるぎ","あっき","わるげ"],"MeaningEn":"ill will; malice; evil intent","Level":3,"Frequency":null}
+{"Id":1154830,"Surface":"案件","Readings":["あんけん"],"MeaningEn":"matter (to discuss); item (on the agenda); issue","Level":3,"Frequency":11}
+{"Id":1158280,"Surface":"移住","Readings":["いじゅう"],"MeaningEn":"migration; move; emigration","Level":3,"Frequency":11}
+{"Id":1160570,"Surface":"育てる","Readings":["そだてる"],"MeaningEn":"to raise; to rear; to bring up","Level":3,"Frequency":null}
+{"Id":1168610,"Surface":"員","Readings":["いん"],"MeaningEn":"member","Level":3,"Frequency":null}
+{"Id":1173920,"Surface":"栄光","Readings":["えいこう"],"MeaningEn":"glory","Level":3,"Frequency":14}
+{"Id":1176860,"Surface":"演劇","Readings":["えんげき"],"MeaningEn":"drama; theatre; theater","Level":3,"Frequency":4}
+{"Id":1182500,"Surface":"沖","Readings":["おき"],"MeaningEn":"open sea","Level":3,"Frequency":16}
+{"Id":1190230,"Surface":"加算","Readings":["かさん"],"MeaningEn":"addition; adding; supplement","Level":3,"Frequency":16}
+{"Id":1193980,"Surface":"火種","Readings":["ひだね"],"MeaningEn":"live coals (for firelighting)","Level":3,"Frequency":16}
+{"Id":1198950,"Surface":"解禁","Readings":["かいきん"],"MeaningEn":"lifting a ban; raising an embargo; opening a season (hunting, fishing, etc.)","Level":3,"Frequency":8}
+{"Id":1200960,"Surface":"改善","Readings":["かいぜん"],"MeaningEn":"betterment; improvement","Level":3,"Frequency":2}
+{"Id":1204330,"Surface":"害","Readings":["がい"],"MeaningEn":"injury; harm; evil influence","Level":3,"Frequency":17}
+{"Id":1206300,"Surface":"閣議","Readings":["かくぎ"],"MeaningEn":"cabinet meeting","Level":3,"Frequency":2}
+{"Id":1210360,"Surface":"寒い","Readings":["さむい","さぶい"],"MeaningEn":"cold (e.g. weather)","Level":3,"Frequency":40}
+{"Id":1213810,"Surface":"看護","Readings":["かんご"],"MeaningEn":"nursing; (army) nurse","Level":3,"Frequency":5}
+{"Id":1217950,"Surface":"願う","Readings":["ねがう"],"MeaningEn":"to desire; to wish; to hope","Level":3,"Frequency":31}
+{"Id":1220620,"Surface":"期末","Readings":["きまつ"],"MeaningEn":"end of term","Level":3,"Frequency":21}
+{"Id":1223110,"Surface":"規約","Readings":["きやく"],"MeaningEn":"agreement; rules; code","Level":3,"Frequency":9}
+{"Id":1226010,"Surface":"議案","Readings":["ぎあん"],"MeaningEn":"legislative bill; measure","Level":3,"Frequency":16}
+{"Id":1229100,"Surface":"救急車","Readings":["きゅうきゅうしゃ"],"MeaningEn":"ambulance","Level":3,"Frequency":10}
+{"Id":1233720,"Surface":"供述","Readings":["きょうじゅつ"],"MeaningEn":"affidavit; deposition; testimony","Level":3,"Frequency":6}
+{"Id":1235310,"Surface":"共立","Readings":["きょうりつ"],"MeaningEn":"joint; common","Level":3,"Frequency":21}
+{"Id":1240180,"Surface":"極","Readings":["ごく","きょく","はたて"],"MeaningEn":"quite; very","Level":3,"Frequency":14}
+{"Id":1243550,"Surface":"銀紙","Readings":["ぎんがみ"],"MeaningEn":"aluminum foil; aluminium foil; tinfoil","Level":3,"Frequency":null}
+{"Id":1249250,"Surface":"郡部","Readings":["ぐんぶ"],"MeaningEn":"rural districts; counties","Level":3,"Frequency":21}
+{"Id":1251690,"Surface":"経歴","Readings":["けいれき"],"MeaningEn":"personal history; background; career","Level":3,"Frequency":9}
+{"Id":1253310,"Surface":"劇","Readings":["げき"],"MeaningEn":"drama; play","Level":3,"Frequency":3}
+{"Id":1255520,"Surface":"月額","Readings":["げつがく"],"MeaningEn":"monthly sum; monthly amount","Level":3,"Frequency":9}
+{"Id":1257950,"Surface":"検証","Readings":["けんしょう"],"MeaningEn":"verification; confirmation; substantiation","Level":3,"Frequency":9}
+{"Id":1261430,"Surface":"原材料","Readings":["げんざいりょう"],"MeaningEn":"raw materials; ingredients","Level":3,"Frequency":15}
+{"Id":1263710,"Surface":"現実","Readings":["げんじつ"],"MeaningEn":"reality; actuality; hard fact","Level":3,"Frequency":1}
+{"Id":1264960,"Surface":"個性","Readings":["こせい"],"MeaningEn":"individuality; personality; quirk","Level":3,"Frequency":4}
+{"Id":1271310,"Surface":"誤解","Readings":["ごかい"],"MeaningEn":"misunderstanding","Level":3,"Frequency":7}
+{"Id":1274510,"Surface":"公判","Readings":["こうはん"],"MeaningEn":"public hearing; trial","Level":3,"Frequency":3}
+{"Id":1277100,"Surface":"向ける","Readings":["むける"],"MeaningEn":"to turn (towards); to face; to point","Level":3,"Frequency":null}
+{"Id":1279820,"Surface":"構内","Readings":["こうない"],"MeaningEn":"premises; grounds; campus","Level":3,"Frequency":10}
+{"Id":1282340,"Surface":"講堂","Readings":["こうどう"],"MeaningEn":"auditorium; lecture hall","Level":3,"Frequency":10}
+{"Id":1286050,"Surface":"告知","Readings":["こくち"],"MeaningEn":"notice; notification; announcement","Level":3,"Frequency":11}
+{"Id":1287280,"Surface":"穀物","Readings":["こくもつ"],"MeaningEn":"grain; cereal; corn","Level":3,"Frequency":11}
+{"Id":1291430,"Surface":"査察","Readings":["ささつ"],"MeaningEn":"inspection (for compliance); investigation (tax, etc.)","Level":3,"Frequency":2}
+{"Id":1294000,"Surface":"最小","Readings":["さいしょう"],"MeaningEn":"smallest (in size, degree, etc.); least; minimum","Level":3,"Frequency":14}
+{"Id":1296220,"Surface":"裁量","Readings":["さいりょう"],"MeaningEn":"discretion; judgement; judgment","Level":3,"Frequency":10}
+{"Id":1297680,"Surface":"作詞","Readings":["さくし"],"MeaningEn":"(writing) song lyrics","Level":3,"Frequency":12}
+{"Id":1302480,"Surface":"参戦","Readings":["さんせん"],"MeaningEn":"participation in a war; going to war","Level":3,"Frequency":13}
+{"Id":1304740,"Surface":"残留","Readings":["ざんりゅう"],"MeaningEn":"staying behind; remaining; residual","Level":3,"Frequency":5}
+{"Id":1309050,"Surface":"志","Readings":["こころざし","シリング"],"MeaningEn":"will; resolution; intention","Level":3,"Frequency":3}
+{"Id":1310530,"Surface":"枝","Readings":["えだ","し"],"MeaningEn":"branch; bough; limb","Level":3,"Frequency":5}
+{"Id":1312280,"Surface":"試みる","Readings":["こころみる"],"MeaningEn":"to try; to attempt; to have a go (at)","Level":3,"Frequency":26}
+{"Id":1313590,"Surface":"事による","Readings":["ことによる"],"MeaningEn":"depending on the circumstances","Level":3,"Frequency":null}
+{"Id":1316220,"Surface":"時刻","Readings":["じこく"],"MeaningEn":"time; (the) hour","Level":3,"Frequency":9}
+{"Id":1318370,"Surface":"自動化","Readings":["じどうか"],"MeaningEn":"automation","Level":3,"Frequency":null}
+{"Id":1321360,"Surface":"実態","Readings":["じったい"],"MeaningEn":"true state; actual condition; reality","Level":3,"Frequency":2}
+{"Id":1324940,"Surface":"主","Readings":["おも","しゅ","ぬし","にし","のし","す","あるじ","しゅう"],"MeaningEn":"chief; main; principal","Level":3,"Frequency":null}
+{"Id":1326800,"Surface":"取り上げる","Readings":["とりあげる"],"MeaningEn":"to pick up","Level":3,"Frequency":42}
+{"Id":1330080,"Surface":"受領","Readings":["じゅりょう","ずりょう","ずろう"],"MeaningEn":"receipt (of a letter, money, etc.); acceptance; receiving","Level":3,"Frequency":12}
+{"Id":1331830,"Surface":"就労","Readings":["しゅうろう"],"MeaningEn":"working; being employed; being hired","Level":3,"Frequency":9}
+{"Id":1334220,"Surface":"住民税","Readings":["じゅうみんぜい"],"MeaningEn":"municipal tax","Level":3,"Frequency":12}
+{"Id":1338600,"Surface":"出勤","Readings":["しゅっきん"],"MeaningEn":"going to work; leaving for work; attendance (at work)","Level":3,"Frequency":12}
+{"Id":1343050,"Surface":"初歩","Readings":["しょほ"],"MeaningEn":"basics; rudiments; elements","Level":3,"Frequency":22}
+{"Id":1345790,"Surface":"除名","Readings":["じょめい"],"MeaningEn":"striking off a name; dropping a name (from a list); expulsion","Level":3,"Frequency":12}
+{"Id":1350260,"Surface":"消息筋","Readings":["しょうそくすじ"],"MeaningEn":"informed circles","Level":3,"Frequency":10}
+{"Id":1351940,"Surface":"賞状","Readings":["しょうじょう"],"MeaningEn":"certificate of merit; testimonial","Level":3,"Frequency":10}
+{"Id":1356210,"Surface":"情","Readings":["じょう","なさけ"],"MeaningEn":"feelings; emotion; sentiment","Level":3,"Frequency":10}
+{"Id":1359260,"Surface":"信号機","Readings":["しんごうき"],"MeaningEn":"traffic light; traffic signal","Level":3,"Frequency":21}
+{"Id":1363100,"Surface":"申告","Readings":["しんこく"],"MeaningEn":"report; return (e.g. tax); statement","Level":3,"Frequency":5}
+{"Id":1367590,"Surface":"人工的","Readings":["じんこうてき"],"MeaningEn":"artificial; unnatural","Level":3,"Frequency":18}
+{"Id":1373750,"Surface":"寸前","Readings":["すんぜん"],"MeaningEn":"just before; on the verge of; on the brink of","Level":3,"Frequency":8}
+{"Id":1375610,"Surface":"成る","Readings":["なる"],"MeaningEn":"to become; to get; to grow","Level":3,"Frequency":34}
+{"Id":1377390,"Surface":"正常","Readings":["せいじょう"],"MeaningEn":"normal; regular","Level":3,"Frequency":2}
+{"Id":1380620,"Surface":"製鋼","Readings":["せいこう"],"MeaningEn":"steel manufacture","Level":3,"Frequency":12}
+{"Id":1382970,"Surface":"積む","Readings":["つむ"],"MeaningEn":"to pile up; to stack","Level":3,"Frequency":16}
+{"Id":1385900,"Surface":"折り返す","Readings":["おりかえす"],"MeaningEn":"to turn up (hem, sleeves, etc.); to fold back (e.g. a page)","Level":3,"Frequency":30}
+{"Id":1389730,"Surface":"宣伝","Readings":["せんでん"],"MeaningEn":"publicity; advertisement; advertising","Level":3,"Frequency":5}
+{"Id":1393680,"Surface":"前提","Readings":["ぜんてい"],"MeaningEn":"condition; assumption; prerequisite","Level":3,"Frequency":2}
+{"Id":1397630,"Surface":"組織","Readings":["そしき"],"MeaningEn":"organization; organisation; formation","Level":3,"Frequency":1}
+{"Id":1401490,"Surface":"総会","Readings":["そうかい"],"MeaningEn":"general meeting","Level":3,"Frequency":1}
+{"Id":1402840,"Surface":"送付","Readings":["そうふ"],"MeaningEn":"sending; forwarding; remitting","Level":3,"Frequency":20}
+{"Id":1405810,"Surface":"続行","Readings":["ぞっこう"],"MeaningEn":"continuation; continuance; going on","Level":3,"Frequency":18}
+{"Id":1409520,"Surface":"体質","Readings":["たいしつ"],"MeaningEn":"constitution (physical); physical make-up; predisposition (to disease)","Level":3,"Frequency":4}
+{"Id":1411300,"Surface":"退院","Readings":["たいいん"],"MeaningEn":"leaving hospital; discharge from hospital","Level":3,"Frequency":12}
+{"Id":1414990,"Surface":"大別","Readings":["たいべつ"],"MeaningEn":"general classification; broad categorization","Level":3,"Frequency":18}
+{"Id":1418210,"Surface":"担保","Readings":["たんぽ"],"MeaningEn":"security; guarantee; collateral","Level":3,"Frequency":4}
+{"Id":1420800,"Surface":"地域","Readings":["ちいき"],"MeaningEn":"area; region; district","Level":3,"Frequency":1}
+{"Id":1427100,"Surface":"著作権","Readings":["ちょさくけん"],"MeaningEn":"copyright","Level":3,"Frequency":8}
+{"Id":1431070,"Surface":"直進","Readings":["ちょくしん"],"MeaningEn":"going straight on; going straight ahead","Level":3,"Frequency":41}
+{"Id":1434270,"Surface":"低価格","Readings":["ていかかく"],"MeaningEn":"low price","Level":3,"Frequency":9}
+{"Id":1436400,"Surface":"提示","Readings":["ていじ"],"MeaningEn":"presentation (of a passport, ID, etc.); showing; production (e.g. of documents)","Level":3,"Frequency":10}
+{"Id":1441120,"Surface":"転勤","Readings":["てんきん"],"MeaningEn":"job transfer; job relocation; intra-company transfer","Level":3,"Frequency":11}
+{"Id":1445150,"Surface":"度","Readings":["たび","ど"],"MeaningEn":"time (three times, each time, etc.); times","Level":3,"Frequency":null}
+{"Id":1449790,"Surface":"統治","Readings":["とうち","とうじ"],"MeaningEn":"rule; reign; government","Level":3,"Frequency":4}
+{"Id":1454610,"Surface":"得票","Readings":["とくひょう"],"MeaningEn":"number of votes polled; poll votes","Level":3,"Frequency":4}
+{"Id":1457240,"Surface":"届け出","Readings":["とどけで"],"MeaningEn":"report; notification","Level":3,"Frequency":6}
+{"Id":1463860,"Surface":"日課","Readings":["にっか"],"MeaningEn":"daily routine; daily work; daily lesson","Level":3,"Frequency":20}
+{"Id":1467540,"Surface":"認可","Readings":["にんか"],"MeaningEn":"approval; license; licence","Level":3,"Frequency":5}
+{"Id":1470380,"Surface":"脳","Readings":["のう","なずき"],"MeaningEn":"brain","Level":3,"Frequency":3}
+{"Id":1474530,"Surface":"博愛","Readings":["はくあい"],"MeaningEn":"charity; benevolence; philanthropy","Level":3,"Frequency":32}
+{"Id":1479050,"Surface":"半額","Readings":["はんがく"],"MeaningEn":"half the amount (of money); half price; half fare","Level":3,"Frequency":10}
+{"Id":1483410,"Surface":"非難","Readings":["ひなん"],"MeaningEn":"criticism; blame; censure","Level":3,"Frequency":6}
+{"Id":1485520,"Surface":"飛行場","Readings":["ひこうじょう"],"MeaningEn":"airfield; airport; aerodrome","Level":3,"Frequency":14}
+{"Id":1490080,"Surface":"評論","Readings":["ひょうろん"],"MeaningEn":"criticism; critique; review","Level":3,"Frequency":8}
+{"Id":1492810,"Surface":"不順","Readings":["ふじゅん"],"MeaningEn":"irregular; unseasonable; changeable","Level":3,"Frequency":21}
+{"Id":1496350,"Surface":"付帯","Readings":["ふたい"],"MeaningEn":"incidental; ancillary; accessory","Level":3,"Frequency":17}
+{"Id":1500540,"Surface":"副賞","Readings":["ふくしょう"],"MeaningEn":"supplementary prize; additional prize; auxiliary prize","Level":3,"Frequency":11}
+{"Id":1502560,"Surface":"物質","Readings":["ぶっしつ","ものしち"],"MeaningEn":"material; substance","Level":3,"Frequency":3}
+{"Id":1508340,"Surface":"並び","Readings":["ならび"],"MeaningEn":"line; row; rank","Level":3,"Frequency":11}
+{"Id":1512200,"Surface":"返金","Readings":["へんきん"],"MeaningEn":"refund; repayment; reimbursement","Level":3,"Frequency":39}
+{"Id":1513470,"Surface":"保険金","Readings":["ほけんきん"],"MeaningEn":"insurance payout; insurance money","Level":3,"Frequency":8}
+{"Id":1515440,"Surface":"包囲","Readings":["ほうい"],"MeaningEn":"siege; encirclement; envelopment","Level":3,"Frequency":11}
+{"Id":1517040,"Surface":"方針","Readings":["ほうしん"],"MeaningEn":"policy; course; plan (of action)","Level":3,"Frequency":1}
+{"Id":1519610,"Surface":"望ましい","Readings":["のぞましい"],"MeaningEn":"desirable; hoped for; preferable","Level":3,"Frequency":19}
+{"Id":1525350,"Surface":"末広","Readings":["すえひろ"],"MeaningEn":"spreading out like an open fan","Level":3,"Frequency":22}
+{"Id":1528920,"Surface":"民衆","Readings":["みんしゅう"],"MeaningEn":"people; populace; masses","Level":3,"Frequency":7}
+{"Id":1530190,"Surface":"無職","Readings":["むしょく"],"MeaningEn":"without an occupation; unemployed; jobless","Level":3,"Frequency":4}
+{"Id":1533460,"Surface":"面子","Readings":["メンツ","めんこ"],"MeaningEn":"face; honour; honor","Level":3,"Frequency":null}
+{"Id":1538250,"Surface":"薬指","Readings":["くすりゆび"],"MeaningEn":"ring finger; third finger; fourth finger (esp. in piano-playing)","Level":3,"Frequency":38}
+{"Id":1541360,"Surface":"有志","Readings":["ゆうし"],"MeaningEn":"interested person; volunteer; supporter","Level":3,"Frequency":10}
+{"Id":1545020,"Surface":"預金","Readings":["よきん"],"MeaningEn":"deposit; bank account","Level":3,"Frequency":3}
+{"Id":1547150,"Surface":"養子","Readings":["ようし"],"MeaningEn":"adopted child (usu. male); son-in-law","Level":3,"Frequency":14}
+{"Id":1550190,"Surface":"裏","Readings":["うら","うち","り"],"MeaningEn":"opposite side; bottom; other side","Level":3,"Frequency":4}
+{"Id":1553150,"Surface":"旅客機","Readings":["りょかくき","りょかっき"],"MeaningEn":"passenger plane","Level":3,"Frequency":13}
+{"Id":1556760,"Surface":"冷やかす","Readings":["ひやかす"],"MeaningEn":"to banter; to make fun of; to jeer at","Level":3,"Frequency":31}
+{"Id":1560210,"Surface":"労","Readings":["ろう"],"MeaningEn":"labor; labour; toil","Level":3,"Frequency":23}
+{"Id":1562080,"Surface":"和語","Readings":["わご"],"MeaningEn":"Japanese language","Level":3,"Frequency":null}
+{"Id":1579690,"Surface":"借家","Readings":["しゃくや","しゃっか","かりや","かりいえ"],"MeaningEn":"rented house; house for rent","Level":3,"Frequency":16}
+{"Id":1583990,"Surface":"保育所","Readings":["ほいくしょ","ほいくじょ"],"MeaningEn":"nursery school; day care center; day nursery","Level":3,"Frequency":11}
+{"Id":1588720,"Surface":"海老","Readings":["えび"],"MeaningEn":"prawn; shrimp; lobster","Level":3,"Frequency":27}
+{"Id":1593290,"Surface":"小包","Readings":["こづつみ"],"MeaningEn":"parcel; package","Level":3,"Frequency":22}
+{"Id":1596570,"Surface":"率直","Readings":["そっちょく"],"MeaningEn":"frank; candid; straightforward","Level":3,"Frequency":5}
+{"Id":1599400,"Surface":"治る","Readings":["なおる"],"MeaningEn":"to get better; to get well; to recover (from an illness)","Level":3,"Frequency":26}
+{"Id":1602620,"Surface":"不始末","Readings":["ふしまつ"],"MeaningEn":"omission; failure; incompleteness","Level":3,"Frequency":33}
+{"Id":1606150,"Surface":"世論","Readings":["よろん","せろん","せいろん"],"MeaningEn":"public opinion; popular voice; public sentiment","Level":3,"Frequency":2}
+{"Id":1609640,"Surface":"軽はずみ","Readings":["かるはずみ","かろはずみ"],"MeaningEn":"thoughtless; rash; hasty","Level":3,"Frequency":46}
+{"Id":1611870,"Surface":"無害","Readings":["むがい"],"MeaningEn":"harmless","Level":3,"Frequency":30}
+{"Id":1613620,"Surface":"演出家","Readings":["えんしゅつか"],"MeaningEn":"director (of a film, play, etc.)","Level":3,"Frequency":10}
+{"Id":1619510,"Surface":"退場","Readings":["たいじょう"],"MeaningEn":"leaving (a hall, meeting, stadium, etc.); exit; walkout","Level":3,"Frequency":12}
+{"Id":1629210,"Surface":"安芸","Readings":["あき"],"MeaningEn":"Aki (former province located in the west of present-day Hiroshima Prefecture)","Level":3,"Frequency":13}
+{"Id":1630950,"Surface":"現行犯","Readings":["げんこうはん"],"MeaningEn":"flagrante delicto; caught red-handed","Level":3,"Frequency":8}
+{"Id":1643510,"Surface":"老い","Readings":["おい"],"MeaningEn":"old age; ageing; aging","Level":3,"Frequency":13}
+{"Id":1655170,"Surface":"預貯金","Readings":["よちょきん"],"MeaningEn":"deposits and savings; bank account","Level":3,"Frequency":11}
+{"Id":1658160,"Surface":"市民社会","Readings":["しみんしゃかい"],"MeaningEn":"civil society","Level":3,"Frequency":24}
+{"Id":1661430,"Surface":"底流","Readings":["ていりゅう"],"MeaningEn":"undercurrent","Level":3,"Frequency":16}
+{"Id":1704300,"Surface":"転戦","Readings":["てんせん"],"MeaningEn":"moving from one battlefield to another; fighting on successive fronts; fighting in various battles","Level":3,"Frequency":24}
+{"Id":1743850,"Surface":"小児病","Readings":["しょうにびょう"],"MeaningEn":"childhood diseases","Level":3,"Frequency":24}
+{"Id":1764250,"Surface":"成案","Readings":["せいあん"],"MeaningEn":"definite plan","Level":3,"Frequency":14}
+{"Id":1794180,"Surface":"養老","Readings":["ようろう"],"MeaningEn":"making provision for the elderly; making provision for one's old age","Level":3,"Frequency":24}
+{"Id":1827400,"Surface":"肉体的","Readings":["にくたいてき"],"MeaningEn":"bodily; physical; corporeal","Level":3,"Frequency":16}
+{"Id":1943170,"Surface":"提供者","Readings":["ていきょうしゃ"],"MeaningEn":"donor; contributor; provider","Level":3,"Frequency":10}
+{"Id":1001720,"Surface":"お願いします","Readings":["おねがいします"],"MeaningEn":"please","Level":4,"Frequency":null}
+{"Id":1152990,"Surface":"圧巻","Readings":["あっかん"],"MeaningEn":"highlight; best part","Level":4,"Frequency":22}
+{"Id":1157310,"Surface":"し続ける","Readings":["しつづける"],"MeaningEn":"to continue to do; to persist in doing","Level":4,"Frequency":null}
+{"Id":1159020,"Surface":"違和感","Readings":["いわかん"],"MeaningEn":"uncomfortable feeling; feeling out of place; sense of discomfort","Level":4,"Frequency":12}
+{"Id":1163570,"Surface":"一審","Readings":["いっしん"],"MeaningEn":"first instance; first trial","Level":4,"Frequency":8}
+{"Id":1168720,"Surface":"因子","Readings":["いんし"],"MeaningEn":"factor","Level":4,"Frequency":16}
+{"Id":1174020,"Surface":"栄養士","Readings":["えいようし"],"MeaningEn":"dietitian; (licensed) nutritionist","Level":4,"Frequency":16}
+{"Id":1176750,"Surface":"沿線","Readings":["えんせん"],"MeaningEn":"places alongside a railway line, bus route, major thoroughfare, etc.","Level":4,"Frequency":16}
+{"Id":1179880,"Surface":"応急","Readings":["おうきゅう"],"MeaningEn":"emergency fix; tentative measure; temporary solution","Level":4,"Frequency":15}
+{"Id":1183590,"Surface":"穏やか","Readings":["おだやか"],"MeaningEn":"calm; quiet; gentle","Level":4,"Frequency":10}
+{"Id":1192110,"Surface":"家政婦","Readings":["かせいふ"],"MeaningEn":"housekeeper; maid","Level":4,"Frequency":19}
+{"Id":1196330,"Surface":"過当","Readings":["かとう"],"MeaningEn":"excessive; exorbitant","Level":4,"Frequency":18}
+{"Id":1200110,"Surface":"快調","Readings":["かいちょう"],"MeaningEn":"good (condition); going well; fine","Level":4,"Frequency":19}
+{"Id":1203810,"Surface":"外傷","Readings":["がいしょう"],"MeaningEn":"external injury; external wound; (physical) trauma","Level":4,"Frequency":18}
+{"Id":1205620,"Surface":"核弾頭","Readings":["かくだんとう"],"MeaningEn":"nuclear warhead","Level":4,"Frequency":12}
+{"Id":1209580,"Surface":"瓦","Readings":["かわら","グラム"],"MeaningEn":"tile (e.g. roof)","Level":4,"Frequency":9}
+{"Id":1212440,"Surface":"感触","Readings":["かんしょく"],"MeaningEn":"feel (of something); touch; texture","Level":4,"Frequency":12}
+{"Id":1214630,"Surface":"肝","Readings":["きも"],"MeaningEn":"liver; innards","Level":4,"Frequency":4}
+{"Id":1216850,"Surface":"含み","Readings":["ふくみ"],"MeaningEn":"implication; hidden meaning; latitude","Level":4,"Frequency":6}
+{"Id":1220310,"Surface":"既に","Readings":["すでに","すんでに"],"MeaningEn":"already","Level":4,"Frequency":4}
+{"Id":1223490,"Surface":"貴金属","Readings":["ききんぞく"],"MeaningEn":"precious metal","Level":4,"Frequency":14}
+{"Id":1225880,"Surface":"義母","Readings":["ぎぼ","はは"],"MeaningEn":"mother-in-law","Level":4,"Frequency":17}
+{"Id":1229060,"Surface":"救う","Readings":["すくう"],"MeaningEn":"to rescue (someone); to save; to help (out of a difficulty)","Level":4,"Frequency":15}
+{"Id":1232440,"Surface":"拠点","Readings":["きょてん"],"MeaningEn":"base (of operations); site; location","Level":4,"Frequency":3}
+{"Id":1235910,"Surface":"叫ぶ","Readings":["さけぶ"],"MeaningEn":"to shout; to cry (out); to scream","Level":4,"Frequency":12}
+{"Id":1238660,"Surface":"驚き","Readings":["おどろき"],"MeaningEn":"surprise; astonishment; wonder","Level":4,"Frequency":9}
+{"Id":1241880,"Surface":"緊張","Readings":["きんちょう"],"MeaningEn":"tension; strain; nervousness","Level":4,"Frequency":3}
+{"Id":1246060,"Surface":"空輸","Readings":["くうゆ"],"MeaningEn":"air transport; air lift; airlift","Level":4,"Frequency":17}
+{"Id":1249790,"Surface":"刑法","Readings":["けいほう"],"MeaningEn":"criminal law; penal code","Level":4,"Frequency":11}
+{"Id":1251830,"Surface":"継投","Readings":["けいとう"],"MeaningEn":"relieving the (starting) pitcher","Level":4,"Frequency":8}
+{"Id":1254440,"Surface":"潔い","Readings":["いさぎよい"],"MeaningEn":"gracious (defeat, apology, etc.); graceful; honourable (e.g. death)","Level":4,"Frequency":29}
+{"Id":1257150,"Surface":"堅持","Readings":["けんじ"],"MeaningEn":"adhering to (a view, policy, etc.); sticking to; holding fast to","Level":4,"Frequency":10}
+{"Id":1259990,"Surface":"見舞う","Readings":["みまう"],"MeaningEn":"to visit and comfort or console; to go to see (e.g. someone in hospital); to ask after (e.g. someone's health)","Level":4,"Frequency":8}
+{"Id":1263400,"Surface":"玄関","Readings":["げんかん"],"MeaningEn":"entrance; front door; entryway","Level":4,"Frequency":5}
+{"Id":1267140,"Surface":"故意","Readings":["こい"],"MeaningEn":"intent; intention; bad faith","Level":4,"Frequency":17}
+{"Id":1271090,"Surface":"語源","Readings":["ごげん"],"MeaningEn":"origin of a word; derivation of a word; etymology","Level":4,"Frequency":23}
+{"Id":1274460,"Surface":"公認会計士","Readings":["こうにんかいけいし"],"MeaningEn":"certified public accountant","Level":4,"Frequency":23}
+{"Id":1278950,"Surface":"抗争","Readings":["こうそう"],"MeaningEn":"rivalry; feud; conflict","Level":4,"Frequency":5}
+{"Id":1280640,"Surface":"硬派","Readings":["こうは"],"MeaningEn":"hard-liners; diehards; hawks","Level":4,"Frequency":8}
+{"Id":1282710,"Surface":"鋼材","Readings":["こうざい"],"MeaningEn":"steel material","Level":4,"Frequency":15}
+{"Id":1285890,"Surface":"刻む","Readings":["きざむ"],"MeaningEn":"to mince; to cut fine; to chop up","Level":4,"Frequency":14}
+{"Id":1289900,"Surface":"懇談","Readings":["こんだん"],"MeaningEn":"friendly chat; relaxed conversation; informal meeting","Level":4,"Frequency":3}
+{"Id":1291980,"Surface":"座布団","Readings":["ざぶとん"],"MeaningEn":"zabuton; flat floor cushion used when sitting or kneeling; usu. rectangular","Level":4,"Frequency":27}
+{"Id":1294830,"Surface":"採択","Readings":["さいたく"],"MeaningEn":"adoption; selection; choice","Level":4,"Frequency":7}
+{"Id":1297790,"Surface":"作製","Readings":["さくせい"],"MeaningEn":"manufacture; production","Level":4,"Frequency":28}
+{"Id":1302300,"Surface":"参考書","Readings":["さんこうしょ"],"MeaningEn":"reference book; study-aid book; supplemental textbook","Level":4,"Frequency":null}
+{"Id":1306840,"Surface":"史実","Readings":["しじつ"],"MeaningEn":"historical fact","Level":4,"Frequency":22}
+{"Id":1310380,"Surface":"施策","Readings":["しさく"],"MeaningEn":"policy; measure","Level":4,"Frequency":6}
+{"Id":1312150,"Surface":"視力","Readings":["しりょく"],"MeaningEn":"eyesight; vision; visual acuity","Level":4,"Frequency":14}
+{"Id":1315770,"Surface":"持久","Readings":["じきゅう"],"MeaningEn":"endurance; persistence","Level":4,"Frequency":24}
+{"Id":1319640,"Surface":"執行猶予","Readings":["しっこうゆうよ"],"MeaningEn":"stay of execution; suspended sentence","Level":4,"Frequency":9}
+{"Id":1322810,"Surface":"社会福祉","Readings":["しゃかいふくし"],"MeaningEn":"social welfare","Level":4,"Frequency":7}
+{"Id":1327060,"Surface":"取締役会","Readings":["とりしまりやくかい"],"MeaningEn":"board of directors","Level":4,"Frequency":6}
+{"Id":1330020,"Surface":"受難","Readings":["じゅなん"],"MeaningEn":"sufferings; ordeals; agony","Level":4,"Frequency":19}
+{"Id":1332240,"Surface":"修道院","Readings":["しゅうどういん"],"MeaningEn":"monastery; convent; cloister","Level":4,"Frequency":21}
+{"Id":1336860,"Surface":"重要文化財","Readings":["じゅうようぶんかざい"],"MeaningEn":"important cultural property; important cultural asset","Level":4,"Frequency":21}
+{"Id":1341860,"Surface":"純益","Readings":["じゅんえき"],"MeaningEn":"clear profit; net income; net profit","Level":4,"Frequency":19}
+{"Id":1344620,"Surface":"助産婦","Readings":["じょさんぷ"],"MeaningEn":"midwife","Level":4,"Frequency":20}
+{"Id":1349040,"Surface":"少将","Readings":["しょうしょう"],"MeaningEn":"major general; rear admiral; air commodore","Level":4,"Frequency":21}
+{"Id":1351120,"Surface":"省略","Readings":["しょうりゃく"],"MeaningEn":"omission; leaving out","Level":4,"Frequency":32}
+{"Id":1355290,"Surface":"乗車券","Readings":["じょうしゃけん"],"MeaningEn":"ticket (for bus, train, etc.); passenger ticket","Level":4,"Frequency":28}
+{"Id":1357450,"Surface":"織物","Readings":["おりもの"],"MeaningEn":"textile; fabric","Level":4,"Frequency":18}
+{"Id":1360410,"Surface":"審判","Readings":["しんぱん","しんばん"],"MeaningEn":"judgement; judgment; decision","Level":4,"Frequency":5}
+{"Id":1364730,"Surface":"神聖","Readings":["しんせい"],"MeaningEn":"holiness; sacredness; sanctity","Level":4,"Frequency":21}
+{"Id":1367890,"Surface":"人事異動","Readings":["じんじいどう"],"MeaningEn":"personnel change; personnel shift; reshuffle","Level":4,"Frequency":22}
+{"Id":1371810,"Surface":"水増し","Readings":["みずまし"],"MeaningEn":"dilution; watering down","Level":4,"Frequency":16}
+{"Id":1376020,"Surface":"政治力","Readings":["せいじりょく"],"MeaningEn":"political strength","Level":4,"Frequency":15}
+{"Id":1379690,"Surface":"盛り上がる","Readings":["もりあがる"],"MeaningEn":"to swell; to rise; to bulge","Level":4,"Frequency":29}
+{"Id":1382170,"Surface":"税法","Readings":["ぜいほう"],"MeaningEn":"taxation law","Level":4,"Frequency":13}
+{"Id":1386420,"Surface":"説く","Readings":["とく"],"MeaningEn":"to explain; to preach; to advocate","Level":4,"Frequency":null}
+{"Id":1389920,"Surface":"専門的","Readings":["せんもんてき"],"MeaningEn":"technical; specialist; professional","Level":4,"Frequency":14}
+{"Id":1392080,"Surface":"船舶","Readings":["せんぱく"],"MeaningEn":"vessel; ship; shipping","Level":4,"Frequency":8}
+{"Id":1396550,"Surface":"狙い","Readings":["ねらい"],"MeaningEn":"aim (of a gun, bow, etc.)","Level":4,"Frequency":2}
+{"Id":1399690,"Surface":"捜索","Readings":["そうさく"],"MeaningEn":"search (esp. for someone or something missing); manhunt","Level":4,"Frequency":5}
+{"Id":1402860,"Surface":"送別会","Readings":["そうべつかい"],"MeaningEn":"farewell party","Level":4,"Frequency":null}
+{"Id":1405900,"Surface":"卒業後","Readings":["そつぎょうご"],"MeaningEn":"after graduation","Level":4,"Frequency":null}
+{"Id":1409290,"Surface":"体外受精","Readings":["たいがいじゅせい"],"MeaningEn":"in vitro fertilization; in vitro fertilisation; IVF","Level":4,"Frequency":16}
+{"Id":1411390,"Surface":"退治","Readings":["たいじ"],"MeaningEn":"extermination; elimination; eradication","Level":4,"Frequency":20}
+{"Id":1415520,"Surface":"滝","Readings":["たき"],"MeaningEn":"waterfall","Level":4,"Frequency":10}
+{"Id":1419530,"Surface":"弾力","Readings":["だんりょく"],"MeaningEn":"elasticity; flexibility","Level":4,"Frequency":10}
+{"Id":1421330,"Surface":"地蔵","Readings":["じぞう"],"MeaningEn":"Kshitigarbha (bodhisattva who looks over children, travellers and the underworld); Ksitigarbha; Jizō","Level":4,"Frequency":21}
+{"Id":1424720,"Surface":"中性子","Readings":["ちゅうせいし"],"MeaningEn":"neutron","Level":4,"Frequency":20}
+{"Id":1427840,"Surface":"張り出す","Readings":["はりだす"],"MeaningEn":"to project; to overhang; to stick out","Level":4,"Frequency":30}
+{"Id":1430710,"Surface":"直営","Readings":["ちょくえい"],"MeaningEn":"direct management","Level":4,"Frequency":17}
+{"Id":1433410,"Surface":"通信網","Readings":["つうしんもう"],"MeaningEn":"communications network","Level":4,"Frequency":12}
+{"Id":1436420,"Surface":"提唱","Readings":["ていしょう"],"MeaningEn":"advocacy; proposal","Level":4,"Frequency":14}
+{"Id":1437710,"Surface":"撤回","Readings":["てっかい"],"MeaningEn":"withdrawal; retraction; revocation","Level":4,"Frequency":7}
+{"Id":1442520,"Surface":"殿下","Readings":["でんか"],"MeaningEn":"Your Highness; His Highness; Her Highness","Level":4,"Frequency":4}
+{"Id":1447390,"Surface":"搭載","Readings":["とうさい"],"MeaningEn":"loading (on a ship); equipping (an aircraft, car, etc.) with; being equipped with","Level":4,"Frequency":11}
+{"Id":1451630,"Surface":"動揺","Readings":["どうよう"],"MeaningEn":"shaking; trembling; pitching","Level":4,"Frequency":11}
+{"Id":1455170,"Surface":"特徴","Readings":["とくちょう"],"MeaningEn":"feature; trait; characteristic","Level":4,"Frequency":2}
+{"Id":1460890,"Surface":"難解","Readings":["なんかい"],"MeaningEn":"difficult to understand; unintelligible; abstruse","Level":4,"Frequency":16}
+{"Id":1467350,"Surface":"妊娠","Readings":["にんしん"],"MeaningEn":"pregnancy; conception; gestation","Level":4,"Frequency":7}
+{"Id":1469970,"Surface":"濃度","Readings":["のうど"],"MeaningEn":"concentration; density","Level":4,"Frequency":7}
+{"Id":1472360,"Surface":"排出","Readings":["はいしゅつ"],"MeaningEn":"discharge; evacuation; emission (e.g. of CO2)","Level":4,"Frequency":7}
+{"Id":1474800,"Surface":"拍車","Readings":["はくしゃ"],"MeaningEn":"(riding) spur","Level":4,"Frequency":7}
+{"Id":1478730,"Surface":"判明","Readings":["はんめい"],"MeaningEn":"becoming clear; coming to light; being ascertained","Level":4,"Frequency":14}
+{"Id":1483290,"Surface":"悲惨","Readings":["ひさん"],"MeaningEn":"disastrous; tragic; miserable","Level":4,"Frequency":10}
+{"Id":1484600,"Surface":"費やす","Readings":["ついやす"],"MeaningEn":"to spend; to expend; to consume","Level":4,"Frequency":32}
+{"Id":1489940,"Surface":"表裏","Readings":["ひょうり","おもてうら"],"MeaningEn":"front and back; inside and outside; two sides","Level":4,"Frequency":19}
+{"Id":1491950,"Surface":"不況","Readings":["ふきょう"],"MeaningEn":"(economic) depression; recession; slump","Level":4,"Frequency":1}
+{"Id":1495350,"Surface":"不良品","Readings":["ふりょうひん"],"MeaningEn":"inferior goods; defective product; defective goods","Level":4,"Frequency":null}
+{"Id":1499650,"Surface":"封鎖","Readings":["ふうさ"],"MeaningEn":"blockade; lockdown; sealing off (an area)","Level":4,"Frequency":11}
+{"Id":1502500,"Surface":"物好き","Readings":["ものずき"],"MeaningEn":"(idle) curiosity; fancifulness; eccentricity","Level":4,"Frequency":45}
+{"Id":1506120,"Surface":"併殺","Readings":["へいさつ"],"MeaningEn":"double play","Level":4,"Frequency":9}
+{"Id":1508940,"Surface":"米穀","Readings":["べいこく"],"MeaningEn":"rice","Level":4,"Frequency":14}
+{"Id":1512580,"Surface":"便秘","Readings":["べんぴ"],"MeaningEn":"constipation","Level":4,"Frequency":27}
+{"Id":1514700,"Surface":"補足","Readings":["ほそく"],"MeaningEn":"supplement; complement","Level":4,"Frequency":22}
+{"Id":1517280,"Surface":"法師","Readings":["ほうし"],"MeaningEn":"Buddhist priest; bonze","Level":4,"Frequency":24}
+{"Id":1520240,"Surface":"防音","Readings":["ぼうおん"],"MeaningEn":"soundproofing","Level":4,"Frequency":21}
+{"Id":1524500,"Surface":"埋める","Readings":["うめる","うずめる"],"MeaningEn":"to bury (e.g. in the ground)","Level":4,"Frequency":9}
+{"Id":1527570,"Surface":"未熟児","Readings":["みじゅくじ"],"MeaningEn":"premature baby","Level":4,"Frequency":22}
+{"Id":1529660,"Surface":"無縁","Readings":["むえん"],"MeaningEn":"unrelated; unconnected; irrelevant","Level":4,"Frequency":8}
+{"Id":1532480,"Surface":"明治時代","Readings":["めいじじだい"],"MeaningEn":"Meiji period (1868-1912)","Level":4,"Frequency":null}
+{"Id":1535340,"Surface":"目覚まし","Readings":["めざまし"],"MeaningEn":"alarm clock","Level":4,"Frequency":38}
+{"Id":1539660,"Surface":"勇ましい","Readings":["いさましい"],"MeaningEn":"brave; valiant; gallant","Level":4,"Frequency":45}
+{"Id":1544470,"Surface":"余波","Readings":["よは","なごり"],"MeaningEn":"waves that remain after the wind has subsided","Level":4,"Frequency":15}
+{"Id":1546740,"Surface":"要綱","Readings":["ようこう"],"MeaningEn":"main principle; gist; general plan","Level":4,"Frequency":7}
+{"Id":1548390,"Surface":"頼り","Readings":["たより"],"MeaningEn":"reliance; dependence","Level":4,"Frequency":7}
+{"Id":1550650,"Surface":"裏方","Readings":["うらかた"],"MeaningEn":"someone working behind-the-scenes; scene shifter","Level":4,"Frequency":17}
+{"Id":1553250,"Surface":"旅費","Readings":["りょひ"],"MeaningEn":"travel expenses","Level":4,"Frequency":14}
+{"Id":1555640,"Surface":"臨床","Readings":["りんしょう"],"MeaningEn":"clinical (e.g. pathology, training, trial)","Level":4,"Frequency":6}
+{"Id":1558670,"Surface":"恋","Readings":["こい"],"MeaningEn":"(romantic) love","Level":4,"Frequency":6}
+{"Id":1561640,"Surface":"論ずる","Readings":["ろんずる"],"MeaningEn":"to discuss; to talk about; to deal with (a topic)","Level":4,"Frequency":27}
+{"Id":1577985,"Surface":"居る","Readings":["おる","いる"],"MeaningEn":"to be (animate); to be; to exist","Level":4,"Frequency":19}
+{"Id":1581330,"Surface":"足跡","Readings":["あしあと","そくせき"],"MeaningEn":"footprints","Level":4,"Frequency":10}
+{"Id":1584600,"Surface":"密入国","Readings":["みつにゅうこく","みつにゅうごく"],"MeaningEn":"smuggling oneself into a country; illegal immigration","Level":4,"Frequency":22}
+{"Id":1588060,"Surface":"受付","Readings":["うけつけ"],"MeaningEn":"reception (desk); information desk; receptionist","Level":4,"Frequency":null}
+{"Id":1590325,"Surface":"仮設","Readings":["かせつ"],"MeaningEn":"temporary construction; temporary establishment; provisional construction","Level":4,"Frequency":13}
+{"Id":1593670,"Surface":"探す","Readings":["さがす"],"MeaningEn":"to search for; to look for; to hunt for","Level":4,"Frequency":16}
+{"Id":1596370,"Surface":"相互","Readings":["そうご"],"MeaningEn":"mutual; reciprocal","Level":4,"Frequency":2}
+{"Id":1599370,"Surface":"内情","Readings":["ないじょう"],"MeaningEn":"internal conditions; true state of affairs","Level":4,"Frequency":21}
+{"Id":1603140,"Surface":"部署","Readings":["ぶしょ"],"MeaningEn":"one's post; one's station; department","Level":4,"Frequency":18}
+{"Id":1606280,"Surface":"了承","Readings":["りょうしょう"],"MeaningEn":"acknowledgement; acknowledgment; understanding","Level":4,"Frequency":4}
+{"Id":1610120,"Surface":"速達便","Readings":["そくたつびん"],"MeaningEn":"special delivery mail; express delivery post","Level":4,"Frequency":null}
+{"Id":1611520,"Surface":"防戦","Readings":["ぼうせん"],"MeaningEn":"defensive fight (battle)","Level":4,"Frequency":22}
+{"Id":1612900,"Surface":"にも関わらず","Readings":["にもかかわらず"],"MeaningEn":"in spite of; despite; although","Level":4,"Frequency":null}
+{"Id":1614230,"Surface":"管財","Readings":["かんざい"],"MeaningEn":"administration of property; custodianship; receivership","Level":4,"Frequency":19}
+{"Id":1619830,"Surface":"特設","Readings":["とくせつ"],"MeaningEn":"setting up specially; special installation","Level":4,"Frequency":16}
+{"Id":1630300,"Surface":"近衛","Readings":["このえ"],"MeaningEn":"Imperial Guards","Level":4,"Frequency":16}
+{"Id":1631210,"Surface":"口頭弁論","Readings":["こうとうべんろん"],"MeaningEn":"oral proceedings; oral pleadings","Level":4,"Frequency":16}
+{"Id":1637960,"Surface":"実刑","Readings":["じっけい"],"MeaningEn":"prison sentence (without a stay of execution)","Level":4,"Frequency":11}
+{"Id":1647760,"Surface":"遊覧","Readings":["ゆうらん"],"MeaningEn":"sightseeing","Level":4,"Frequency":24}
+{"Id":1657620,"Surface":"混ぜ合わす","Readings":["まぜあわす"],"MeaningEn":"to mix together; to blend; to compound","Level":4,"Frequency":18}
+{"Id":1658830,"Surface":"社会復帰","Readings":["しゃかいふっき"],"MeaningEn":"rehabilitation (in society)","Level":4,"Frequency":20}
+{"Id":1673220,"Surface":"無策","Readings":["むさく"],"MeaningEn":"lack of policy; having no measures; lacking means","Level":4,"Frequency":21}
+{"Id":1708440,"Surface":"総当たり","Readings":["そうあたり"],"MeaningEn":"round robin","Level":4,"Frequency":22}
+{"Id":1730930,"Surface":"人間像","Readings":["にんげんぞう"],"MeaningEn":"image of (an ideal) person","Level":4,"Frequency":24}
+{"Id":1751230,"Surface":"精神障害","Readings":["せいしんしょうがい"],"MeaningEn":"mental disorder; mental disability; mental illness","Level":4,"Frequency":18}
+{"Id":1785070,"Surface":"製鉄所","Readings":["せいてつじょ","せいてつしょ"],"MeaningEn":"ironworks; steelworks","Level":4,"Frequency":15}
+{"Id":1000620,"Surface":"否々","Readings":["いやいや","いえいえ"],"MeaningEn":"no!; no no!; no, not at all","Level":5,"Frequency":null}
+{"Id":1040400,"Surface":"ガラス張り","Readings":["ガラスばり"],"MeaningEn":"glazing; fitting with glass","Level":5,"Frequency":null}
+{"Id":1153260,"Surface":"圧倒","Readings":["あっとう"],"MeaningEn":"to overwhelm (e.g. an opponent); to overpower; to crush","Level":5,"Frequency":14}
+{"Id":1156990,"Surface":"易い","Readings":["やすい"],"MeaningEn":"easy","Level":5,"Frequency":null}
+{"Id":1164350,"Surface":"一掃","Readings":["いっそう"],"MeaningEn":"clean sweep; purging; doing away with","Level":5,"Frequency":13}
+{"Id":1172160,"Surface":"雨漏り","Readings":["あまもり"],"MeaningEn":"roof leak","Level":5,"Frequency":34}
+{"Id":1176090,"Surface":"円筒","Readings":["えんとう"],"MeaningEn":"cylinder","Level":5,"Frequency":19}
+{"Id":1178500,"Surface":"鉛","Readings":["なまり"],"MeaningEn":"lead (Pb)","Level":5,"Frequency":13}
+{"Id":1182940,"Surface":"乙","Readings":["おつ","きのと","おと"],"MeaningEn":"(the) second (party, rank, etc.); B (grade); the latter","Level":5,"Frequency":22}
+{"Id":1192620,"Surface":"寡占","Readings":["かせん"],"MeaningEn":"oligopoly; control of a market","Level":5,"Frequency":22}
+{"Id":1196290,"Surface":"過渡期","Readings":["かとき"],"MeaningEn":"transition period","Level":5,"Frequency":17}
+{"Id":1199930,"Surface":"壊滅","Readings":["かいめつ"],"MeaningEn":"(complete) destruction; annihilation; devastation","Level":5,"Frequency":13}
+{"Id":1201720,"Surface":"海浜","Readings":["かいひん"],"MeaningEn":"seashore; seaside; beach","Level":5,"Frequency":21}
+{"Id":1205690,"Surface":"核分裂","Readings":["かくぶんれつ"],"MeaningEn":"nuclear fission","Level":5,"Frequency":19}
+{"Id":1208280,"Surface":"活況","Readings":["かっきょう"],"MeaningEn":"activity; briskness; prosperity","Level":5,"Frequency":19}
+{"Id":1210620,"Surface":"勘違い","Readings":["かんちがい"],"MeaningEn":"misunderstanding; mistaken idea; wrong guess","Level":5,"Frequency":27}
+{"Id":1212880,"Surface":"敢行","Readings":["かんこう"],"MeaningEn":"decisive action; going through with; daring to do","Level":5,"Frequency":23}
+{"Id":1214650,"Surface":"肝硬変","Readings":["かんこうへん"],"MeaningEn":"cirrhosis (of the liver)","Level":5,"Frequency":18}
+{"Id":1217200,"Surface":"眼差し","Readings":["まなざし"],"MeaningEn":"(a) look; gaze","Level":5,"Frequency":null}
+{"Id":1220020,"Surface":"幾何学","Readings":["きかがく"],"MeaningEn":"geometry","Level":5,"Frequency":24}
+{"Id":1222400,"Surface":"気絶","Readings":["きぜつ"],"MeaningEn":"faint; fainting; losing consciousness","Level":5,"Frequency":43}
+{"Id":1224110,"Surface":"騎士","Readings":["きし"],"MeaningEn":"(medieval) knight","Level":5,"Frequency":24}
+{"Id":1227110,"Surface":"逆上せる","Readings":["のぼせる"],"MeaningEn":"to feel dizzy; to have blood rush to one's head","Level":5,"Frequency":null}
+{"Id":1232170,"Surface":"巨体","Readings":["きょたい"],"MeaningEn":"huge body; large build","Level":5,"Frequency":23}
+{"Id":1236650,"Surface":"恐らく","Readings":["おそらく"],"MeaningEn":"probably; (most) likely; in all likelihood","Level":5,"Frequency":15}
+{"Id":1238700,"Surface":"驚異","Readings":["きょうい"],"MeaningEn":"wonder; miracle; amazement","Level":5,"Frequency":14}
+{"Id":1243230,"Surface":"金網","Readings":["かなあみ"],"MeaningEn":"wire netting; wire mesh; wire gauze","Level":5,"Frequency":22}
+{"Id":1246600,"Surface":"屈辱","Readings":["くつじょく"],"MeaningEn":"disgrace; humiliation","Level":5,"Frequency":13}
+{"Id":1250580,"Surface":"憩い","Readings":["いこい"],"MeaningEn":"rest; relaxation","Level":5,"Frequency":24}
+{"Id":1252400,"Surface":"警察官","Readings":["けいさつかん"],"MeaningEn":"police officer; policeman; policewoman","Level":5,"Frequency":null}
+{"Id":1254090,"Surface":"欠片","Readings":["かけら"],"MeaningEn":"fragment; broken piece; chip","Level":5,"Frequency":null}
+{"Id":1257260,"Surface":"嫌がらせ","Readings":["いやがらせ"],"MeaningEn":"harassment; pestering","Level":5,"Frequency":15}
+{"Id":1260260,"Surface":"賢い","Readings":["かしこい"],"MeaningEn":"wise; clever; smart","Level":5,"Frequency":30}
+{"Id":1263150,"Surface":"減価償却","Readings":["げんかしょうきゃく"],"MeaningEn":"depreciation","Level":5,"Frequency":24}
+{"Id":1267320,"Surface":"湖畔","Readings":["こはん"],"MeaningEn":"lakeside; lakeshore; lakefront","Level":5,"Frequency":16}
+{"Id":1272430,"Surface":"交通網","Readings":["こうつうもう"],"MeaningEn":"transportation network; transport network; traffic network","Level":5,"Frequency":23}
+{"Id":1278670,"Surface":"広範囲","Readings":["こうはんい"],"MeaningEn":"extensive; vast range; wide scope","Level":5,"Frequency":24}
+{"Id":1279700,"Surface":"構える","Readings":["かまえる"],"MeaningEn":"to set up (a house, store, etc.); to build; to establish","Level":5,"Frequency":null}
+{"Id":1281610,"Surface":"荒波","Readings":["あらなみ"],"MeaningEn":"raging waves; stormy seas","Level":5,"Frequency":21}
+{"Id":1285490,"Surface":"豪雨","Readings":["ごうう"],"MeaningEn":"torrential rain; heavy rain; cloudburst","Level":5,"Frequency":17}
+{"Id":1290310,"Surface":"混ぜる","Readings":["まぜる"],"MeaningEn":"to mix; to stir; to blend","Level":5,"Frequency":38}
+{"Id":1292750,"Surface":"再婚","Readings":["さいこん"],"MeaningEn":"second marriage; remarriage","Level":5,"Frequency":22}
+{"Id":1295290,"Surface":"祭壇","Readings":["さいだん"],"MeaningEn":"altar","Level":5,"Frequency":21}
+{"Id":1299180,"Surface":"殺虫剤","Readings":["さっちゅうざい"],"MeaningEn":"insecticide; pesticide","Level":5,"Frequency":16}
+{"Id":1306390,"Surface":"刺さる","Readings":["ささる"],"MeaningEn":"to stick into (of something with a sharp point); to prick; to pierce","Level":5,"Frequency":24}
+{"Id":1311300,"Surface":"私たち","Readings":["わたしたち","わたくしたち"],"MeaningEn":"we; us","Level":5,"Frequency":null}
+{"Id":1316070,"Surface":"時期尚早","Readings":["じきしょうそう"],"MeaningEn":"premature","Level":5,"Frequency":13}
+{"Id":1320490,"Surface":"湿度","Readings":["しつど"],"MeaningEn":"humidity","Level":5,"Frequency":15}
+{"Id":1323350,"Surface":"蛇","Readings":["へび","じゃ","くちなわ"],"MeaningEn":"snake","Level":5,"Frequency":16}
+{"Id":1328090,"Surface":"手袋","Readings":["てぶくろ"],"MeaningEn":"glove; mitten; mitt","Level":5,"Frequency":17}
+{"Id":1330420,"Surface":"樹齢","Readings":["じゅれい"],"MeaningEn":"age of a tree","Level":5,"Frequency":20}
+{"Id":1334650,"Surface":"十字架","Readings":["じゅうじか"],"MeaningEn":"cross (for crucifixion); the Cross (of Christ)","Level":5,"Frequency":21}
+{"Id":1338710,"Surface":"出迎え","Readings":["でむかえ"],"MeaningEn":"(going out and) receiving (someone); (heading out and) meeting; picking up","Level":5,"Frequency":19}
+{"Id":1342080,"Surface":"巡業","Readings":["じゅんぎょう"],"MeaningEn":"provincial tour","Level":5,"Frequency":16}
+{"Id":1345590,"Surface":"徐行","Readings":["じょこう"],"MeaningEn":"going slowly (esp. to enable a vehicle to stop immediately); going at a reduced speed; slowing down","Level":5,"Frequency":30}
+{"Id":1350660,"Surface":"焼却","Readings":["しょうきゃく"],"MeaningEn":"incineration; destruction by fire","Level":5,"Frequency":14}
+{"Id":1356080,"Surface":"常駐","Readings":["じょうちゅう"],"MeaningEn":"permanent stationing; staying permanently","Level":5,"Frequency":22}
+{"Id":1358860,"Surface":"伸びやか","Readings":["のびやか"],"MeaningEn":"comfortable; carefree","Level":5,"Frequency":32}
+{"Id":1361290,"Surface":"振り返る","Readings":["ふりかえる"],"MeaningEn":"to turn one's head; to look over one's shoulder; to turn around","Level":5,"Frequency":13}
+{"Id":1365450,"Surface":"診る","Readings":["みる"],"MeaningEn":"to examine (medically); to have a look at; to check (a patient's pulse)","Level":5,"Frequency":23}
+{"Id":1370220,"Surface":"陣中","Readings":["じんちゅう"],"MeaningEn":"in camp; at the front","Level":5,"Frequency":20}
+{"Id":1372410,"Surface":"粋","Readings":["いき","すい"],"MeaningEn":"chic; smart; stylish","Level":5,"Frequency":22}
+{"Id":1374080,"Surface":"世襲","Readings":["せしゅう"],"MeaningEn":"heredity; heritage","Level":5,"Frequency":20}
+{"Id":1380580,"Surface":"製","Readings":["せい"],"MeaningEn":"make; manufacture; -made","Level":5,"Frequency":null}
+{"Id":1385960,"Surface":"折衷","Readings":["せっちゅう"],"MeaningEn":"compromise; cross; blending","Level":5,"Frequency":23}
+{"Id":1389480,"Surface":"占拠","Readings":["せんきょ"],"MeaningEn":"occupation; taking and maintaining exclusive control (of a location)","Level":5,"Frequency":21}
+{"Id":1391930,"Surface":"繊細","Readings":["せんさい"],"MeaningEn":"dainty; delicate (e.g. fingers); fine","Level":5,"Frequency":14}
+{"Id":1396750,"Surface":"疎通","Readings":["そつう"],"MeaningEn":"(mutual) understanding; communication","Level":5,"Frequency":18}
+{"Id":1400260,"Surface":"早熟","Readings":["そうじゅく"],"MeaningEn":"precocity; early ripening; premature development","Level":5,"Frequency":44}
+{"Id":1402670,"Surface":"送り込む","Readings":["おくりこむ"],"MeaningEn":"to send in","Level":5,"Frequency":23}
+{"Id":1404130,"Surface":"即興","Readings":["そっきょう"],"MeaningEn":"improvisation","Level":5,"Frequency":22}
+{"Id":1408910,"Surface":"打診","Readings":["だしん"],"MeaningEn":"percussion; tapping; examining by percussion","Level":5,"Frequency":14}
+{"Id":1413280,"Surface":"大掛かり","Readings":["おおがかり"],"MeaningEn":"large-scale","Level":5,"Frequency":20}
+{"Id":1416420,"Surface":"脱する","Readings":["だっする"],"MeaningEn":"to escape from; to get out","Level":5,"Frequency":22}
+{"Id":1418730,"Surface":"短銃","Readings":["たんじゅう"],"MeaningEn":"pistol","Level":5,"Frequency":16}
+{"Id":1421630,"Surface":"恥ずかしい","Readings":["はずかしい"],"MeaningEn":"embarrassing; embarrassed; ashamed","Level":5,"Frequency":28}
+{"Id":1423550,"Surface":"中欧","Readings":["ちゅうおう"],"MeaningEn":"Central Europe","Level":5,"Frequency":18}
+{"Id":1428130,"Surface":"徴兵","Readings":["ちょうへい"],"MeaningEn":"conscription; (military) draft; (compulsory) enlistment","Level":5,"Frequency":14}
+{"Id":1432170,"Surface":"陳謝","Readings":["ちんしゃ"],"MeaningEn":"apology","Level":5,"Frequency":23}
+{"Id":1433880,"Surface":"爪","Readings":["つめ"],"MeaningEn":"nail (e.g. fingernail, toenail); claw; talon","Level":5,"Frequency":23}
+{"Id":1440820,"Surface":"添加","Readings":["てんか"],"MeaningEn":"addition; annexing","Level":5,"Frequency":25}
+{"Id":1444530,"Surface":"斗","Readings":["と","ます","とます"],"MeaningEn":"to; traditional unit of volume, approx. 18 litres","Level":5,"Frequency":15}
+{"Id":1447020,"Surface":"投げ込む","Readings":["なげこむ"],"MeaningEn":"to throw into","Level":5,"Frequency":21}
+{"Id":1450320,"Surface":"逃がす","Readings":["にがす"],"MeaningEn":"to set free; to let go; to release","Level":5,"Frequency":33}
+{"Id":1453900,"Surface":"瞳","Readings":["ひとみ"],"MeaningEn":"pupil (of the eye)","Level":5,"Frequency":18}
+{"Id":1457030,"Surface":"突進","Readings":["とっしん"],"MeaningEn":"rush; dash; charge","Level":5,"Frequency":20}
+{"Id":1463320,"Surface":"二塁手","Readings":["にるいしゅ"],"MeaningEn":"second baseman","Level":5,"Frequency":21}
+{"Id":1468040,"Surface":"熱烈","Readings":["ねつれつ"],"MeaningEn":"ardent; passionate; vehement","Level":5,"Frequency":17}
+{"Id":1471430,"Surface":"破滅","Readings":["はめつ"],"MeaningEn":"ruin; destruction; fall","Level":5,"Frequency":19}
+{"Id":1474120,"Surface":"賠償金","Readings":["ばいしょうきん"],"MeaningEn":"indemnities; reparations","Level":5,"Frequency":19}
+{"Id":1477000,"Surface":"八分音符","Readings":["はちぶおんぷ"],"MeaningEn":"8th note; eighth note; quaver","Level":5,"Frequency":21}
+{"Id":1481320,"Surface":"搬入","Readings":["はんにゅう"],"MeaningEn":"carrying in (esp. heavy objects, artwork, furniture); bringing in; taking in","Level":5,"Frequency":16}
+{"Id":1483770,"Surface":"疲弊","Readings":["ひへい"],"MeaningEn":"exhaustion; fatigue","Level":5,"Frequency":22}
+{"Id":1486200,"Surface":"微量","Readings":["びりょう"],"MeaningEn":"minuscule amount; extremely small quantity","Level":5,"Frequency":21}
+{"Id":1491330,"Surface":"不穏","Readings":["ふおん"],"MeaningEn":"disquieting; threatening; turbulent","Level":5,"Frequency":23}
+{"Id":1495370,"Surface":"不倫","Readings":["ふりん"],"MeaningEn":"adultery; impropriety; (an) affair","Level":5,"Frequency":18}
+{"Id":1497450,"Surface":"浮気","Readings":["うわき"],"MeaningEn":"extramarital sex; affair; fooling around","Level":5,"Frequency":24}
+{"Id":1500310,"Surface":"伏兵","Readings":["ふくへい"],"MeaningEn":"ambush; troops in ambush","Level":5,"Frequency":23}
+{"Id":1504750,"Surface":"奮闘","Readings":["ふんとう"],"MeaningEn":"strenuous effort; hard struggle; working hard","Level":5,"Frequency":22}
+{"Id":1510870,"Surface":"変移","Readings":["へんい"],"MeaningEn":"change; alteration; transmutation","Level":5,"Frequency":null}
+{"Id":1514460,"Surface":"補う","Readings":["おぎなう"],"MeaningEn":"to supplement; to make up for; to compensate for","Level":5,"Frequency":43}
+{"Id":1518080,"Surface":"訪れる","Readings":["おとずれる"],"MeaningEn":"to visit; to call on","Level":5,"Frequency":42}
+{"Id":1520560,"Surface":"防波堤","Readings":["ぼうはてい"],"MeaningEn":"breakwater; mole; seawall","Level":5,"Frequency":24}
+{"Id":1523760,"Surface":"盆地","Readings":["ぼんち"],"MeaningEn":"basin (e.g. between mountains)","Level":5,"Frequency":23}
+{"Id":1526880,"Surface":"満杯","Readings":["まんぱい"],"MeaningEn":"full (of a container, vessel, etc.); filled to the brim","Level":5,"Frequency":21}
+{"Id":1531100,"Surface":"矛先","Readings":["ほこさき"],"MeaningEn":"point of a spear; spearhead","Level":5,"Frequency":22}
+{"Id":1534060,"Surface":"猛打","Readings":["もうだ"],"MeaningEn":"heavy blow; heavy hit","Level":5,"Frequency":24}
+{"Id":1538070,"Surface":"役柄","Readings":["やくがら"],"MeaningEn":"role; duty; position","Level":5,"Frequency":19}
+{"Id":1541840,"Surface":"誘い","Readings":["さそい","いざない"],"MeaningEn":"invitation; introduction","Level":5,"Frequency":14}
+{"Id":1545330,"Surface":"妖精","Readings":["ようせい"],"MeaningEn":"fairy; sprite; elf","Level":5,"Frequency":22}
+{"Id":1548520,"Surface":"絡む","Readings":["からむ"],"MeaningEn":"to twine; to get tangled; to get entangled","Level":5,"Frequency":31}
+{"Id":1550910,"Surface":"離散","Readings":["りさん"],"MeaningEn":"dispersion; separation; scattering","Level":5,"Frequency":21}
+{"Id":1555840,"Surface":"隣家","Readings":["りんか"],"MeaningEn":"neighbouring house; neighboring house","Level":5,"Frequency":19}
+{"Id":1557950,"Surface":"暦","Readings":["こよみ","れき"],"MeaningEn":"calendar; almanac","Level":5,"Frequency":13}
+{"Id":1561150,"Surface":"老齢","Readings":["ろうれい"],"MeaningEn":"old age; advanced age","Level":5,"Frequency":14}
+{"Id":1576690,"Surface":"奥地","Readings":["おくち","おうち"],"MeaningEn":"interior; backwoods; hinterland","Level":5,"Frequency":23}
+{"Id":1579000,"Surface":"黒煙","Readings":["こくえん","くろけむり"],"MeaningEn":"black smoke","Level":5,"Frequency":19}
+{"Id":1582900,"Surface":"燃やす","Readings":["もやす"],"MeaningEn":"to burn","Level":5,"Frequency":45}
+{"Id":1585170,"Surface":"両端","Readings":["りょうたん","りょうはし","りょうはじ"],"MeaningEn":"both ends; either end; both edges","Level":5,"Frequency":23}
+{"Id":1588330,"Surface":"映す","Readings":["うつす"],"MeaningEn":"to project; to reflect; to cast (shadow)","Level":5,"Frequency":37}
+{"Id":1590320,"Surface":"仮説","Readings":["かせつ"],"MeaningEn":"hypothesis; supposition; assumption","Level":5,"Frequency":null}
+{"Id":1591850,"Surface":"切り抜き","Readings":["きりぬき"],"MeaningEn":"clipping (of newspaper article, etc.); cutting; scrap (for a scrapbook)","Level":5,"Frequency":23}
+{"Id":1594170,"Surface":"敷き布団","Readings":["しきぶとん"],"MeaningEn":"futon (laid on the floor); (Japanese) mattress; underquilt","Level":5,"Frequency":15}
+{"Id":1596050,"Surface":"精々","Readings":["せいぜい"],"MeaningEn":"at the most; at best","Level":5,"Frequency":null}
+{"Id":1598600,"Surface":"東亜","Readings":["とうあ"],"MeaningEn":"East Asia; the Orient","Level":5,"Frequency":13}
+{"Id":1600680,"Surface":"履物","Readings":["はきもの"],"MeaningEn":"footwear; footgear; shoes","Level":5,"Frequency":31}
+{"Id":1602820,"Surface":"普遍","Readings":["ふへん"],"MeaningEn":"universal; general; ubiquitous","Level":5,"Frequency":14}
+{"Id":1604710,"Surface":"脈拍","Readings":["みゃくはく"],"MeaningEn":"pulse; pulse rate; pulsation","Level":5,"Frequency":27}
+{"Id":1607070,"Surface":"叔父","Readings":["おじ","しゅくふ","おとおじ"],"MeaningEn":"uncle","Level":5,"Frequency":16}
+{"Id":1609630,"Surface":"辛口","Readings":["からくち"],"MeaningEn":"dry taste (e.g. sake, wine)","Level":5,"Frequency":16}
+{"Id":1610510,"Surface":"得する","Readings":["とくする"],"MeaningEn":"to make a profit; to benefit; to gain an advantage","Level":5,"Frequency":null}
+{"Id":1611700,"Surface":"岬","Readings":["みさき","さき"],"MeaningEn":"cape (on coast)","Level":5,"Frequency":16}
+{"Id":1612990,"Surface":"アカデミー賞","Readings":["アカデミーしょう"],"MeaningEn":"Academy Award","Level":5,"Frequency":null}
+{"Id":1614350,"Surface":"頑張り","Readings":["がんばり"],"MeaningEn":"tenacity; endurance","Level":5,"Frequency":16}
+{"Id":1619870,"Surface":"登載","Readings":["とうさい"],"MeaningEn":"running (an article); carrying; printing","Level":5,"Frequency":20}
+{"Id":1630000,"Surface":"青柳","Readings":["あおやぎ","あおやなぎ"],"MeaningEn":"green willow (i.e. one that has budded)","Level":5,"Frequency":19}
+{"Id":1633780,"Surface":"怒らせる","Readings":["おこらせる","いからせる"],"MeaningEn":"to make (someone) angry; to anger; to offend","Level":5,"Frequency":20}
+{"Id":1644980,"Surface":"領袖","Readings":["りょうしゅう"],"MeaningEn":"leader; chief; boss","Level":5,"Frequency":17}
+{"Id":1657480,"Surface":"国柄","Readings":["くにがら"],"MeaningEn":"national character; regional character","Level":5,"Frequency":24}
+{"Id":1672380,"Surface":"無免許","Readings":["むめんきょ"],"MeaningEn":"having no license; being unlicensed","Level":5,"Frequency":24}
+{"Id":1713950,"Surface":"対症療法","Readings":["たいしょうりょうほう"],"MeaningEn":"symptomatic therapy; allopathy","Level":5,"Frequency":24}
+{"Id":1750980,"Surface":"浄土真宗","Readings":["じょうどしんしゅう"],"MeaningEn":"Jōdo Shinshū (offshoot of the Jōdo sect); True Pure Land School","Level":5,"Frequency":23}
+{"Id":1791760,"Surface":"入れ替え","Readings":["いれかえ"],"MeaningEn":"replacement; substitution; change","Level":5,"Frequency":16}
+{"Id":1821700,"Surface":"離職","Readings":["りしょく"],"MeaningEn":"employment separation; leaving one's job; losing one's job","Level":5,"Frequency":23}
+{"Id":1857970,"Surface":"憤り","Readings":["いきどおり"],"MeaningEn":"resentment; indignation; anger","Level":5,"Frequency":17}
+{"Id":1956010,"Surface":"貫","Readings":["かん","ぬき"],"MeaningEn":"kan (obs. unit of weight, approx. 3.75 kg, 8.3 lb)","Level":5,"Frequency":13}
+{"Id":1999500,"Surface":"日本経済","Readings":["にほんけいざい"],"MeaningEn":"Japanese economy","Level":5,"Frequency":null}
+{"Id":2109610,"Surface":"あり得ない","Readings":["ありえない"],"MeaningEn":"impossible","Level":5,"Frequency":null}
+{"Id":2137990,"Surface":"解決方法","Readings":["かいけつほうほう"],"MeaningEn":"way of solving (a problem); solution","Level":5,"Frequency":null}
+{"Id":2211960,"Surface":"歴","Readings":["れき","ふ"],"MeaningEn":"experience; history; record","Level":5,"Frequency":null}
+{"Id":1000660,"Surface":"如何にも","Readings":["いかにも","どうにも"],"MeaningEn":"indeed; really; truly","Level":6,"Frequency":null}
+{"Id":1002570,"Surface":"お疲れ様","Readings":["おつかれさま"],"MeaningEn":"thank you (for your hard work); good work","Level":6,"Frequency":null}
+{"Id":1005580,"Surface":"屡々","Readings":["しばしば"],"MeaningEn":"often; again and again; frequently","Level":6,"Frequency":null}
+{"Id":1012930,"Surface":"やり繰り","Readings":["やりくり"],"MeaningEn":"making do; getting by (somehow); managing","Level":6,"Frequency":null}
+{"Id":1150140,"Surface":"哀れむ","Readings":["あわれむ"],"MeaningEn":"to pity; to feel sympathy for; to sympathize with","Level":6,"Frequency":null}
+{"Id":1153520,"Surface":"飴","Readings":["あめ","たがね"],"MeaningEn":"(hard) candy; toffee","Level":6,"Frequency":44}
+{"Id":1158690,"Surface":"萎れる","Readings":["しおれる"],"MeaningEn":"to wither; to wilt; to droop","Level":6,"Frequency":null}
+{"Id":1167610,"Surface":"溢れる","Readings":["あふれる","あぶれる","こぼれる"],"MeaningEn":"to overflow; to brim over; to flood","Level":6,"Frequency":null}
+{"Id":1170280,"Surface":"陰気","Readings":["いんき"],"MeaningEn":"gloomy; dismal; miserable","Level":6,"Frequency":38}
+{"Id":1172900,"Surface":"運転免許","Readings":["うんてんめんきょ"],"MeaningEn":"driver's license; driver's licence; driving licence","Level":6,"Frequency":null}
+{"Id":1179200,"Surface":"凹む","Readings":["へこむ","くぼむ"],"MeaningEn":"to be dented; to be indented; to yield","Level":6,"Frequency":null}
+{"Id":1182830,"Surface":"桶","Readings":["おけ"],"MeaningEn":"bucket; pail; tub","Level":6,"Frequency":33}
+{"Id":1192460,"Surface":"家柄","Readings":["いえがら"],"MeaningEn":"social standing of a family; lineage; parentage","Level":6,"Frequency":37}
+{"Id":1197020,"Surface":"我儘","Readings":["わがまま"],"MeaningEn":"selfish; egoist","Level":6,"Frequency":null}
+{"Id":1202890,"Surface":"開発途上国","Readings":["かいはつとじょうこく"],"MeaningEn":"developing country","Level":6,"Frequency":null}
+{"Id":1207730,"Surface":"裂く","Readings":["さく"],"MeaningEn":"to tear; to rip up","Level":6,"Frequency":null}
+{"Id":1208880,"Surface":"叶える","Readings":["かなえる"],"MeaningEn":"to grant (request, wish); to answer (prayer); to make come true (e.g. a dream)","Level":6,"Frequency":null}
+{"Id":1209650,"Surface":"乾く","Readings":["かわく"],"MeaningEn":"to get dry","Level":6,"Frequency":null}
+{"Id":1213440,"Surface":"甘える","Readings":["あまえる"],"MeaningEn":"to behave like a spoiled child; to fawn on","Level":6,"Frequency":37}
+{"Id":1216180,"Surface":"韓国語","Readings":["かんこくご"],"MeaningEn":"Korean (language; esp. as spoken in South Korea)","Level":6,"Frequency":null}
+{"Id":1219410,"Surface":"奇数","Readings":["きすう"],"MeaningEn":"odd number","Level":6,"Frequency":37}
+{"Id":1222610,"Surface":"気分転換","Readings":["きぶんてんかん"],"MeaningEn":"change of pace; change of mood; (mental) break (e.g. going for a walk)","Level":6,"Frequency":null}
+{"Id":1225420,"Surface":"欺く","Readings":["あざむく"],"MeaningEn":"to deceive; to delude; to trick","Level":6,"Frequency":null}
+{"Id":1227750,"Surface":"休憩所","Readings":["きゅうけいじょ"],"MeaningEn":"rest area; rest stop; service area (next to a highway)","Level":6,"Frequency":null}
+{"Id":1234340,"Surface":"共稼ぎ","Readings":["ともかせぎ"],"MeaningEn":"(husband and wife) earning a living together","Level":6,"Frequency":41}
+{"Id":1238610,"Surface":"響く","Readings":["ひびく","どよめく"],"MeaningEn":"to resound; to be heard far away","Level":6,"Frequency":null}
+{"Id":1242060,"Surface":"謹賀新年","Readings":["きんがしんねん"],"MeaningEn":"Happy New Year","Level":6,"Frequency":null}
+{"Id":1246830,"Surface":"凹み","Readings":["くぼみ","へこみ"],"MeaningEn":"hollow; cavity; dent","Level":6,"Frequency":null}
+{"Id":1251730,"Surface":"継ぎ接ぎ","Readings":["つぎはぎ"],"MeaningEn":"patching (clothing); darning","Level":6,"Frequency":null}
+{"Id":1254010,"Surface":"欠伸","Readings":["あくび","けんしん"],"MeaningEn":"yawn; yawning","Level":6,"Frequency":null}
+{"Id":1259000,"Surface":"肩こり","Readings":["かたこり"],"MeaningEn":"stiff neck; stiff shoulders","Level":6,"Frequency":null}
+{"Id":1267050,"Surface":"戸棚","Readings":["とだな"],"MeaningEn":"cupboard; locker; closet","Level":6,"Frequency":39}
+{"Id":1267560,"Surface":"胡麻","Readings":["ごま"],"MeaningEn":"sesame seeds","Level":6,"Frequency":null}
+{"Id":1270230,"Surface":"御苑","Readings":["ぎょえん"],"MeaningEn":"imperial garden","Level":6,"Frequency":19}
+{"Id":1270710,"Surface":"御輿","Readings":["みこし"],"MeaningEn":"mikoshi; portable Shinto shrine carried through the streets during festivals","Level":6,"Frequency":42}
+{"Id":1279070,"Surface":"控えめ","Readings":["ひかえめ"],"MeaningEn":"moderate; reserved; modest","Level":6,"Frequency":null}
+{"Id":1288490,"Surface":"呆ける","Readings":["ぼける","ほうける"],"MeaningEn":"to grow senile; to be childish with age","Level":6,"Frequency":null}
+{"Id":1289780,"Surface":"恨む","Readings":["うらむ"],"MeaningEn":"to bear a grudge against; to resent; to blame","Level":6,"Frequency":47}
+{"Id":1291280,"Surface":"差し伸べる","Readings":["さしのべる"],"MeaningEn":"to hold out; to extend (e.g. one's hands); to stretch","Level":6,"Frequency":42}
+{"Id":1299370,"Surface":"雑巾","Readings":["ぞうきん"],"MeaningEn":"house-cloth; dust cloth","Level":6,"Frequency":null}
+{"Id":1304400,"Surface":"斬る","Readings":["きる"],"MeaningEn":"to kill (a human) using a blade (sword, machete, knife, etc.); to slice (off); to lop (off)","Level":6,"Frequency":44}
+{"Id":1317520,"Surface":"自棄","Readings":["やけ","じき"],"MeaningEn":"desperation; despair; self-abandonment","Level":6,"Frequency":null}
+{"Id":1321590,"Surface":"偲ぶ","Readings":["しのぶ"],"MeaningEn":"to recollect; to remember; to reminisce","Level":6,"Frequency":38}
+{"Id":1326830,"Surface":"取り替える","Readings":["とりかえる"],"MeaningEn":"to exchange; to swap; to barter","Level":6,"Frequency":null}
+{"Id":1330120,"Surface":"呪う","Readings":["のろう","まじなう"],"MeaningEn":"to curse; to put a curse on; to detest intensely","Level":6,"Frequency":null}
+{"Id":1341200,"Surface":"瞬く","Readings":["またたく","まばたく","まだたく","めたたく","めばたく","しばたたく","しばたく","しばだたく"],"MeaningEn":"to twinkle (e.g. stars); to flicker; to waver","Level":6,"Frequency":null}
+{"Id":1349310,"Surface":"尚且つ","Readings":["なおかつ"],"MeaningEn":"besides; furthermore; on top of that","Level":6,"Frequency":null}
+{"Id":1354790,"Surface":"乗り越す","Readings":["のりこす"],"MeaningEn":"to ride past (one's stop); to overshoot","Level":6,"Frequency":null}
+{"Id":1357240,"Surface":"拭く","Readings":["ふく"],"MeaningEn":"to wipe; to dry","Level":6,"Frequency":null}
+{"Id":1359970,"Surface":"寝かせる","Readings":["ねかせる"],"MeaningEn":"to put to bed; to let sleep","Level":6,"Frequency":40}
+{"Id":1360500,"Surface":"心掛け","Readings":["こころがけ"],"MeaningEn":"(mental) attitude; way of thinking; attention","Level":6,"Frequency":38}
+{"Id":1365370,"Surface":"親睦","Readings":["しんぼく"],"MeaningEn":"friendship; amity","Level":6,"Frequency":null}
+{"Id":1370590,"Surface":"吹き込む","Readings":["ふきこむ"],"MeaningEn":"to blow in (of wind, rain, etc.)","Level":6,"Frequency":39}
+{"Id":1373680,"Surface":"澄む","Readings":["すむ"],"MeaningEn":"to become clear (water, air, etc.); to become transparent","Level":6,"Frequency":39}
+{"Id":1381330,"Surface":"請求書","Readings":["せいきゅうしょ"],"MeaningEn":"bill; account; invoice","Level":6,"Frequency":null}
+{"Id":1389970,"Surface":"尖る","Readings":["とがる","とんがる"],"MeaningEn":"to taper to a point; to become pointed; to become sharp","Level":6,"Frequency":null}
+{"Id":1393250,"Surface":"前哨戦","Readings":["ぜんしょうせん"],"MeaningEn":"(preliminary) skirmish","Level":6,"Frequency":16}
+{"Id":1397830,"Surface":"遡る","Readings":["さかのぼる"],"MeaningEn":"to go upstream; to go up (a river)","Level":6,"Frequency":null}
+{"Id":1400530,"Surface":"漕ぐ","Readings":["こぐ"],"MeaningEn":"to row; to paddle; to scull","Level":6,"Frequency":null}
+{"Id":1404190,"Surface":"即座に","Readings":["そくざに"],"MeaningEn":"immediately; right away; on the spot","Level":6,"Frequency":null}
+{"Id":1408540,"Surface":"妥当","Readings":["だとう"],"MeaningEn":"valid; proper; right","Level":6,"Frequency":40}
+{"Id":1411030,"Surface":"苔","Readings":["こけ"],"MeaningEn":"moss","Level":6,"Frequency":47}
+{"Id":1416010,"Surface":"茸","Readings":["きのこ","たけ"],"MeaningEn":"mushroom","Level":6,"Frequency":47}
+{"Id":1416860,"Surface":"誰も","Readings":["だれも"],"MeaningEn":"everyone; anyone","Level":6,"Frequency":null}
+{"Id":1419250,"Surface":"団扇","Readings":["うちわ"],"MeaningEn":"uchiwa; type of traditional Japanese handheld fan","Level":6,"Frequency":null}
+{"Id":1422200,"Surface":"畜生","Readings":["ちくしょう","ちきしょう"],"MeaningEn":"damn it; damn; son of a bitch","Level":6,"Frequency":null}
+{"Id":1429360,"Surface":"超越","Readings":["ちょうえつ"],"MeaningEn":"transcendence; transcendency","Level":6,"Frequency":40}
+{"Id":1431670,"Surface":"沈む","Readings":["しずむ"],"MeaningEn":"to sink; to go under; to submerge","Level":6,"Frequency":41}
+{"Id":1433730,"Surface":"辻褄","Readings":["つじつま"],"MeaningEn":"coherence; consistency","Level":6,"Frequency":null}
+{"Id":1434020,"Surface":"吊る","Readings":["つる"],"MeaningEn":"to hang; to suspend; to sling","Level":6,"Frequency":null}
+{"Id":1437550,"Surface":"適齢期","Readings":["てきれいき"],"MeaningEn":"suitable age (esp. for marriage); marriageable age","Level":6,"Frequency":null}
+{"Id":1444150,"Surface":"吐く","Readings":["つく","はく"],"MeaningEn":"to breathe out; to breathe","Level":6,"Frequency":null}
+{"Id":1446680,"Surface":"唐辛子","Readings":["とうがらし","とんがらし"],"MeaningEn":"capsicum (Capsicum annuum, esp. the cultivated chili peppers); chili pepper (chile, chilli); cayenne","Level":6,"Frequency":45}
+{"Id":1452890,"Surface":"同棲","Readings":["どうせい"],"MeaningEn":"cohabitation (esp. of an unmarried couple); living together","Level":6,"Frequency":40}
+{"Id":1456890,"Surface":"突く","Readings":["つく","つつく"],"MeaningEn":"to prick; to stab","Level":6,"Frequency":null}
+{"Id":1463480,"Surface":"賑やか","Readings":["にぎやか"],"MeaningEn":"bustling; busy; crowded","Level":6,"Frequency":null}
+{"Id":1467670,"Surface":"猫舌","Readings":["ねこじた"],"MeaningEn":"dislike of very hot food or drink; inability to take hot food; cat tongue","Level":6,"Frequency":null}
+{"Id":1470840,"Surface":"覗く","Readings":["のぞく"],"MeaningEn":"to peek (through a keyhole, gap, etc.)","Level":6,"Frequency":null}
+{"Id":1473850,"Surface":"売り込む","Readings":["うりこむ"],"MeaningEn":"to build a market for; to promote (a product); to sell","Level":6,"Frequency":40}
+{"Id":1474840,"Surface":"柏木","Readings":["かしわぎ"],"MeaningEn":"oak tree","Level":6,"Frequency":19}
+{"Id":1478330,"Surface":"鳩","Readings":["はと"],"MeaningEn":"pigeon; dove","Level":6,"Frequency":21}
+{"Id":1482710,"Surface":"卑怯","Readings":["ひきょう"],"MeaningEn":"cowardly; craven","Level":6,"Frequency":46}
+{"Id":1484580,"Surface":"誹謗","Readings":["ひぼう"],"MeaningEn":"slander; abuse","Level":6,"Frequency":38}
+{"Id":1489680,"Surface":"表彰状","Readings":["ひょうしょうじょう"],"MeaningEn":"testimonial; certificate of commendation","Level":6,"Frequency":null}
+{"Id":1497600,"Surface":"浮浪者","Readings":["ふろうしゃ"],"MeaningEn":"vagrant; vagabond; tramp","Level":6,"Frequency":39}
+{"Id":1500220,"Surface":"伏せる","Readings":["ふせる"],"MeaningEn":"to lay (something) face down; to place upside down; to turn over (face down)","Level":6,"Frequency":null}
+{"Id":1504980,"Surface":"紛らす","Readings":["まぎらす"],"MeaningEn":"to divert (e.g. one's mind); to distract; to relieve (boredom, sorrow, etc.)","Level":6,"Frequency":null}
+{"Id":1512980,"Surface":"弁償","Readings":["べんしょう"],"MeaningEn":"compensation; indemnification; reparation","Level":6,"Frequency":43}
+{"Id":1517860,"Surface":"蜂蜜","Readings":["はちみつ"],"MeaningEn":"honey","Level":6,"Frequency":null}
+{"Id":1521410,"Surface":"僕ら","Readings":["ぼくら"],"MeaningEn":"we; us","Level":6,"Frequency":null}
+{"Id":1524370,"Surface":"麻雀","Readings":["マージャン"],"MeaningEn":"mahjong; mah-jongg","Level":6,"Frequency":null}
+{"Id":1531160,"Surface":"婿","Readings":["むこ"],"MeaningEn":"husband; groom","Level":6,"Frequency":41}
+{"Id":1533640,"Surface":"模擬試験","Readings":["もぎしけん"],"MeaningEn":"mock exam; practice exam; practice test","Level":6,"Frequency":null}
+{"Id":1538440,"Surface":"踊る","Readings":["おどる"],"MeaningEn":"to dance (orig. a hopping dance)","Level":6,"Frequency":null}
+{"Id":1547300,"Surface":"抑揚","Readings":["よくよう"],"MeaningEn":"intonation; accent; modulation","Level":6,"Frequency":40}
+{"Id":1552630,"Surface":"溜める","Readings":["ためる"],"MeaningEn":"to amass; to accumulate; to store","Level":6,"Frequency":null}
+{"Id":1557210,"Surface":"冷凍庫","Readings":["れいとうこ"],"MeaningEn":"freezer","Level":6,"Frequency":null}
+{"Id":1560070,"Surface":"露","Readings":["つゆ","ろ","あらわ"],"MeaningEn":"dew","Level":6,"Frequency":null}
+{"Id":1562670,"Surface":"詫び","Readings":["わび"],"MeaningEn":"apology","Level":6,"Frequency":null}
+{"Id":1565100,"Surface":"咎める","Readings":["とがめる"],"MeaningEn":"to blame; to reproach; to censure","Level":6,"Frequency":null}
+{"Id":1565560,"Surface":"嘴","Readings":["くちばし","はし"],"MeaningEn":"beak; bill","Level":6,"Frequency":null}
+{"Id":1566400,"Surface":"屏風","Readings":["びょうぶ"],"MeaningEn":"folding screen","Level":6,"Frequency":20}
+{"Id":1567610,"Surface":"揉む","Readings":["もむ"],"MeaningEn":"to rub; to crumple","Level":6,"Frequency":null}
+{"Id":1568920,"Surface":"炒める","Readings":["いためる"],"MeaningEn":"to fry; to saute; to stir-fry","Level":6,"Frequency":20}
+{"Id":1569790,"Surface":"眩しい","Readings":["まぶしい","まぼしい"],"MeaningEn":"dazzling; radiant","Level":6,"Frequency":null}
+{"Id":1570620,"Surface":"罠","Readings":["わな"],"MeaningEn":"trap (for catching animals); snare","Level":6,"Frequency":42}
+{"Id":1571470,"Surface":"茹でる","Readings":["ゆでる","うでる"],"MeaningEn":"to boil (something in hot water)","Level":6,"Frequency":null}
+{"Id":1573150,"Surface":"贅沢","Readings":["ぜいたく"],"MeaningEn":"luxury; extravagance","Level":6,"Frequency":43}
+{"Id":1573410,"Surface":"躾","Readings":["しつけ"],"MeaningEn":"discipline; training; teaching manners","Level":6,"Frequency":null}
+{"Id":1575400,"Surface":"ばい菌","Readings":["ばいきん"],"MeaningEn":"germ; germs; bacteria","Level":6,"Frequency":null}
+{"Id":1577610,"Surface":"乾物","Readings":["かんぶつ","ほしもの","ひもの"],"MeaningEn":"dry provisions; dried food; dried goods","Level":6,"Frequency":37}
+{"Id":1579300,"Surface":"鮭","Readings":["さけ","しゃけ"],"MeaningEn":"salmon (Salmonidae spp.)","Level":6,"Frequency":32}
+{"Id":1581570,"Surface":"脱衣所","Readings":["だついじょ","だついしょ"],"MeaningEn":"bathroom antechamber; dressing room; sink area","Level":6,"Frequency":null}
+{"Id":1583670,"Surface":"侮る","Readings":["あなどる"],"MeaningEn":"to disdain; to look down on; to make light of","Level":6,"Frequency":null}
+{"Id":1585910,"Surface":"蜻蛉","Readings":["とんぼ","とんぼう","かげろう"],"MeaningEn":"dragonfly","Level":6,"Frequency":null}
+{"Id":1586850,"Surface":"或いは","Readings":["あるいは"],"MeaningEn":"or; either ... or","Level":6,"Frequency":null}
+{"Id":1589110,"Surface":"押入れ","Readings":["おしいれ"],"MeaningEn":"closet (built into the wall, usu. with sliding doors); (built-in) wardrobe","Level":6,"Frequency":null}
+{"Id":1590200,"Surface":"籠","Readings":["かご","ろう"],"MeaningEn":"basket (shopping, etc.); hamper; cage","Level":6,"Frequency":null}
+{"Id":1590970,"Surface":"完璧","Readings":["かんぺき"],"MeaningEn":"perfect; complete; flawless","Level":6,"Frequency":null}
+{"Id":1593590,"Surface":"ご馳走","Readings":["ごちそう"],"MeaningEn":"treat (esp. food and drink); entertainment; treating someone (to a meal)","Level":6,"Frequency":null}
+{"Id":1595050,"Surface":"暑中見舞","Readings":["しょちゅうみまい"],"MeaningEn":"summer greeting card; inquiry after someone's health in the hot season","Level":6,"Frequency":null}
+{"Id":1596750,"Surface":"退屈","Readings":["たいくつ"],"MeaningEn":"tedious; boring; dull","Level":6,"Frequency":40}
+{"Id":1597530,"Surface":"茶碗","Readings":["ちゃわん"],"MeaningEn":"rice bowl; tea cup; teacup","Level":6,"Frequency":null}
+{"Id":1598830,"Surface":"隣り合う","Readings":["となりあう"],"MeaningEn":"to adjoin each other; to sit side by side","Level":6,"Frequency":44}
+{"Id":1599680,"Surface":"倣う","Readings":["ならう"],"MeaningEn":"to imitate; to follow; to copy","Level":6,"Frequency":38}
+{"Id":1600630,"Surface":"儚い","Readings":["はかない"],"MeaningEn":"fleeting; transient; short-lived","Level":6,"Frequency":null}
+{"Id":1601450,"Surface":"僻み","Readings":["ひがみ"],"MeaningEn":"prejudice; bias; warped view","Level":6,"Frequency":null}
+{"Id":1602570,"Surface":"塞がる","Readings":["ふさがる"],"MeaningEn":"to be closed; to be blocked; to be healed (e.g. wound)","Level":6,"Frequency":null}
+{"Id":1603550,"Surface":"褒める","Readings":["ほめる"],"MeaningEn":"to praise; to commend; to compliment","Level":6,"Frequency":39}
+{"Id":1604745,"Surface":"民俗","Readings":["みんぞく"],"MeaningEn":"folk customs; folkways; ethnic customs","Level":6,"Frequency":null}
+{"Id":1605510,"Surface":"痩せる","Readings":["やせる"],"MeaningEn":"to become thin; to lose weight; to slim","Level":6,"Frequency":null}
+{"Id":1606490,"Surface":"露顕","Readings":["ろけん"],"MeaningEn":"discovery (of a plot, misdeed, etc.); detection; exposure","Level":6,"Frequency":null}
+{"Id":1609110,"Surface":"錨","Readings":["いかり"],"MeaningEn":"anchor","Level":6,"Frequency":null}
+{"Id":1609500,"Surface":"罹る","Readings":["かかる"],"MeaningEn":"to contract (a disease); to suffer from","Level":6,"Frequency":null}
+{"Id":1610140,"Surface":"蕎麦屋","Readings":["そばや"],"MeaningEn":"soba restaurant","Level":6,"Frequency":null}
+{"Id":1610575,"Surface":"餡","Readings":["あん"],"MeaningEn":"red bean paste; red bean jam; anko","Level":6,"Frequency":null}
+{"Id":1611050,"Surface":"逃げ足","Readings":["にげあし"],"MeaningEn":"running away; escaping on foot","Level":6,"Frequency":null}
+{"Id":1611220,"Surface":"罰点","Readings":["ばってん"],"MeaningEn":"cross mark; demerit mark; an X","Level":6,"Frequency":null}
+{"Id":1611510,"Surface":"封建的","Readings":["ほうけんてき"],"MeaningEn":"feudal; feudalistic","Level":6,"Frequency":37}
+{"Id":1612590,"Surface":"澱む","Readings":["よどむ"],"MeaningEn":"to stagnate","Level":6,"Frequency":null}
+{"Id":1617560,"Surface":"覚醒","Readings":["かくせい"],"MeaningEn":"waking up; awakening; arousal","Level":6,"Frequency":42}
+{"Id":1631830,"Surface":"癖に","Readings":["くせに"],"MeaningEn":"and yet; though; when","Level":6,"Frequency":null}
+{"Id":1655680,"Surface":"処方箋","Readings":["しょほうせん"],"MeaningEn":"prescription","Level":6,"Frequency":39}
+{"Id":1760000,"Surface":"臆病者","Readings":["おくびょうもの"],"MeaningEn":"coward; wimp","Level":6,"Frequency":null}
+{"Id":1892230,"Surface":"大歓迎","Readings":["だいかんげい"],"MeaningEn":"big welcome; welcoming greatly; being very welcome","Level":6,"Frequency":null}
+{"Id":1949620,"Surface":"紹介文","Readings":["しょうかいぶん"],"MeaningEn":"introductory text; introductory essay","Level":6,"Frequency":null}
+{"Id":1982810,"Surface":"絞り込む","Readings":["しぼりこむ"],"MeaningEn":"to squeeze; to wring out","Level":6,"Frequency":null}
+{"Id":2038160,"Surface":"誰にも","Readings":["だれにも"],"MeaningEn":"to anyone; to everyone","Level":6,"Frequency":null}
+{"Id":2118110,"Surface":"何を隠そう","Readings":["なにをかくそう"],"MeaningEn":"to be frank with you; to tell you the truth; I'm going to lay my cards on the table","Level":6,"Frequency":null}
+{"Id":2134360,"Surface":"販売員","Readings":["はんばいいん"],"MeaningEn":"sales staff; salesperson","Level":6,"Frequency":null}

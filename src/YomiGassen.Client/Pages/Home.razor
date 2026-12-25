@@ -1,0 +1,87 @@
+@page "/"
+@inject IStringLocalizer<Texts> L
+@inject GameClient Game
+@inject NavigationManager Navigation
+
+<PageTitle>Yomi Gassen</PageTitle>
+
+<section class="hero">
+    <div class="karuta" lang="ja"><span class="word">素人</span></div>
+    <h1>@L["Tagline"]</h1>
+</section>
+
+<section class="panel">
+    <form @onsubmit="Create">
+        <label for="name">@L["YourName"]</label>
+        <input id="name" @bind="_name" @bind:event="oninput" maxlength="@Core.Game.Room.MaxNameLength" autocomplete="nickname" />
+        <button class="primary" disabled="@_busy">@L["CreateRoom"]</button>
+    </form>
+
+    <form class="join" @onsubmit="Join">
+        <label for="code">@L["HaveCode"]</label>
+        <input id="code" class="code" @bind="_code" @bind:event="oninput" maxlength="6" autocomplete="off"
+               autocapitalize="characters" spellcheck="false" placeholder="@L["RoomCode"]" />
+        <button disabled="@(_busy || string.IsNullOrWhiteSpace(_code))">@L["JoinRoom"]</button>
+    </form>
+
+    @if (_error is not null)
+    {
+        <p class="error" role="alert">@_error</p>
+    }
+</section>
+
+@code {
+    private string _name = "";
+    private string _code = "";
+    private string? _error;
+    private bool _busy;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Game.LoadNameAsync();
+        _name = Game.Name;
+    }
+
+    private Task Create() => EnterAsync(async () =>
+    {
+        var result = await Game.CreateRoomAsync(_name);
+        return (result.Error, result.Code);
+    });
+
+    private Task Join() => EnterAsync(async () =>
+    {
+        var code = _code.Trim().ToUpperInvariant();
+        return (await Game.JoinRoomAsync(code, _name), code);
+    });
+
+    private async Task EnterAsync(Func<Task<(RoomError Error, string? Code)>> enter)
+    {
+        if (!Core.Game.Room.IsValidName(_name))
+        {
+            _error = L[$"Error_{RoomError.InvalidName}"];
+            return;
+        }
+
+        _busy = true;
+        _error = null;
+        try
+        {
+            var (error, code) = await enter();
+            if (error == RoomError.None)
+            {
+                Navigation.NavigateTo($"sala/{code}");
+                return;
+            }
+
+            _error = L[$"Error_{error}"];
+        }
+        catch (Exception)
+        {
+            _error = L["ConnectionLost"];
+        }
+        finally
+        {
+            _busy = false;
+        }
+    }
+}

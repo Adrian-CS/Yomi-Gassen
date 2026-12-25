@@ -2,46 +2,76 @@ using System.Diagnostics;
 using YomiGassen.Importer;
 using YomiGassen.Infrastructure;
 
+const string Category = "general";
 const string Usage = """
-    Uso: YomiGassen.Importer --jmdict <JMdict_e.gz> --kanjidic <kanjidic2.xml.gz> [--connection <cadena>] [--dry-run]
+    Uso: YomiGassen.Importer --jmdict <JMdict_e.gz> --kanjidic <kanjidic2.xml.gz> [--connection <cadena>] [opciones]
+         YomiGassen.Importer --sample <words-sample.jsonl> [--connection <cadena>]
 
-      --connection  Conexión a PostgreSQL; por defecto, la variable YOMI_DB.
-      --dry-run     No toca la base de datos: muestra cuántas palabras hay por nivel y una muestra de cada uno.
+      --connection     Conexión a PostgreSQL; por defecto, la variable YOMI_DB.
+      --sample         Carga la muestra incluida en el repositorio, solo si aún no hay palabras.
+      --dry-run        No toca la base de datos: muestra cuántas palabras hay por nivel y unas cuantas de cada uno.
+      --export-sample  No toca la base de datos: genera el archivo que lee --sample.
     """;
 
-string? jmdict = null, kanjidic = null, connection = Environment.GetEnvironmentVariable("YOMI_DB");
+var options = new Dictionary<string, string>();
 var dryRun = false;
 for (var i = 0; i < args.Length; i++)
 {
     switch (args[i])
     {
-        case "--jmdict" when i + 1 < args.Length: jmdict = args[++i]; break;
-        case "--kanjidic" when i + 1 < args.Length: kanjidic = args[++i]; break;
-        case "--connection" when i + 1 < args.Length: connection = args[++i]; break;
-        case "--dry-run": dryRun = true; break;
-        default: return Fail($"Opción no reconocida o sin valor: {args[i]}");
+        case "--jmdict" or "--kanjidic" or "--connection" or "--sample" or "--export-sample" when i + 1 < args.Length:
+            options[args[i]] = args[++i];
+            break;
+        case "--dry-run":
+            dryRun = true;
+            break;
+        default:
+            return Fail($"Opción no reconocida o sin valor: {args[i]}");
     }
 }
 
-if (jmdict is null || kanjidic is null)
+var connection = options.GetValueOrDefault("--connection") ?? Environment.GetEnvironmentVariable("YOMI_DB");
+var export = options.GetValueOrDefault("--export-sample");
+if (!dryRun && export is null && string.IsNullOrWhiteSpace(connection))
 {
-    return Fail("Faltan --jmdict o --kanjidic.");
+    return Fail("Falta la conexión: usa --connection o la variable YOMI_DB.");
 }
 
-if (!dryRun && string.IsNullOrWhiteSpace(connection))
-{
-    return Fail("Falta la conexión: usa --connection, la variable YOMI_DB o --dry-run.");
-}
-
-if (new[] { jmdict, kanjidic }.FirstOrDefault(path => !File.Exists(path)) is { } missing)
+if (new[] { "--jmdict", "--kanjidic", "--sample" }.Select(options.GetValueOrDefault)
+    .FirstOrDefault(path => path is not null && !File.Exists(path)) is { } missing)
 {
     return Fail($"No existe el archivo {missing}");
 }
 
 var clock = Stopwatch.StartNew();
-var selector = new WordSelector(DictionaryReader.ReadKanjiGrades(kanjidic), ExclusionList.Load());
-var words = selector.Select(DictionaryReader.ReadJmdict(jmdict));
+IReadOnlyList<WordRow> words;
+if (options.TryGetValue("--sample", out var sample))
+{
+    if (!dryRun && await WordImportStore.HasWordsAsync(connection!, Category))
+    {
+        Console.WriteLine("Ya hay palabras; la muestra no hace falta.");
+        return 0;
+    }
+
+    words = WordSample.Load(sample);
+}
+else if (options.TryGetValue("--jmdict", out var jmdict) && options.TryGetValue("--kanjidic", out var kanjidic))
+{
+    var selector = new WordSelector(DictionaryReader.ReadKanjiGrades(kanjidic), ExclusionList.Load());
+    words = selector.Select(DictionaryReader.ReadJmdict(jmdict));
+}
+else
+{
+    return Fail("Faltan --jmdict y --kanjidic, o --sample.");
+}
+
 Console.WriteLine($"{words.Count} palabras jugables ({clock.Elapsed.TotalSeconds:F1} s)");
+
+if (export is not null)
+{
+    WordSample.Save(export, words);
+    return 0;
+}
 
 if (dryRun)
 {
@@ -57,7 +87,7 @@ if (dryRun)
     return 0;
 }
 
-var result = await WordImportStore.SyncAsync(connection!, "general", words);
+var result = await WordImportStore.SyncAsync(connection!, Category, words);
 Console.WriteLine(
     $"{result.Inserted} nuevas, {result.Updated} actualizadas, {result.Deleted} retiradas, "
     + $"{result.Unchanged} sin cambios ({clock.Elapsed.TotalSeconds:F1} s)");

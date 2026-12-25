@@ -1,0 +1,19 @@
+@implements IDisposable
+@inject GameClient Game
+
+<span class="seconds" role="timer">@Seconds</span>
+
+@code {
+    private Timer? _timer;
+
+    /// <summary>Hora del servidor hasta la que se cuenta.</summary>
+    [Parameter, EditorRequired]
+    public long UntilMs { get; set; }
+
+    private long Seconds => Math.Max(0, (UntilMs - Game.ServerNowMs + 999) / 1000);
+
+    protected override void OnInitialized() =>
+        _timer = new Timer(_ => InvokeAsync(StateHasChanged), null, 100, 100);
+
+    public void Dispose() => _timer?.Dispose();
+}
