@@ -27,6 +27,12 @@ public enum RoomError
     NotEnoughPlayers,
     PlayersNotReady,
     InvalidWords,
+
+    /// <summary>No hay ninguna sala con ese código, o el jugador no está en ella.</summary>
+    RoomNotFound,
+
+    /// <summary>El servidor no admite más salas abiertas.</summary>
+    ServerFull,
 }
 
 public enum AnswerOutcome
@@ -61,8 +67,6 @@ public sealed class Room
     private readonly List<RoomEvent> _events = [];
     private readonly HashSet<Guid> _solved = [];
     private IReadOnlyList<Word> _words = [];
-    private DateTimeOffset _matchStartedAt;
-    private DateTimeOffset _phaseEndsAt;
     private DateTimeOffset _lastActivityAt;
 
     public Room(TimeProvider time, Guid hostId, string hostName, RoomSettings? settings = null)
@@ -99,7 +103,11 @@ public sealed class Room
     /// <summary>De 1 a <see cref="RoomSettings.Rounds"/>; 0 antes de la primera ronda.</summary>
     public int RoundNumber { get; private set; }
 
+    public DateTimeOffset MatchStartedAt { get; private set; }
     public DateTimeOffset RoundStartedAt { get; private set; }
+
+    /// <summary>Fin de la cuenta atrás, la ronda o la pausa en curso.</summary>
+    public DateTimeOffset PhaseEndsAt { get; private set; }
 
     /// <summary>Palabra de la ronda en curso, con sus lecturas. No debe salir del servidor.</summary>
     public Word? CurrentWord => State == RoomState.Round ? _words[RoundNumber - 1] : null;
@@ -114,7 +122,7 @@ public sealed class Room
                 return null;
             }
 
-            var next = IsIdleState ? _lastActivityAt + IdleTimeout : _phaseEndsAt;
+            var next = IsIdleState ? _lastActivityAt + IdleTimeout : PhaseEndsAt;
             foreach (var player in _players)
             {
                 if (SeatExpiry(player) is { } expiry && expiry < next)
@@ -130,6 +138,8 @@ public sealed class Room
     private DateTimeOffset Now => _time.GetUtcNow();
 
     private bool IsIdleState => State is RoomState.Waiting or RoomState.Finished;
+
+    public static bool IsValidName(string? name) => TryCleanName(name, out _);
 
     public RoomError Join(Guid playerId, string displayName) => AddPlayer(playerId, displayName, bot: null);
 
@@ -231,10 +241,10 @@ public sealed class Room
         _words = [.. words];
         _events.Clear();
         RoundNumber = 0;
-        _matchStartedAt = Now;
+        MatchStartedAt = Now;
         State = RoomState.Countdown;
-        _phaseEndsAt = _matchStartedAt + CountdownTime;
-        Emit((seq, at) => new CountdownStarted(seq, at, _phaseEndsAt), _matchStartedAt);
+        PhaseEndsAt = MatchStartedAt + CountdownTime;
+        Emit((seq, at) => new CountdownStarted(seq, at, PhaseEndsAt), MatchStartedAt);
         return Touch();
     }
 
@@ -358,10 +368,10 @@ public sealed class Room
         RoundId++;
         _solved.Clear();
         RoundStartedAt = at;
-        _phaseEndsAt = at + Settings.RoundTime;
+        PhaseEndsAt = at + Settings.RoundTime;
         State = RoomState.Round;
         var word = _words[RoundNumber - 1];
-        Emit((seq, t) => new RoundStarted(seq, t, RoundId, RoundNumber, word.Id, word.Surface, word.Level, _phaseEndsAt), at);
+        Emit((seq, t) => new RoundStarted(seq, t, RoundId, RoundNumber, word.Id, word.Surface, word.Level, PhaseEndsAt), at);
     }
 
     private void EndRoundIfEveryoneSolved(DateTimeOffset at)
@@ -379,7 +389,7 @@ public sealed class Room
     {
         var word = _words[RoundNumber - 1];
         State = RoomState.RoundEnd;
-        _phaseEndsAt = at + RoundEndTime;
+        PhaseEndsAt = at + RoundEndTime;
         Emit((seq, t) => new RoundEnded(seq, t, RoundId, word.Readings, word.MeaningEn, GetStandings()), at);
     }
 
@@ -478,7 +488,7 @@ public sealed class Room
     }
 
     private void Emit(Func<int, TimeSpan, RoomEvent> create, DateTimeOffset at) =>
-        _events.Add(create(_events.Count + 1, at - _matchStartedAt));
+        _events.Add(create(_events.Count + 1, at - MatchStartedAt));
 
     private Player? Find(Guid id) => _players.Find(p => p.Id == id);
 

@@ -1,5 +1,4 @@
 using Microsoft.EntityFrameworkCore;
-using Testcontainers.PostgreSql;
 using YomiGassen.Importer;
 using YomiGassen.Infrastructure;
 
@@ -37,18 +36,13 @@ public class WordSelectorTests
     public void Embedded_exclusion_list_loads() => Assert.Contains("自殺", ExclusionList.Load());
 }
 
-public class WordImportTests : IAsyncLifetime
+[Collection(PostgresCollection.Name)]
+public class WordImportTests(PostgresFixture postgres)
 {
-    private readonly PostgreSqlContainer _postgres = new PostgreSqlBuilder("postgres:17-alpine").Build();
-
-    public Task InitializeAsync() => _postgres.StartAsync();
-
-    public Task DisposeAsync() => _postgres.DisposeAsync().AsTask();
-
     [Fact]
     public async Task Import_is_repeatable_and_follows_changes()
     {
-        var connection = _postgres.GetConnectionString();
+        var connection = postgres.ConnectionString("importer");
         var words = Fixtures.SelectWords();
 
         Assert.Equal(new ImportResult(4, 0, 0, 0), await WordImportStore.SyncAsync(connection, "general", words));
