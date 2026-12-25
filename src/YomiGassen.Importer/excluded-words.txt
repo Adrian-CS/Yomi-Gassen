@@ -1,0 +1,12 @@
+# Una palabra por línea, tal como aparece en pantalla. «#» inicia un comentario.
+# Las marcadas en JMdict como vulgares, despectivas o sensibles ya se descartan solas.
+自殺
+心中
+強姦
+暴行
+売春
+買春
+虐殺
+虐待
+惨殺
+痴漢

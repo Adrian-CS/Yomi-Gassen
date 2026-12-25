@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\YomiGassen.Core\YomiGassen.Core.csproj" />
+    <ProjectReference Include="..\YomiGassen.Infrastructure\YomiGassen.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="excluded-words.txt" LogicalName="excluded-words.txt" />
+  </ItemGroup>
+
+</Project>

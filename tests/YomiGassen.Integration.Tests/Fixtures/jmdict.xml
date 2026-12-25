@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE JMdict [
+<!ENTITY n "noun">
+<!ENTITY ok "out-dated kana usage">
+<!ENTITY derog "derogatory">
+]>
+<!-- Entradas simplificadas a partir de JMdict (EDRDG, CC BY-SA 4.0). -->
+<JMdict>
+  <entry><ent_seq>1</ent_seq><k_ele><keb>素人</keb><ke_pri>news1</ke_pri><ke_pri>nf09</ke_pri></k_ele><r_ele><reb>しろうと</reb><re_pri>news1</re_pri></r_ele><r_ele><reb>しらびと</reb><re_inf>&ok;</re_inf></r_ele><sense><pos>&n;</pos><gloss>amateur</gloss><gloss>layman</gloss></sense></entry>
+  <entry><ent_seq>2</ent_seq><k_ele><keb>市場</keb><ke_pri>news1</ke_pri><ke_pri>nf30</ke_pri></k_ele><r_ele><reb>いちば</reb><re_pri>news1</re_pri></r_ele><sense><pos>&n;</pos><gloss>x</gloss></sense></entry>
+  <entry><ent_seq>3</ent_seq><k_ele><keb>市場</keb><ke_pri>news1</ke_pri><ke_pri>nf01</ke_pri></k_ele><r_ele><reb>しじょう</reb><re_pri>news1</re_pri></r_ele><sense><pos>&n;</pos><gloss>x</gloss></sense></entry>
+  <entry><ent_seq>4</ent_seq><k_ele><keb>上手</keb><ke_pri>ichi1</ke_pri></k_ele><k_ele><keb>上手い</keb></k_ele><r_ele><reb>じょうず</reb><re_pri>ichi1</re_pri></r_ele><r_ele><reb>うまい</reb><re_restr>上手い</re_restr></r_ele><sense><pos>&n;</pos><gloss>x</gloss></sense></entry>
+  <entry><ent_seq>5</ent_seq><k_ele><keb>薔薇</keb><ke_pri>ichi1</ke_pri></k_ele><r_ele><reb>ばら</reb><re_pri>ichi1</re_pri></r_ele><sense><pos>&n;</pos><gloss>x</gloss></sense></entry>
+  <!-- Descartadas: kanji de primer curso, poco común, solo kana, excluida a mano, despectiva y demasiado larga -->
+  <entry><ent_seq>6</ent_seq><k_ele><keb>山</keb><ke_pri>ichi1</ke_pri></k_ele><r_ele><reb>やま</reb><re_pri>ichi1</re_pri></r_ele><sense><pos>&n;</pos><gloss>x</gloss></sense></entry>
+  <entry><ent_seq>7</ent_seq><k_ele><keb>素志</keb></k_ele><r_ele><reb>そし</reb></r_ele><sense><pos>&n;</pos><gloss>x</gloss></sense></entry>
+  <entry><ent_seq>8</ent_seq><r_ele><reb>ここ</reb><re_pri>ichi1</re_pri></r_ele><sense><pos>&n;</pos><gloss>x</gloss></sense></entry>
+  <entry><ent_seq>9</ent_seq><k_ele><keb>自殺</keb><ke_pri>news1</ke_pri></k_ele><r_ele><reb>じさつ</reb><re_pri>news1</re_pri></r_ele><sense><pos>&n;</pos><gloss>x</gloss></sense></entry>
+  <entry><ent_seq>10</ent_seq><k_ele><keb>素手</keb><ke_pri>news1</ke_pri></k_ele><r_ele><reb>すで</reb><re_pri>news1</re_pri></r_ele><sense><pos>&n;</pos><misc>&derog;</misc><gloss>x</gloss></sense></entry>
+  <entry><ent_seq>11</ent_seq><k_ele><keb>市場市場市場市</keb><ke_pri>news1</ke_pri></k_ele><r_ele><reb>いちば</reb><re_pri>news1</re_pri></r_ele><sense><pos>&n;</pos><gloss>x</gloss></sense></entry>
+</JMdict>

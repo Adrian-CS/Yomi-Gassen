@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/YomiGassen.Core/YomiGassen.Core.csproj" />
+    <Project Path="src/YomiGassen.Importer/YomiGassen.Importer.csproj" />
+    <Project Path="src/YomiGassen.Infrastructure/YomiGassen.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/YomiGassen.Core.Tests/YomiGassen.Core.Tests.csproj" />
+    <Project Path="tests/YomiGassen.Integration.Tests/YomiGassen.Integration.Tests.csproj" />
+  </Folder>
+</Solution>
