@@ -19,6 +19,15 @@ public sealed class Player
     public bool IsReady { get; internal set; }
     public int Score { get; internal set; }
 
+    /// <summary>Vidas en supervivencia; <c>null</c> en los demás modos o antes de empezar.</summary>
+    public int? Lives { get; internal set; }
+
+    /// <summary>Ronda en la que se quedó sin vidas.</summary>
+    public int? EliminatedInRound { get; internal set; }
+
+    /// <summary>¿Sigue en juego? Los eliminados pueden mirar, pero no responder.</summary>
+    public bool IsAlive => Lives is not 0 && !HasForfeited;
+
     /// <summary>Momento en que perdió la conexión, o <c>null</c> si está conectado.</summary>
     public DateTimeOffset? DisconnectedAt { get; internal set; }
 

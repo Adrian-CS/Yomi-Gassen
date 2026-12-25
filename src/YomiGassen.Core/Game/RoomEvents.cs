@@ -28,11 +28,13 @@ public sealed record AnswerSubmitted(int Seq, TimeSpan At, int RoundId, Guid Pla
 public sealed record PlayerSolved(int Seq, TimeSpan At, int RoundId, Guid PlayerId, int Order, int Points)
     : RoomEvent(Seq, At);
 
+/// <param name="Missed">Quienes jugaban la ronda y no acertaron; en supervivencia pierden una vida.</param>
 public sealed record RoundEnded(
-    int Seq, TimeSpan At, int RoundId, IReadOnlyList<string> Readings, string? MeaningEn, IReadOnlyList<Standing> Standings)
+    int Seq, TimeSpan At, int RoundId, int WordId, string Surface, IReadOnlyList<string> Readings, string? MeaningEn,
+    IReadOnlyList<Guid> Missed, IReadOnlyList<Standing> Standings)
     : RoomEvent(Seq, At);
 
 public sealed record GameEnded(int Seq, TimeSpan At, IReadOnlyList<Standing> Standings) : RoomEvent(Seq, At);
 
-/// <param name="Rank">Empieza en 1; quienes igualan puntos comparten puesto.</param>
+/// <param name="Rank">Empieza en 1; quienes empatan comparten puesto. En supervivencia manda haber aguantado más rondas.</param>
 public sealed record Standing(Guid PlayerId, string DisplayName, int Score, int Rank);
