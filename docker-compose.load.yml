@@ -1,0 +1,9 @@
+# Para la prueba de carga: un servidor pequeño, con 1 CPU y 512 MB.
+# No publica el puerto: el proxy de Docker se cae con unas 2.000 conexiones, mucho antes que el juego.
+services:
+  server:
+    environment:
+      Game__MaxRooms: "5000"
+      Logging__LogLevel__Default: Warning
+    cpus: 1
+    mem_limit: 512m
