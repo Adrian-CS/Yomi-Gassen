@@ -8,8 +8,10 @@
     <Project Path="src/YomiGassen.Server/YomiGassen.Server.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/YomiGassen.Benchmarks/YomiGassen.Benchmarks.csproj" />
     <Project Path="tests/YomiGassen.Client.Tests/YomiGassen.Client.Tests.csproj" />
     <Project Path="tests/YomiGassen.Core.Tests/YomiGassen.Core.Tests.csproj" />
+    <Project Path="tests/YomiGassen.E2E.Tests/YomiGassen.E2E.Tests.csproj" />
     <Project Path="tests/YomiGassen.Integration.Tests/YomiGassen.Integration.Tests.csproj" />
   </Folder>
 </Solution>

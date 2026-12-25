@@ -125,6 +125,9 @@ form.join { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--lin
 .searching { margin: 0; text-align: center; font-weight: 600; animation: pulse 1.6s ease-in-out infinite; }
 @keyframes pulse { 50% { opacity: .5; } }
 
+/* Durante la partida, el menú estorba y un toque sin querer te saca de ella. */
+#app:has(.round, .countdown) .topbar nav { display: none; }
+
 /* Clasificación y perfil */
 .topbar nav { display: flex; gap: 4px; margin-left: auto; }
 .topbar nav a { color: var(--muted); text-decoration: none; font-size: .9rem; padding: 10px 8px; }
@@ -137,7 +140,7 @@ form.join { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--lin
 .ranking .num { text-align: right; font-variant-numeric: tabular-nums; }
 .ranking .me { box-shadow: inset 3px 0 var(--gold); }
 .ranking td a { color: var(--text); overflow-wrap: anywhere; }
-.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(105px, 1fr)); gap: 16px 12px; margin: 0; }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 12px; margin: 0; }
 .tiles dt { color: var(--muted); font-size: .875rem; }
 .tiles dd { margin: 0; font-size: 1.5rem; font-weight: 700; }
 .words, .matches { list-style: none; margin: 0; padding: 0; }
