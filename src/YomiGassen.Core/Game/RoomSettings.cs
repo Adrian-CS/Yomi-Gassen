@@ -15,7 +15,9 @@ public sealed record RoomSettings
     /// <summary>Solo en carrera; la supervivencia dura lo que duren los jugadores.</summary>
     public int Rounds { get; init; } = 10;
     public int SecondsPerRound { get; init; } = 10;
-    public string Category { get; init; } = "general";
+    /// <summary>Una de <see cref="WordCategories.All"/>.</summary>
+    public string Category { get; init; } = WordCategories.General;
+
     /// <summary>Niveles de las palabras; en supervivencia los marca la ronda.</summary>
     public int MinLevel { get; init; } = Word.MinLevel;
     public int MaxLevel { get; init; } = Word.MaxLevel;
@@ -39,7 +41,7 @@ public sealed record RoomSettings
         Enum.IsDefined(Mode)
         && Rounds is >= 5 and <= 20
         && SecondsPerRound is >= 5 and <= 20
-        && !string.IsNullOrWhiteSpace(Category)
+        && WordCategories.All.Contains(Category)
         && MinLevel >= Word.MinLevel
         && MaxLevel <= Word.MaxLevel
         && MinLevel <= MaxLevel;

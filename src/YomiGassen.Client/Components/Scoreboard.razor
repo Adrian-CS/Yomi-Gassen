@@ -1,4 +1,3 @@
-@inject IStringLocalizer<Texts> L
 @inject GameClient Game
 
 <ol class="scoreboard">
@@ -10,7 +9,7 @@
                 @player.Name
                 @if (player.Lives is { } lives)
                 {
-                    <span class="lives" role="img" aria-label="@L["LivesLeft", lives]">@(new string('♥', lives))<i>@(new string('♥', SurvivalRules.Lives - lives))</i></span>
+                    <Lives Count="lives" />
                 }
             </span>
             <span class="gain">@(solve is null ? "" : $"+{solve.Points}")</span>

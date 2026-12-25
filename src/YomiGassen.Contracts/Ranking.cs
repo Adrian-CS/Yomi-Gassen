@@ -11,6 +11,9 @@ public static class ApiRoutes
     /// <summary>Necesita identificarse: los amigos son aquellos con quienes se ha compartido partida.</summary>
     public const string FriendsLeaderboard = "/api/leaderboards/friends";
     public const string Players = "/api/players";
+
+    /// <summary>Con «/{id}/replay».</summary>
+    public const string Matches = "/api/matches";
 }
 
 public sealed record RatingChange(Guid PlayerId, int Before, int After);

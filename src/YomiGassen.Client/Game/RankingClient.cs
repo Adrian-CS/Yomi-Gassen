@@ -39,16 +39,21 @@ public sealed class RankingClient(HttpClient http, GameClient game)
     }
 
     /// <returns><c>null</c> si no tiene partidas guardadas.</returns>
-    public async Task<PlayerProfile?> ProfileAsync(Guid player)
+    public Task<PlayerProfile?> ProfileAsync(Guid player) => FindAsync<PlayerProfile>($"{ApiRoutes.Players}/{player}");
+
+    /// <returns><c>null</c> si la partida no existe o aún no se ha guardado.</returns>
+    public Task<ReplayView?> ReplayAsync(Guid match) => FindAsync<ReplayView>($"{ApiRoutes.Matches}/{match}/replay");
+
+    private async Task<T?> FindAsync<T>(string url) where T : class
     {
-        using var response = await http.GetAsync($"{ApiRoutes.Players}/{player}");
+        using var response = await http.GetAsync(url);
         if (response.StatusCode == HttpStatusCode.NotFound)
         {
             return null;
         }
 
         response.EnsureSuccessStatusCode();
-        return await response.Content.ReadFromJsonAsync<PlayerProfile>();
+        return await response.Content.ReadFromJsonAsync<T>();
     }
 
     public Task<RatingPoint[]> RatingAsync(Guid player) => GetAsync<RatingPoint[]>($"{ApiRoutes.Players}/{player}/rating");

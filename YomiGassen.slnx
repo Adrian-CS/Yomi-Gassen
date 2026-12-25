@@ -13,5 +13,6 @@
     <Project Path="tests/YomiGassen.Core.Tests/YomiGassen.Core.Tests.csproj" />
     <Project Path="tests/YomiGassen.E2E.Tests/YomiGassen.E2E.Tests.csproj" />
     <Project Path="tests/YomiGassen.Integration.Tests/YomiGassen.Integration.Tests.csproj" />
+    <Project Path="tests/YomiGassen.LoadTests/YomiGassen.LoadTests.csproj" />
   </Folder>
 </Solution>

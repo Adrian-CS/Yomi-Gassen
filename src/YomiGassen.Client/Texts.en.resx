@@ -62,7 +62,7 @@
   <data name="WaitingRematch" xml:space="preserve"><value>The host can call a rematch.</value></data>
   <data name="LeaveRoom" xml:space="preserve"><value>Leave the room</value></data>
   <data name="Delete" xml:space="preserve"><value>Delete</value></data>
-  <data name="Credits" xml:space="preserve"><value>Words from JMdict and KANJIDIC2, by the</value></data>
+  <data name="Credits" xml:space="preserve"><value>Words from JMdict, JMnedict and KANJIDIC2, by the</value></data>
   <data name="Error_WrongState" xml:space="preserve"><value>The match has already started.</value></data>
   <data name="Error_NotHost" xml:space="preserve"><value>Only the host can do that.</value></data>
   <data name="Error_UnknownPlayer" xml:space="preserve"><value>That player is no longer in the room.</value></data>
@@ -114,4 +114,17 @@
   <data name="MissedWords" xml:space="preserve"><value>Words that keep getting away</value></data>
   <data name="MissedOf" xml:space="preserve"><value>missed {0} of {1}</value></data>
   <data name="RecentMatches" xml:space="preserve"><value>Recent matches</value></data>
+  <data name="Category" xml:space="preserve"><value>Words</value></data>
+  <data name="Category_general" xml:space="preserve"><value>General</value></data>
+  <data name="Category_surname" xml:space="preserve"><value>Surnames</value></data>
+  <data name="Category_station" xml:space="preserve"><value>Stations</value></data>
+  <data name="Replay" xml:space="preserve"><value>Replay</value></data>
+  <data name="WatchReplay" xml:space="preserve"><value>Watch replay</value></data>
+  <data name="NoReplay" xml:space="preserve"><value>That match is not saved. If it just finished, try again in a few seconds.</value></data>
+  <data name="Play" xml:space="preserve"><value>Play</value></data>
+  <data name="Pause" xml:space="preserve"><value>Pause</value></data>
+  <data name="Speed" xml:space="preserve"><value>Speed</value></data>
+  <data name="PreviousRound" xml:space="preserve"><value>Previous round</value></data>
+  <data name="NextRound" xml:space="preserve"><value>Next round</value></data>
+  <data name="Position_replay" xml:space="preserve"><value>Point in the match</value></data>
 </root>

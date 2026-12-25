@@ -3,6 +3,10 @@
 
 <section class="round">
     <p class="meta">
+        @if (Room.Settings.Category != WordCategories.General)
+        {
+            @L[$"Category_{Room.Settings.Category}"] @:·
+        }
         @(IsSurvival ? L["RoundNumber", Round.Number] : L["RoundOf", Round.Number, Room.Settings.Rounds]) · @L["Level", Round.Level]
         @if (Round.Level >= Word.HardLevel)
         {
@@ -14,7 +18,7 @@
         <span class="word" style="--chars:@Round.Surface.Length">@Round.Surface</span>
         @if (Result is not null)
         {
-            <span class="reading">@string.Join("・", Result.Readings)</span>
+            <span class="reading">@WordText.Readings(Result.Readings)</span>
         }
     </div>
 

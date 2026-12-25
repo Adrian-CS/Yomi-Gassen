@@ -898,3 +898,723 @@
 {"Id":2038160,"Surface":"誰にも","Readings":["だれにも"],"MeaningEn":"to anyone; to everyone","Level":6,"Frequency":null}
 {"Id":2118110,"Surface":"何を隠そう","Readings":["なにをかくそう"],"MeaningEn":"to be frank with you; to tell you the truth; I'm going to lay my cards on the table","Level":6,"Frequency":null}
 {"Id":2134360,"Surface":"販売員","Readings":["はんばいいん"],"MeaningEn":"sales staff; salesperson","Level":6,"Frequency":null}
+{"Id":5000114,"Surface":"あいの里公園","Readings":["あいのさとこうえん"],"MeaningEn":"Ainosato Park Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5004143,"Surface":"つきみ野","Readings":["つきみの"],"MeaningEn":"Tsukimino Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5041888,"Surface":"ジヤトコ前","Readings":["ジヤトコまえ"],"MeaningEn":"Jiyatokomae Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5132489,"Surface":"羽生田","Readings":["はにゅうだ"],"MeaningEn":"Hanyūda Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5155493,"Surface":"下丸子","Readings":["しもまるこ"],"MeaningEn":"Shimomaruko Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5160697,"Surface":"下里","Readings":["しもさと"],"MeaningEn":"Shimosato Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5176681,"Surface":"海南","Readings":["かいなん"],"MeaningEn":"Kainan Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5195067,"Surface":"岩山","Readings":["いわやま"],"MeaningEn":"Iwayama Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5219510,"Surface":"京セラ前","Readings":["きょうセラまえ"],"MeaningEn":"Kyōseramae Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5229536,"Surface":"金光","Readings":["こんこう"],"MeaningEn":"Konkou Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5252503,"Surface":"元田中","Readings":["もとたなか"],"MeaningEn":"Mototanaka Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5260545,"Surface":"五月台","Readings":["さつきだい"],"MeaningEn":"Satsukidai Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5267834,"Surface":"公園口","Readings":["こうえんぐち"],"MeaningEn":"Kōenguchi Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5288718,"Surface":"高月","Readings":["たかつき"],"MeaningEn":"Takatsuki Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5294888,"Surface":"国谷","Readings":["くにや"],"MeaningEn":"Kuniya Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5312419,"Surface":"作木口","Readings":["さくぎぐち"],"MeaningEn":"Sakugiguchi Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5319101,"Surface":"三日市","Readings":["みっかいち"],"MeaningEn":"Mikkaichi Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5323325,"Surface":"山田上口","Readings":["やまだかみぐち"],"MeaningEn":"Yamadakamiguchi Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5329083,"Surface":"市来","Readings":["いちき"],"MeaningEn":"Ichiki Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5343968,"Surface":"社台","Readings":["しゃだい"],"MeaningEn":"Shadai Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5360943,"Surface":"出戸","Readings":["でと"],"MeaningEn":"Deto Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5371602,"Surface":"小見川","Readings":["おみがわ"],"MeaningEn":"Omigawa Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5376533,"Surface":"小内海","Readings":["こうちうみ"],"MeaningEn":"Kōchiumi Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5393485,"Surface":"上市","Readings":["かみいち"],"MeaningEn":"Kamiichi Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5397941,"Surface":"上北台","Readings":["かみきただい"],"MeaningEn":"Kamikitadai Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5406601,"Surface":"新月","Readings":["にいつき"],"MeaningEn":"Niitsuki Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5408333,"Surface":"新長田","Readings":["しんながた"],"MeaningEn":"Shinnagata Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5424018,"Surface":"水原","Readings":["すいばら"],"MeaningEn":"Suibara Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5442845,"Surface":"西ノ京","Readings":["にしのきょう"],"MeaningEn":"Nishinokyō Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5446278,"Surface":"西新","Readings":["にしじん"],"MeaningEn":"Nishijin Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5447554,"Surface":"西町","Readings":["にしちょう"],"MeaningEn":"Nishichō Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5451454,"Surface":"青木","Readings":["おおぎ"],"MeaningEn":"Oogi Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5454666,"Surface":"石地","Readings":["いしじ"],"MeaningEn":"Ishiji Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5461215,"Surface":"千石","Readings":["せんごく"],"MeaningEn":"Sengoku Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5465042,"Surface":"川田","Readings":["かわた"],"MeaningEn":"Kawata Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5478629,"Surface":"草道","Readings":["くさみち"],"MeaningEn":"Kusamichi Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5489394,"Surface":"大岩","Readings":["おおいわ"],"MeaningEn":"Ooiwa Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5493645,"Surface":"大西","Readings":["おおにし"],"MeaningEn":"Oonishi Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5496554,"Surface":"大同町","Readings":["だいどうちょう"],"MeaningEn":"Daidouchō Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5504599,"Surface":"谷村町","Readings":["やむらまち"],"MeaningEn":"Yamuramachi Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5511297,"Surface":"池田園","Readings":["いけだえん"],"MeaningEn":"Ikedaen Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5517743,"Surface":"中村","Readings":["なかむら"],"MeaningEn":"Nakamura Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5526856,"Surface":"長山","Readings":["ながやま"],"MeaningEn":"Nagayama Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5530669,"Surface":"直川","Readings":["なおかわ"],"MeaningEn":"Naokawa Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5543248,"Surface":"田切","Readings":["たぎり"],"MeaningEn":"Tagiri Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5552740,"Surface":"東海大学前","Readings":["とうかいだいがくまえ"],"MeaningEn":"Tōkaidaigakumae Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5555452,"Surface":"東青山","Readings":["ひがしあおやま"],"MeaningEn":"Higashiaoyama Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5557979,"Surface":"東矢本","Readings":["ひがしやもと"],"MeaningEn":"Higashiyamoto Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5573378,"Surface":"南角田","Readings":["みなみかくだ"],"MeaningEn":"Minamikakuda Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5575460,"Surface":"南鳥海","Readings":["みなみちょうかい"],"MeaningEn":"Minamichōkai Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5580610,"Surface":"日原","Readings":["にちはら"],"MeaningEn":"Nichihara Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5584074,"Surface":"入地","Readings":["いれじ"],"MeaningEn":"Ireji Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5595719,"Surface":"八ツ森","Readings":["やつもり"],"MeaningEn":"Yatsumori Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5599711,"Surface":"半田","Readings":["はんだ"],"MeaningEn":"Handa Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5644017,"Surface":"北原","Readings":["きたはら"],"MeaningEn":"Kitahara Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5645677,"Surface":"北大野","Readings":["きたおおの"],"MeaningEn":"Kitaoono Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5661720,"Surface":"名谷","Readings":["みょうだに"],"MeaningEn":"Myōdani Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5667985,"Surface":"木上","Readings":["きのえ"],"MeaningEn":"Kinoe Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5671293,"Surface":"野花南","Readings":["のかなん"],"MeaningEn":"Nokanan Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5674620,"Surface":"矢川","Readings":["やがわ"],"MeaningEn":"Yagawa Station","Level":1,"Frequency":null,"Category":"station"}
+{"Id":5000224,"Surface":"あきた白神","Readings":["あきたしらかみ"],"MeaningEn":"Akitashirakami Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5109694,"Surface":"安子ヶ島","Readings":["あこがしま"],"MeaningEn":"Akogashima Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5123996,"Surface":"一宮","Readings":["いちのみや"],"MeaningEn":"Ichinomiya Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5143539,"Surface":"園部","Readings":["そのべ"],"MeaningEn":"Sonobe Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5152362,"Surface":"屋代高校前","Readings":["やしろこうこうまえ"],"MeaningEn":"Yashirokoukoumae Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5175946,"Surface":"海岸寺","Readings":["かいがんじ"],"MeaningEn":"Kaiganji Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5191650,"Surface":"間島","Readings":["まじま"],"MeaningEn":"Majima Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5196090,"Surface":"岩鼻","Readings":["いわはな"],"MeaningEn":"Iwahana Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5216023,"Surface":"宮田","Readings":["みやだ"],"MeaningEn":"Miyada Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5228620,"Surface":"近鉄長島","Readings":["きんてつながしま"],"MeaningEn":"Kintetsunagashima Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5233890,"Surface":"空港通り","Readings":["くうこうどおり"],"MeaningEn":"Kuukoudoori Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5258835,"Surface":"戸畑","Readings":["とばた"],"MeaningEn":"Tobata Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5270649,"Surface":"向日町","Readings":["むこうまち"],"MeaningEn":"Mukōmachi Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5281301,"Surface":"港南台","Readings":["こうなんだい"],"MeaningEn":"Kōnandai Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5290455,"Surface":"高知商業前","Readings":["こうちしょうぎょうまえ"],"MeaningEn":"Kōchishougyoumae Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5298809,"Surface":"根室","Readings":["ねむろ"],"MeaningEn":"Nemuro Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5310375,"Surface":"坂北","Readings":["さかきた"],"MeaningEn":"Sakakita Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5319184,"Surface":"三農校前","Readings":["さんのうこうまえ"],"MeaningEn":"Sannoukoumae Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5328804,"Surface":"市島","Readings":["いちじま"],"MeaningEn":"Ichijima Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5347073,"Surface":"守内かさ神","Readings":["しゅうちかさがみ"],"MeaningEn":"Shuuchikasagami Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5360006,"Surface":"宿戸","Readings":["しゅくのへ"],"MeaningEn":"Shukunohe Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5368203,"Surface":"勝山町","Readings":["かつやまちょう"],"MeaningEn":"Katsuyamachō Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5378147,"Surface":"小野屋","Readings":["おのや"],"MeaningEn":"Onoya Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5395969,"Surface":"上町四丁目","Readings":["かみまちよんちょうめ"],"MeaningEn":"Kamimachiyonchōme Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5406861,"Surface":"新黒部","Readings":["しんくろべ"],"MeaningEn":"Shinkurobe Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5408011,"Surface":"新代田","Readings":["しんだいた"],"MeaningEn":"Shindaita Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5411442,"Surface":"深角","Readings":["ふかすみ"],"MeaningEn":"Fukasumi Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5416616,"Surface":"神宮前","Readings":["じんぐうまえ"],"MeaningEn":"Jinguumae Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5423777,"Surface":"水橋","Readings":["みずはし"],"MeaningEn":"Mizuhashi Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5444310,"Surface":"西宮北口","Readings":["にしのみやきたぐち"],"MeaningEn":"Nishinomiyakitaguchi Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5446854,"Surface":"西相知","Readings":["にしおうち"],"MeaningEn":"Nishiouchi Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5448818,"Surface":"西平内","Readings":["にしひらない"],"MeaningEn":"Nishihiranai Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5455024,"Surface":"石動","Readings":["いするぎ"],"MeaningEn":"Isurugi Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5462694,"Surface":"千葉","Readings":["ちば"],"MeaningEn":"Chiba Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5465818,"Surface":"川和町","Readings":["かわわちょう"],"MeaningEn":"Kawawachō Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5477063,"Surface":"相馬","Readings":["そうま"],"MeaningEn":"Souma Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5488121,"Surface":"大安寺","Readings":["だいあんじ"],"MeaningEn":"Daianji Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5495253,"Surface":"大池遊園","Readings":["おいけゆうえん"],"MeaningEn":"Oikeyūen Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5504737,"Surface":"谷町九丁目","Readings":["たにまちきゅうちょうめ"],"MeaningEn":"Tanimachikyūchōme Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5515090,"Surface":"中央病院前","Readings":["ちゅうおうびょういんまえ"],"MeaningEn":"Chūōbyōinmae Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5520409,"Surface":"中野島","Readings":["なかのしま"],"MeaningEn":"Nakanoshima Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5529173,"Surface":"長和","Readings":["ながわ"],"MeaningEn":"Nagawa Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5540985,"Surface":"天文館通","Readings":["てんもんかんどおり"],"MeaningEn":"Tenmonkandoori Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5547874,"Surface":"都住","Readings":["つすみ"],"MeaningEn":"Tsusumi Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5552733,"Surface":"東海神","Readings":["ひがしかいじん"],"MeaningEn":"Higashikaijin Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5555197,"Surface":"東新宿","Readings":["ひがししんじゅく"],"MeaningEn":"Higashishinjuku Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5556792,"Surface":"東日本橋","Readings":["ひがしにほんばし"],"MeaningEn":"Higashinihonbashi Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5559816,"Surface":"湯平","Readings":["ゆのひら"],"MeaningEn":"Yunohira Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5573916,"Surface":"南港口","Readings":["なんこうぐち"],"MeaningEn":"Nankouguchi Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5576575,"Surface":"南矢代","Readings":["みなみやしろ"],"MeaningEn":"Minamiyashiro Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5581501,"Surface":"日赤病院前","Readings":["にっせきびょういんまえ"],"MeaningEn":"Nissekibyōinmae Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5592511,"Surface":"白銀","Readings":["しろがね"],"MeaningEn":"Shirogane Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5597385,"Surface":"八丁馬場","Readings":["はっちょうばば"],"MeaningEn":"Hacchōbaba Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5608320,"Surface":"美作千代","Readings":["みまさかせんだい"],"MeaningEn":"Mimasakasendai Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5624117,"Surface":"服部川","Readings":["はっとりがわ"],"MeaningEn":"Hattorigawa Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5625369,"Surface":"福島今町","Readings":["ふくしまいままち"],"MeaningEn":"Fukushimaimamachi Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5629874,"Surface":"平福","Readings":["ひらふく"],"MeaningEn":"Hirafuku Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5645988,"Surface":"北天下茶屋","Readings":["きたてんがちゃや"],"MeaningEn":"Kitatengachaya Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5661792,"Surface":"名鉄名古屋","Readings":["めいてつなごや"],"MeaningEn":"Meitetsunagoya Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5674385,"Surface":"矢祭山","Readings":["やまつりやま"],"MeaningEn":"Yamatsuriyama Station","Level":2,"Frequency":null,"Category":"station"}
+{"Id":5001360,"Surface":"えびの飯野","Readings":["えびのいいの"],"MeaningEn":"Ebinoiino Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5109760,"Surface":"安治川口","Readings":["あじかわぐち"],"MeaningEn":"Ajikawaguchi Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5121543,"Surface":"井土ヶ谷","Readings":["いどがや"],"MeaningEn":"Idogaya Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5135551,"Surface":"雲井","Readings":["くもい"],"MeaningEn":"Kumoi Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5150470,"Surface":"岡崎公園前","Readings":["おかざきこうえんまえ"],"MeaningEn":"Okazakikōenmae Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5158364,"Surface":"下大利","Readings":["しもおおり"],"MeaningEn":"Shimooori Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5171696,"Surface":"花輪","Readings":["はなわ"],"MeaningEn":"Hanawa Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5192150,"Surface":"関口","Readings":["せきぐち"],"MeaningEn":"Sekiguchi Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5195259,"Surface":"岩城みなと","Readings":["いわきみなと"],"MeaningEn":"Iwakiminato Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5219652,"Surface":"京急川崎","Readings":["けいきゅうかわさき"],"MeaningEn":"Keikyūkawasaki Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5220616,"Surface":"共和","Readings":["きょうわ"],"MeaningEn":"Kyōwa Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5235232,"Surface":"熊西","Readings":["くまにし"],"MeaningEn":"Kumanishi Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5245965,"Surface":"月崎","Readings":["つきざき"],"MeaningEn":"Tsukizaki Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5260847,"Surface":"五十崎","Readings":["いかざき"],"MeaningEn":"Ikazaki Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5289248,"Surface":"高崎新田","Readings":["たかさきしんでん"],"MeaningEn":"Takasakishinden Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5297578,"Surface":"今治","Readings":["いまばり"],"MeaningEn":"Imabari Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5302097,"Surface":"佐野市","Readings":["さのし"],"MeaningEn":"Sanoshi Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5311795,"Surface":"崎守","Readings":["さきもり"],"MeaningEn":"Sakimori Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5320342,"Surface":"三良坂","Readings":["みらさか"],"MeaningEn":"Mirasaka Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5328936,"Surface":"市辺","Readings":["いちのべ"],"MeaningEn":"Ichinobe Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5337534,"Surface":"鹿ノ谷","Readings":["しかのたに"],"MeaningEn":"Shikanotani Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5345272,"Surface":"借宿前","Readings":["かりやどまえ"],"MeaningEn":"Kariyadomae Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5366105,"Surface":"初石","Readings":["はついし"],"MeaningEn":"Hatsuishi Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5374701,"Surface":"小倉台","Readings":["おぐらだい"],"MeaningEn":"Oguradai Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5384545,"Surface":"松下","Readings":["まつした"],"MeaningEn":"Matsushita Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5385602,"Surface":"松代","Readings":["まつしろ"],"MeaningEn":"Matsushiro Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5391228,"Surface":"上岡","Readings":["かみおか"],"MeaningEn":"Kamioka Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5397376,"Surface":"上飯田","Readings":["かみいいだ"],"MeaningEn":"Kamiiida Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5405569,"Surface":"新井口","Readings":["しんいのくち"],"MeaningEn":"Shin'inokuchi Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5407508,"Surface":"新城","Readings":["しんしろ"],"MeaningEn":"Shinshiro Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5417026,"Surface":"神埼","Readings":["かんざき"],"MeaningEn":"Kanzaki Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5438115,"Surface":"清児","Readings":["せちご"],"MeaningEn":"Sechigo Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5444312,"Surface":"西宮名塩","Readings":["にしのみやなじお"],"MeaningEn":"Nishinomiyanajio Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5447752,"Surface":"西田井","Readings":["にしだい"],"MeaningEn":"Nishidai Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5452312,"Surface":"静内","Readings":["しずない"],"MeaningEn":"Shizunai Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5461303,"Surface":"千倉","Readings":["ちくら"],"MeaningEn":"Chikura Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5467001,"Surface":"浅間町","Readings":["せんげんちょう"],"MeaningEn":"Sengenchō Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5473668,"Surface":"倉本","Readings":["くらもと"],"MeaningEn":"Kuramoto Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5486293,"Surface":"帯広","Readings":["おびひろ"],"MeaningEn":"Obihiro Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5491620,"Surface":"大阪天満宮","Readings":["おおさかてんまんぐう"],"MeaningEn":"Osakatenmanguu Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5514949,"Surface":"中塩田","Readings":["なかしおだ"],"MeaningEn":"Nakashioda Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5524175,"Surface":"朝熊","Readings":["あさま"],"MeaningEn":"Asama Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5538117,"Surface":"的場町","Readings":["まとばちょう"],"MeaningEn":"Matobachō Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5547890,"Surface":"都城","Readings":["みやこのじょう"],"MeaningEn":"Miyakonojō Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5552319,"Surface":"東羽衣","Readings":["ひがしはごろも"],"MeaningEn":"Higashihagoromo Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5555035,"Surface":"東照宮","Readings":["とうしょうぐう"],"MeaningEn":"Toshogu Shrine Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5557184,"Surface":"東府中","Readings":["ひがしふちゅう"],"MeaningEn":"Higashifuchuu Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5567680,"Surface":"栃屋","Readings":["とちや"],"MeaningEn":"Tochiya Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5573973,"Surface":"南高崎","Readings":["みなみたかさき"],"MeaningEn":"Minamitakasaki Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5577449,"Surface":"二ツ井","Readings":["ふたつい"],"MeaningEn":"Futatsui Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5589903,"Surface":"梅小路","Readings":["うめこうじ"],"MeaningEn":"Umekōji Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5596167,"Surface":"八景島","Readings":["はっけいじま"],"MeaningEn":"Hakkeijima Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5601984,"Surface":"飯島","Readings":["いいじま"],"MeaningEn":"Iijima Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5617206,"Surface":"富根","Readings":["とみね"],"MeaningEn":"Tomine Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5624410,"Surface":"福岡","Readings":["ふくおか"],"MeaningEn":"Fukuoka Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5633180,"Surface":"辺川","Readings":["へがわ"],"MeaningEn":"Hegawa Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5646041,"Surface":"北田辺","Readings":["きたたなべ"],"MeaningEn":"Kitatanabe Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5655902,"Surface":"万富","Readings":["まんとみ"],"MeaningEn":"Mantomi Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5672549,"Surface":"野田城","Readings":["のだじょう"],"MeaningEn":"Nodajō Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5693529,"Surface":"養父","Readings":["やぶ"],"MeaningEn":"Yabu Station","Level":3,"Frequency":null,"Category":"station"}
+{"Id":5000471,"Surface":"あつみ温泉","Readings":["あつみおんせん"],"MeaningEn":"Atsumionsen Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5129693,"Surface":"宇賀本郷","Readings":["うがほんごう"],"MeaningEn":"Ugahongou Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5130935,"Surface":"宇品五丁目","Readings":["うじなごちょうめ"],"MeaningEn":"Ujinagochōme Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5138021,"Surface":"永山","Readings":["ながやま"],"MeaningEn":"Nagayama Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5154819,"Surface":"下宇和","Readings":["しもうわ"],"MeaningEn":"Shimouwa Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5160464,"Surface":"下夜久野","Readings":["しもやくの"],"MeaningEn":"Shimoyakuno Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5169026,"Surface":"河崎口","Readings":["かわさきぐち"],"MeaningEn":"Kawasakiguchi Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5169791,"Surface":"河和口","Readings":["こうわぐち"],"MeaningEn":"Kōwaguchi Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5195489,"Surface":"岩泉","Readings":["いわいずみ"],"MeaningEn":"Iwaizumi Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5211469,"Surface":"久々原","Readings":["くぐはら"],"MeaningEn":"Kuguhara Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5212978,"Surface":"久谷","Readings":["くたに"],"MeaningEn":"Kutani Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5219567,"Surface":"京王永山","Readings":["けいおうながやま"],"MeaningEn":"Keiounagayama Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5228314,"Surface":"近永","Readings":["ちかなが"],"MeaningEn":"Chikanaga Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5244830,"Surface":"穴生","Readings":["あのお"],"MeaningEn":"Anoo Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5255164,"Surface":"現川","Readings":["うつつがわ"],"MeaningEn":"Utsutsugawa Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5269461,"Surface":"厚内","Readings":["あつない"],"MeaningEn":"Atsunai Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5290274,"Surface":"高蔵寺","Readings":["こうぞうじ"],"MeaningEn":"Kōzouji Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5304978,"Surface":"砂川七番","Readings":["すながわななばん"],"MeaningEn":"Sunagawananaban Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5313023,"Surface":"桜新町","Readings":["さくらしんまち"],"MeaningEn":"Sakurashinmachi Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5315740,"Surface":"三河知立","Readings":["みかわちりゅう"],"MeaningEn":"Mikawachiryū Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5326498,"Surface":"四郷","Readings":["しごう"],"MeaningEn":"Shigou Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5330566,"Surface":"志文","Readings":["しぶん"],"MeaningEn":"Shibun Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5345312,"Surface":"尺土","Readings":["しゃくど"],"MeaningEn":"Shakudo Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5352243,"Surface":"宗佐","Readings":["そうさ"],"MeaningEn":"Sousa Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5373722,"Surface":"小針","Readings":["こばり"],"MeaningEn":"Kobari Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5392085,"Surface":"上郷","Readings":["かみごう"],"MeaningEn":"Kamigou Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5397884,"Surface":"上豊田","Readings":["かみとよた"],"MeaningEn":"Kamitoyota Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5405647,"Surface":"新井薬師前","Readings":["あらいやくしまえ"],"MeaningEn":"Araiyakushimae Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5407704,"Surface":"新西大寺町筋","Readings":["しんさいだいじちょうすじ"],"MeaningEn":"Shinsaidaijichōsuji Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5419397,"Surface":"身延","Readings":["みのぶ"],"MeaningEn":"Minobu Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5432585,"Surface":"成増","Readings":["なります"],"MeaningEn":"Narimasu Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5446771,"Surface":"西泉","Readings":["にしいずみ"],"MeaningEn":"Nishiizumi Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5450754,"Surface":"青郷","Readings":["あおのごう"],"MeaningEn":"Aonogou Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5464732,"Surface":"川西能勢口","Readings":["かわにしのせぐち"],"MeaningEn":"Kawanishinoseguchi Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5470242,"Surface":"善行","Readings":["ぜんぎょう"],"MeaningEn":"Zengyou Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5477444,"Surface":"総元","Readings":["ふさもと"],"MeaningEn":"Fusamoto Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5486316,"Surface":"帯織","Readings":["おびおり"],"MeaningEn":"Obiori Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5496011,"Surface":"大田郷","Readings":["おおたごう"],"MeaningEn":"Ootagou Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5508916,"Surface":"地下鉄成増","Readings":["ちかてつなります"],"MeaningEn":"Chikatetsunarimasu Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5516948,"Surface":"中条","Readings":["なかじょう"],"MeaningEn":"Nakajō Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5526460,"Surface":"長久手古戦場","Readings":["ながくてこせんじょう"],"MeaningEn":"Nagakutekosenjō Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5548296,"Surface":"都留市","Readings":["つるし"],"MeaningEn":"Tsurushi Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5554909,"Surface":"東小諸","Readings":["ひがしこもろ"],"MeaningEn":"Higashikomoro Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5559250,"Surface":"湯河原","Readings":["ゆがわら"],"MeaningEn":"Yugawara Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5573239,"Surface":"南河内","Readings":["みなみごうち"],"MeaningEn":"Minamigouchi Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5580187,"Surface":"日永","Readings":["ひなが"],"MeaningEn":"Hinaga Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5589282,"Surface":"拝島","Readings":["はいじま"],"MeaningEn":"Haijima Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5603613,"Surface":"比島","Readings":["ひしま"],"MeaningEn":"Hishima Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5605231,"Surface":"備後三川","Readings":["びんごみかわ"],"MeaningEn":"Bingomikawa Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5608311,"Surface":"美作河井","Readings":["みまさかかわい"],"MeaningEn":"Mimasakakawai Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5617548,"Surface":"富士松","Readings":["ふじまつ"],"MeaningEn":"Fujimatsu Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5621286,"Surface":"武川","Readings":["たけかわ"],"MeaningEn":"Takekawa Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5621825,"Surface":"武豊","Readings":["たけとよ"],"MeaningEn":"Taketoyo Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5632568,"Surface":"片貝","Readings":["かたかい"],"MeaningEn":"Katakai Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5636275,"Surface":"宝達","Readings":["ほうだつ"],"MeaningEn":"Houdatsu Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5640242,"Surface":"豊後中村","Readings":["ぶんごなかむら"],"MeaningEn":"Bungonakamura Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5640985,"Surface":"豊富","Readings":["とよとみ"],"MeaningEn":"Toyotomi Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5644940,"Surface":"北条","Readings":["きたじょう"],"MeaningEn":"Kitajō Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5655847,"Surface":"万能倉","Readings":["まなぐら"],"MeaningEn":"Managura Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5685550,"Surface":"由仁","Readings":["ゆに"],"MeaningEn":"Yuni Station","Level":4,"Frequency":null,"Category":"station"}
+{"Id":5001157,"Surface":"いわて沼宮内","Readings":["いわてぬまくない"],"MeaningEn":"Iwatenumakunai Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5127270,"Surface":"稲原","Readings":["いなはら"],"MeaningEn":"Inahara Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5134909,"Surface":"浦山","Readings":["うらやま"],"MeaningEn":"Urayama Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5142114,"Surface":"越後湯沢","Readings":["えちごゆざわ"],"MeaningEn":"Echigoyuzawa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5144853,"Surface":"遠江一宮","Readings":["とおとうみいちのみや"],"MeaningEn":"Tootoumiichinomiya Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5149198,"Surface":"横浜本牧","Readings":["よこはまほんもく"],"MeaningEn":"Yokohamahonmoku Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5163613,"Surface":"加津佐","Readings":["かづさ"],"MeaningEn":"Kazusa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5175814,"Surface":"海浦","Readings":["うみのうら"],"MeaningEn":"Uminoura Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5185900,"Surface":"釜ノ鼻","Readings":["かまのはな"],"MeaningEn":"Kamanohana Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5195337,"Surface":"岩瀬","Readings":["いわせ"],"MeaningEn":"Iwase Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5208800,"Surface":"吉久","Readings":["よしひさ"],"MeaningEn":"Yoshihisa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5214711,"Surface":"宮の陣","Readings":["みやのじん"],"MeaningEn":"Miyanojin Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5223097,"Surface":"狭山ヶ丘","Readings":["さやまがおか"],"MeaningEn":"Sayamagaoka Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5230744,"Surface":"金谷沢","Readings":["かなやさわ"],"MeaningEn":"Kanayasawa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5239402,"Surface":"恵み野","Readings":["めぐみの"],"MeaningEn":"Megumino Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5258040,"Surface":"戸越公園","Readings":["とごしこうえん"],"MeaningEn":"Togoshi Park Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5264415,"Surface":"御宿","Readings":["おんじゅく"],"MeaningEn":"Onjuku Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5279268,"Surface":"江迎鹿町","Readings":["えむかえしかまち"],"MeaningEn":"Emukaeshikamachi Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5281879,"Surface":"甲奴","Readings":["こうぬ"],"MeaningEn":"Kōnu Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5289457,"Surface":"高師浜","Readings":["たかしのはま"],"MeaningEn":"Takashinohama Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5303273,"Surface":"左沢","Readings":["あてらざわ"],"MeaningEn":"Aterazawa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5320133,"Surface":"三野瀬","Readings":["みのせ"],"MeaningEn":"Minose Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5332685,"Surface":"紫香楽宮跡","Readings":["しがらきぐうし"],"MeaningEn":"Shigarakiguushi Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5348280,"Surface":"狩場沢","Readings":["かりばさわ"],"MeaningEn":"Karibasawa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5366608,"Surface":"庶路","Readings":["しょろ"],"MeaningEn":"Shoro Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5387126,"Surface":"沼ノ沢","Readings":["ぬまのさわ"],"MeaningEn":"Numanosawa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5398071,"Surface":"上麻生","Readings":["かみあそう"],"MeaningEn":"Kamiasou Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5405803,"Surface":"新横浜","Readings":["しんよこはま"],"MeaningEn":"Shin'yokohama Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5408980,"Surface":"新飯塚","Readings":["しんいいづか"],"MeaningEn":"Shin'iizuka Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5422551,"Surface":"須坂","Readings":["すざか"],"MeaningEn":"Suzaka Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5430182,"Surface":"瀬上","Readings":["せのうえ"],"MeaningEn":"Senoue Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5445081,"Surface":"西江井ヶ島","Readings":["にしえいがしま"],"MeaningEn":"Nishieigashima Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5448830,"Surface":"西米沢","Readings":["にしよねざわ"],"MeaningEn":"Nishiyonezawa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5458984,"Surface":"仙崎","Readings":["せんざき"],"MeaningEn":"Senzaki Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5469425,"Surface":"前沢","Readings":["まえさわ"],"MeaningEn":"Maesawa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5484082,"Surface":"多摩センター","Readings":["たまセンター"],"MeaningEn":"Tama Center Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5491534,"Surface":"大阪狭山市","Readings":["おおさかさやまし"],"MeaningEn":"Osakasayamashi Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5500924,"Surface":"滝水","Readings":["たきみず"],"MeaningEn":"Takimizu Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5505653,"Surface":"丹荘","Readings":["たんしょう"],"MeaningEn":"Tanshou Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5515748,"Surface":"中軽井沢","Readings":["なかかるいざわ"],"MeaningEn":"Nakakaruizawa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5529931,"Surface":"鳥沢","Readings":["とりさわ"],"MeaningEn":"Torisawa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5532146,"Surface":"津奈木","Readings":["つなぎ"],"MeaningEn":"Tsunagi Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5535299,"Surface":"鶴沼","Readings":["つるぬま"],"MeaningEn":"Tsurunuma Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5545611,"Surface":"斗賀野","Readings":["とがの"],"MeaningEn":"Togano Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5552352,"Surface":"東浦","Readings":["ひがしうら"],"MeaningEn":"Higashiura Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5557206,"Surface":"東武竹沢","Readings":["とうぶたけざわ"],"MeaningEn":"Tōbutakezawa Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5561754,"Surface":"藤根","Readings":["ふじね"],"MeaningEn":"Fujine Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5572823,"Surface":"南が丘","Readings":["みなみがおか"],"MeaningEn":"Minamigaoka Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5578431,"Surface":"二色浜","Readings":["にしきのはま"],"MeaningEn":"Nishikinohama Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5592908,"Surface":"白神岳登山口","Readings":["しらかみだけとざんぐち"],"MeaningEn":"Shirakamidaketozanguchi Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5604188,"Surface":"肥前大浦","Readings":["ひぜんおおうら"],"MeaningEn":"Hizen'ooura Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5609909,"Surface":"美濃川合","Readings":["みのかわい"],"MeaningEn":"Minokawai Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5615344,"Surface":"浜大津","Readings":["はまおおつ"],"MeaningEn":"Hamaootsu Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5621339,"Surface":"武蔵溝ノ口","Readings":["むさしみぞのくち"],"MeaningEn":"Musashimizonokuchi Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5632835,"Surface":"片瀬山","Readings":["かたせやま"],"MeaningEn":"Kataseyama Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5644902,"Surface":"北上尾","Readings":["きたあげお"],"MeaningEn":"Kitaageo Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5651097,"Surface":"摩周","Readings":["ましゅう"],"MeaningEn":"Mashuu Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5666662,"Surface":"網引","Readings":["あびき"],"MeaningEn":"Abiki Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5674144,"Surface":"矢越","Readings":["やごし"],"MeaningEn":"Yagoshi Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5693585,"Surface":"養老渓谷","Readings":["ようろうけいこく"],"MeaningEn":"Yōroukeikoku Station","Level":5,"Frequency":null,"Category":"station"}
+{"Id":5002740,"Surface":"さくら夙川","Readings":["さくらしゅくがわ"],"MeaningEn":"Sakurashukugawa Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5101634,"Surface":"阿南","Readings":["あなん"],"MeaningEn":"Anan Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5102094,"Surface":"阿母崎","Readings":["あぼざき"],"MeaningEn":"Abozaki Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5106509,"Surface":"芦原町","Readings":["あしはらちょう"],"MeaningEn":"Ashiharachō Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5110599,"Surface":"安中榛名","Readings":["あんなかはるな"],"MeaningEn":"Annakaharuna Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5114615,"Surface":"伊勢市","Readings":["いせし"],"MeaningEn":"Iseshi Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5115298,"Surface":"伊東","Readings":["いとう"],"MeaningEn":"Itou Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5115904,"Surface":"伊那北","Readings":["いなきた"],"MeaningEn":"Inakita Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5116317,"Surface":"伊予小松","Readings":["いよこまつ"],"MeaningEn":"Iyokomatsu Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5122833,"Surface":"磯ノ浦","Readings":["いそのうら"],"MeaningEn":"Isonoura Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5133878,"Surface":"鵜の木","Readings":["うのき"],"MeaningEn":"Unoki Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5142120,"Surface":"越後堀之内","Readings":["えちごほりのうち"],"MeaningEn":"Echigohorinouchi Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5152152,"Surface":"荻野","Readings":["おぎの"],"MeaningEn":"Ogino Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5170583,"Surface":"花隈","Readings":["はなくま"],"MeaningEn":"Hanakuma Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5183398,"Surface":"笠縫","Readings":["かさぬい"],"MeaningEn":"Kasanui Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5186515,"Surface":"鴨宮","Readings":["かものみや"],"MeaningEn":"Kamonomiya Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5195830,"Surface":"岩槻","Readings":["いわつき"],"MeaningEn":"Iwatsuki Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5201713,"Surface":"紀伊清水","Readings":["きいしみず"],"MeaningEn":"Kiishimizu Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5218276,"Surface":"牛渕団地前","Readings":["うしぶちだんちまえ"],"MeaningEn":"Ushibuchidanchimae Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5233144,"Surface":"駒ヶ嶺","Readings":["こまがみね"],"MeaningEn":"Komagamine Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5236415,"Surface":"栗林公園","Readings":["りつりんこうえん"],"MeaningEn":"Ritsurin Park Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5262808,"Surface":"吾桑","Readings":["あそう"],"MeaningEn":"Asou Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5277205,"Surface":"弘前東高前","Readings":["ひろさきひがしこうまえ"],"MeaningEn":"Hirosakihigashikoumae Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5291196,"Surface":"高幡不動","Readings":["たかはたふどう"],"MeaningEn":"Takahatafudou Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5298664,"Surface":"根笠","Readings":["ねがさ"],"MeaningEn":"Negasa Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5313774,"Surface":"笹津","Readings":["ささづ"],"MeaningEn":"Sasazu Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5318275,"Surface":"三鷹","Readings":["みたか"],"MeaningEn":"Mitaka Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5334600,"Surface":"寺庄","Readings":["てらしょう"],"MeaningEn":"Terashou Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5342687,"Surface":"篠山口","Readings":["ささやまぐち"],"MeaningEn":"Sasayamaguchi Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5359937,"Surface":"夙川","Readings":["しゅくがわ"],"MeaningEn":"Shukugawa Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5378664,"Surface":"小涌谷","Readings":["こわきだに"],"MeaningEn":"Kowakidani Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5390875,"Surface":"上磯","Readings":["かみいそ"],"MeaningEn":"Kamiiso Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5401435,"Surface":"常陸鴻巣","Readings":["ひたちこうのす"],"MeaningEn":"Hitachikounosu Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5408739,"Surface":"新苫小牧","Readings":["しんとまこまい"],"MeaningEn":"Shintomakomai Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5425179,"Surface":"水俣","Readings":["みなまた"],"MeaningEn":"Minamata Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5443121,"Surface":"西粟倉","Readings":["にしあわくら"],"MeaningEn":"Nishiawakura Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5448620,"Surface":"西埠頭","Readings":["にしふとう"],"MeaningEn":"Nishifutou Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5465630,"Surface":"川俣","Readings":["かわまた"],"MeaningEn":"Kawamata Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5492257,"Surface":"大釈迦","Readings":["だいしゃか"],"MeaningEn":"Daishaka Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5502819,"Surface":"只見","Readings":["ただみ"],"MeaningEn":"Tadami Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5513875,"Surface":"筑前山手","Readings":["ちくぜんやまて"],"MeaningEn":"Chikuzen'yamate Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5517142,"Surface":"中菅谷","Readings":["なかすがや"],"MeaningEn":"Nakasugaya Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5528180,"Surface":"長瀞","Readings":["ながとろ"],"MeaningEn":"Nagatoro Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5549487,"Surface":"土樽","Readings":["つちたる"],"MeaningEn":"Tsuchitaru Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5557717,"Surface":"東湊","Readings":["ひがしみなと"],"MeaningEn":"Higashiminato Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5572962,"Surface":"南伊東","Readings":["みなみいとう"],"MeaningEn":"Minamiitou Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5578993,"Surface":"二俣尾","Readings":["ふたまたお"],"MeaningEn":"Futamatao Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5587366,"Surface":"播磨新宮","Readings":["はりましんぐう"],"MeaningEn":"Harimashinguu Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5591953,"Surface":"柏木町","Readings":["かしわぎちょう"],"MeaningEn":"Kashiwagichō Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5596132,"Surface":"八栗登山口","Readings":["やくりとざんぐち"],"MeaningEn":"Yakuritozanguchi Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5602577,"Surface":"磐城浅川","Readings":["いわきあさかわ"],"MeaningEn":"Iwakiasakawa Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5604953,"Surface":"樋口","Readings":["ひぐち"],"MeaningEn":"Higuchi Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5611679,"Surface":"彦山","Readings":["ひこさん"],"MeaningEn":"Hikosan Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5639651,"Surface":"蓬栄","Readings":["ほうえい"],"MeaningEn":"Houei Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5645886,"Surface":"北朝霞","Readings":["きたあさか"],"MeaningEn":"Kitaasaka Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5649835,"Surface":"本楯","Readings":["もとたて"],"MeaningEn":"Mototate Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5658665,"Surface":"箕島","Readings":["みのしま"],"MeaningEn":"Minoshima Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5681826,"Surface":"揖斐","Readings":["いび"],"MeaningEn":"Ibi Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5704111,"Surface":"龍岡城","Readings":["たつおかじょう"],"MeaningEn":"Tatsuokajō Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5718793,"Surface":"鷲塚針原","Readings":["わしづかはりばら"],"MeaningEn":"Washizukaharibara Station","Level":6,"Frequency":null,"Category":"station"}
+{"Id":5110241,"Surface":"安西","Readings":["あんざい","あんぜい","やすにし"],"MeaningEn":"Anzai","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5133359,"Surface":"雨森","Readings":["あめのもり","あまもり","あめもり","あまみや","うもり"],"MeaningEn":"Amenomori","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5153943,"Surface":"音羽","Readings":["おとわ","おとは","おとはね","おとば"],"MeaningEn":"Otowa","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5167538,"Surface":"家田","Readings":["いえだ","いえた","かた","かだ","つかだ","やた","やだ"],"MeaningEn":"Ieda","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5176968,"Surface":"海野","Readings":["うんの","うみの","あまの","うちの","うの","うのみ","かいの"],"MeaningEn":"Unno","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5193101,"Surface":"丸","Readings":["まる","がん","まるい","まるさき","まるざき","まろ","わに"],"MeaningEn":"Maru","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5194783,"Surface":"岩見","Readings":["いわみ"],"MeaningEn":"Iwami","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5216015,"Surface":"宮田","Readings":["みやた","みやだ"],"MeaningEn":"Miyata","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5225822,"Surface":"玉田","Readings":["たまだ","ぎょくた","たまた"],"MeaningEn":"Tamada","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5230579,"Surface":"金村","Readings":["かねむら","かなむら"],"MeaningEn":"Kanemura","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5253300,"Surface":"原田","Readings":["はらだ","はらた","はるだ"],"MeaningEn":"Harada","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5260529,"Surface":"五月女","Readings":["さおとめ","さうとめ","さつき","さつきじょ","さつきの","さつきめ","さめ","そうとめ","そおとめ","そとめ"],"MeaningEn":"Saotome","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5288253,"Surface":"高橋","Readings":["たかはし","たかしはし","たかなはし","たかはさ","たかはみ","たかばし","たかもり","たけはし","たすはし","たはし","たんはし"],"MeaningEn":"Takahashi","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5291775,"Surface":"高野","Readings":["たかの","こうの","こうや","こおの","たかぬ"],"MeaningEn":"Takano","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5296715,"Surface":"黒木","Readings":["くろき","くろぎ","くろぐ"],"MeaningEn":"Kuroki","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5308053,"Surface":"細見","Readings":["ほそみ"],"MeaningEn":"Hosomi","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5316242,"Surface":"三橋","Readings":["みつはし","みはし","みしはし","みつばし","みばし"],"MeaningEn":"Mitsuhashi","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5319997,"Surface":"三木","Readings":["みき","さうき","さうぎ","さんき","さんぎ","みぎ","みつき","みつぎ"],"MeaningEn":"Miki","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5322375,"Surface":"山室","Readings":["やまむろ"],"MeaningEn":"Yamamuro","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5324466,"Surface":"山木","Readings":["やまき","やまぎ"],"MeaningEn":"Yamaki","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5334631,"Surface":"寺西","Readings":["てらにし"],"MeaningEn":"Teranishi","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5340205,"Surface":"室山","Readings":["むろやま","むろめやま"],"MeaningEn":"Muroyama","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5357923,"Surface":"十川","Readings":["そがわ","おがわ","じゅうかわ","じゅうがわ","そかわ","そご","そごう","とうかわ","とかわ","とがわ","とつかわ"],"MeaningEn":"Sogawa","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5371975,"Surface":"小高","Readings":["おだか","こだか","こたか"],"MeaningEn":"Odaka","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5375286,"Surface":"小池","Readings":["こいけ","おいけ","こいや","こういけ","こうじ"],"MeaningEn":"Koike","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5378823,"Surface":"小林","Readings":["こばやし","こはやし","おはやし","おばやし","こじやし","こばやき","こばやは"],"MeaningEn":"Kobayashi","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5402612,"Surface":"植木","Readings":["うえき","うえぎ"],"MeaningEn":"Ueki","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5410256,"Surface":"森戸","Readings":["もりと","もりど"],"MeaningEn":"Morito","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5411067,"Surface":"森野","Readings":["もりの","しんの","もりや"],"MeaningEn":"Morino","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5425267,"Surface":"水木","Readings":["みずき","みづき","みなき"],"MeaningEn":"Mizuki","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5442655,"Surface":"西","Readings":["にし","さい","かわち","にしざき","にしつる","にしはま"],"MeaningEn":"Nishi","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5450763,"Surface":"青空","Readings":["あおぞら"],"MeaningEn":"Aozora","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5453916,"Surface":"石山","Readings":["いしやま"],"MeaningEn":"Ishiyama","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5456567,"Surface":"赤川","Readings":["あかがわ","あかかわ","せきがわ"],"MeaningEn":"Akagawa","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5464643,"Surface":"川人","Readings":["かわと","かわひと","かわびと","かわんど"],"MeaningEn":"Kawato","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5468491,"Surface":"船田","Readings":["ふなだ","せんだ","ふなた","ふねた","ふねだ"],"MeaningEn":"Funada","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5478463,"Surface":"草場","Readings":["くさば"],"MeaningEn":"Kusaba","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5482647,"Surface":"村木","Readings":["むらき","むらぎ"],"MeaningEn":"Muraki","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5491163,"Surface":"大高","Readings":["おおたか","おおだか","おたか"],"MeaningEn":"Ootaka","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5494937,"Surface":"大谷","Readings":["おおたに","おおや","おおがい","おおだに","おたに","だいたに"],"MeaningEn":"Ootani","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5497317,"Surface":"大八木","Readings":["おおやぎ","おおやき"],"MeaningEn":"Ooyagi","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5504398,"Surface":"谷山","Readings":["たにやま"],"MeaningEn":"Taniyama","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5511036,"Surface":"池山","Readings":["いけやま","いかやま"],"MeaningEn":"Ikeyama","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5513005,"Surface":"竹村","Readings":["たけむら","ちくそん"],"MeaningEn":"Takemura","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5517390,"Surface":"中川","Readings":["なかがわ","なかかわ","なかが","なかがは","のかが"],"MeaningEn":"Nakagawa","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5520543,"Surface":"中里","Readings":["なかざと","なかさと"],"MeaningEn":"Nakazato","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5527970,"Surface":"長田","Readings":["おさだ","ながた","おざ","おざだ","ちょうだ"],"MeaningEn":"Osada","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5540577,"Surface":"天草","Readings":["あまくさ","あまぐさ"],"MeaningEn":"Amakusa","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5543705,"Surface":"田中","Readings":["たなか","たなた","たんか","だなか","でんちゅう","なたか","ぬなか","のなか","ひろか","やなか"],"MeaningEn":"Tanaka","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5551424,"Surface":"島田","Readings":["しまだ","しくだ","しまた","みまだ"],"MeaningEn":"Shimada","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5571511,"Surface":"内田","Readings":["うちだ","ういだ","うちた"],"MeaningEn":"Uchida","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5579044,"Surface":"二木","Readings":["にき","ふたき","ふたぎ","ふたつき","ふたつぎ","にぎ"],"MeaningEn":"Niki","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5593496,"Surface":"白土","Readings":["しらと","しらつち","しらど","しろつち","しろづち","しろと","しろど","はくと","はくど"],"MeaningEn":"Shirato","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5625325,"Surface":"福島","Readings":["ふくしま","くらりせ","ふくし","ふくしあ","ふくじま","ふくてま","ふくま"],"MeaningEn":"Fukushima","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5642958,"Surface":"北","Readings":["きた","きたばしり"],"MeaningEn":"Kita","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5649336,"Surface":"本間","Readings":["ほんま"],"MeaningEn":"Honma","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5667813,"Surface":"木山","Readings":["きやま","こやま","よねやま"],"MeaningEn":"Kiyama","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5671501,"Surface":"野見山","Readings":["のみやま","のげやま"],"MeaningEn":"Nomiyama","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5673010,"Surface":"野木","Readings":["のぎ","のき"],"MeaningEn":"Nogi","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5699241,"Surface":"里見","Readings":["さとみ"],"MeaningEn":"Satomi","Level":1,"Frequency":null,"Category":"surname"}
+{"Id":5108376,"Surface":"安","Readings":["あん","やす","あだか","あなし","しずか","やすい","やすき","やすこ","やすし"],"MeaningEn":"An","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5110860,"Surface":"安東","Readings":["あんどう","あとう","あんとう","あんど"],"MeaningEn":"Andou","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5123992,"Surface":"一宮","Readings":["いちみや","いちのみや","かずみや"],"MeaningEn":"Ichimiya","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5148202,"Surface":"横井","Readings":["よこい"],"MeaningEn":"Yokoi","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5150445,"Surface":"岡崎","Readings":["おかざき","おかさき"],"MeaningEn":"Okazaki","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5160014,"Surface":"下平","Readings":["しもだいら","しもたいら","しもひら","かひら","したひら","しもたい","しもへい","もとだいら"],"MeaningEn":"Shimodaira","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5191704,"Surface":"間部","Readings":["まなべ","かんべ","はさべ","まぶ","まべ"],"MeaningEn":"Manabe","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5193932,"Surface":"岸谷","Readings":["きしたに","きしや"],"MeaningEn":"Kishitani","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5215112,"Surface":"宮原","Readings":["みやはら","みやのはら","みやのはる","みやはる","みやばら","みやばる"],"MeaningEn":"Miyahara","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5216122,"Surface":"宮島","Readings":["みやじま","みやしま"],"MeaningEn":"Miyajima","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5219016,"Surface":"魚住","Readings":["うおずみ","うおすみ","うおづみ"],"MeaningEn":"Uozumi","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5232184,"Surface":"九重","Readings":["ここのえ","くえ","くじゅう","くのう"],"MeaningEn":"Kokonoe","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5253432,"Surface":"原島","Readings":["はらしま","はらじま"],"MeaningEn":"Harashima","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5261462,"Surface":"五島","Readings":["ごとう","ごしま","いつしま","いつじま","こじま","ごじま","ごどう"],"MeaningEn":"Gotō","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5270432,"Surface":"向谷","Readings":["むかいだに","むかいや","こうたに","むかいたに","むかや","むきたに","むこうだに","むこうや"],"MeaningEn":"Mukaidani","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5287881,"Surface":"高屋","Readings":["たかや","こうや"],"MeaningEn":"Takaya","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5296618,"Surface":"黒部","Readings":["くろべ"],"MeaningEn":"Kurobe","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5302045,"Surface":"佐野","Readings":["さの"],"MeaningEn":"Sano","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5310522,"Surface":"坂野","Readings":["ばんの","さかの","なかの","はんの"],"MeaningEn":"Banno","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5318212,"Surface":"三代","Readings":["さんだい","みしろ","みかわり","みだい","みちよ","みつしろ","みつだい","みつよ","みよし"],"MeaningEn":"Sandai","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5323949,"Surface":"山部","Readings":["やまべ","やまべの"],"MeaningEn":"Yamabe","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5334113,"Surface":"児玉","Readings":["こだま","おたま","こたま","こまだ"],"MeaningEn":"Kodama","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5349138,"Surface":"酒井","Readings":["さかい","さけい"],"MeaningEn":"Sakai","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5359488,"Surface":"重村","Readings":["しげむら","おもむら"],"MeaningEn":"Shigemura","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5368458,"Surface":"勝村","Readings":["かつむら","かちむら","まさむら"],"MeaningEn":"Katsumura","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5371060,"Surface":"小宮山","Readings":["こみやま","こみややま"],"MeaningEn":"Komiyama","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5376898,"Surface":"小畑","Readings":["おばた","えみりや","おはた","おばたけ","こはた","こばた","こばたけ"],"MeaningEn":"Obata","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5384537,"Surface":"松下","Readings":["まつした","まつもと"],"MeaningEn":"Matsushita","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5385881,"Surface":"松島","Readings":["まつしま","まつざき","まつじま"],"MeaningEn":"Matsushima","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5402443,"Surface":"植草","Readings":["うえくさ","いぐさ","うえぐさ","しょくくさ"],"MeaningEn":"Uekusa","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5409010,"Surface":"新美","Readings":["にいみ","あらみ","あらよし","しんび","しんみ"],"MeaningEn":"Niimi","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5411674,"Surface":"深水","Readings":["ふかみ","しんすい","しみず","ふかみず","ふかみづ","ふこうず"],"MeaningEn":"Fukami","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5413806,"Surface":"真山","Readings":["まやま","さなやま","さのやま","しんざん"],"MeaningEn":"Mayama","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5416215,"Surface":"神","Readings":["じん","かみ","かん","こう","かうざき","かなざき","かみさき","かみざき","かみたか","かみむら","かんざき","さん","しん"],"MeaningEn":"Jin","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5418074,"Surface":"神内","Readings":["じんない","かみうち","かなうち","かみない","こうち","しんうち","しんない"],"MeaningEn":"Jinnai","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5438315,"Surface":"清水","Readings":["しみず","きよみず","いさお","きよみ","きよみづ","しみす","しみづ","せいすい"],"MeaningEn":"Shimizu","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5453034,"Surface":"石井","Readings":["いしい","いわい"],"MeaningEn":"Ishii","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5464273,"Surface":"川崎","Readings":["かわさき","かわざき","はねだぼうる","やまざき"],"MeaningEn":"Kawasaki","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5467466,"Surface":"浅野","Readings":["あさの"],"MeaningEn":"Asano","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5476611,"Surface":"相原","Readings":["あいはら","あいばら","あいら","さがら"],"MeaningEn":"Aihara","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5481894,"Surface":"村井","Readings":["むらい"],"MeaningEn":"Murai","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5487602,"Surface":"代田","Readings":["しろた","だいた","しろだ","だいだ","よだ"],"MeaningEn":"Shirota","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5495908,"Surface":"大庭","Readings":["おおば","おおそこ","おおには","おおにわ","おおむね","おおむば","おば","だいてい","だいば"],"MeaningEn":"Ooba","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5512613,"Surface":"竹宮","Readings":["たけみや"],"MeaningEn":"Takemiya","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5519605,"Surface":"中畑","Readings":["なかはた","なかばた","なかばはた"],"MeaningEn":"Nakahata","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5526238,"Surface":"長岡","Readings":["ながおか"],"MeaningEn":"Nagaoka","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5544489,"Surface":"田波","Readings":["たなみ","たわ"],"MeaningEn":"Tanami","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5551607,"Surface":"島本","Readings":["しまもと"],"MeaningEn":"Shimamoto","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5559830,"Surface":"湯本","Readings":["ゆもと","ゆみと","よもと"],"MeaningEn":"Yumoto","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5580688,"Surface":"日向","Readings":["ひゅうが","ひなた","にっこう","ひうが","ひがの","ひこう","ひな","ひむか","ひむかい","ひむき","ひゅが"],"MeaningEn":"Hyūga","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5592678,"Surface":"白坂","Readings":["しらさか","しらざか","しろさか","しろざか"],"MeaningEn":"Shirasaka","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5597590,"Surface":"八島","Readings":["やしま","やじま","はしま","はちしま","はちじま","はつしま","やつしま","やつじま"],"MeaningEn":"Yashima","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5606861,"Surface":"美","Readings":["み","みさき","よしはま"],"MeaningEn":"Mi","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5624402,"Surface":"福岡","Readings":["ふくおか","ふくうか"],"MeaningEn":"Fukuoka","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5626206,"Surface":"物集","Readings":["もずめ"],"MeaningEn":"Mozume","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5628555,"Surface":"平原","Readings":["ひらはら","ひらばら","ひらばる"],"MeaningEn":"Hirahara","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5629250,"Surface":"平川","Readings":["ひらかわ","たいらかわ","ひらがわ","へがわ"],"MeaningEn":"Hirakawa","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5645687,"Surface":"北大路","Readings":["きたおおじ","きたおうじ"],"MeaningEn":"Kitaooji","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5649475,"Surface":"本橋","Readings":["もとはし","ほんはし","ほんばし","もとばし"],"MeaningEn":"Motohashi","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5666490,"Surface":"毛利","Readings":["もうり","もり","もおり"],"MeaningEn":"Mouri","Level":2,"Frequency":null,"Category":"surname"}
+{"Id":5103959,"Surface":"愛川","Readings":["あいかわ","あいがわ"],"MeaningEn":"Aikawa","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5120454,"Surface":"井原","Readings":["いはら","いばら","いのはら","しはら"],"MeaningEn":"Ihara","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5121478,"Surface":"井田","Readings":["いだ","いた","いで"],"MeaningEn":"Ida","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5129975,"Surface":"宇佐美","Readings":["うさみ","うつみ","うなみ","ゆさみ"],"MeaningEn":"Usami","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5137539,"Surface":"永井","Readings":["ながい"],"MeaningEn":"Nagai","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5145411,"Surface":"塩屋","Readings":["しおや","えんや"],"MeaningEn":"Shioya","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5148785,"Surface":"横倉","Readings":["よこくら","よくこら"],"MeaningEn":"Yokokura","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5150786,"Surface":"岡谷","Readings":["おかや","おかたに","おかだに","おかのや"],"MeaningEn":"Okaya","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5151921,"Surface":"沖本","Readings":["おきもと","なかもと"],"MeaningEn":"Okimoto","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5163576,"Surface":"加地","Readings":["かじ","かぢ","かち","くわち"],"MeaningEn":"Kaji","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5169667,"Surface":"河野","Readings":["こうの","かわの","この","こおの"],"MeaningEn":"Kōno","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5177155,"Surface":"海老原","Readings":["えびはら","えびばら"],"MeaningEn":"Ebihara","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5192132,"Surface":"関戸","Readings":["せきど","かんど","せきと","せきのと"],"MeaningEn":"Sekido","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5193153,"Surface":"丸岡","Readings":["まるおか","まろか"],"MeaningEn":"Maruoka","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5213552,"Surface":"久保","Readings":["くぼ","くぼた","くべ","くぼう","くぼさき","ひさやす"],"MeaningEn":"Kubo","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5225542,"Surface":"玉城","Readings":["たまき","たましろ","たまぎ","たまぐすく","たまじょう"],"MeaningEn":"Tamaki","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5235124,"Surface":"熊崎","Readings":["くまざき","くまさき"],"MeaningEn":"Kumazaki","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5238033,"Surface":"郡","Readings":["こおり","くん","ぐん","こうり","ごおり","さと","むれ"],"MeaningEn":"Koori","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5249294,"Surface":"犬養","Readings":["いぬかい"],"MeaningEn":"Inukai","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5257984,"Surface":"戸井","Readings":["とい","どい"],"MeaningEn":"Toi","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5286433,"Surface":"香山","Readings":["かやま","こうやま","かぐやま","かごやま","こおやま","こやま"],"MeaningEn":"Kayama","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5289681,"Surface":"高松宮","Readings":["たかまつのみや"],"MeaningEn":"Takamatsunomiya","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5294764,"Surface":"国松","Readings":["くにまつ"],"MeaningEn":"Kunimatsu","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5299364,"Surface":"佐々","Readings":["さっさ","ささ","ささざき","さざ","さつさ"],"MeaningEn":"Sassa","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5300396,"Surface":"佐山","Readings":["さやま"],"MeaningEn":"Sayama","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5300964,"Surface":"佐田","Readings":["さだ","さた"],"MeaningEn":"Sada","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5310706,"Surface":"阪田","Readings":["さかた","さかだ","はんだ"],"MeaningEn":"Sakata","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5318104,"Surface":"三倉","Readings":["みくら","さくら","さそう","みつくら"],"MeaningEn":"Mikura","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5325296,"Surface":"司","Readings":["つかさ","し"],"MeaningEn":"Tsukasa","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5331834,"Surface":"氏家","Readings":["うじいえ","うじえ","うしいえ","うじいけ","うじけ","うじや","うぢいえ","ただし"],"MeaningEn":"Ujiie","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5337846,"Surface":"鹿取","Readings":["かとり","しかとり"],"MeaningEn":"Katori","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5348843,"Surface":"種","Readings":["たね","たねざき"],"MeaningEn":"Tane","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5370858,"Surface":"小関","Readings":["こせき","おぜき","おせき","こぜき"],"MeaningEn":"Koseki","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5373366,"Surface":"小松崎","Readings":["こまつざき","おまつざき","こまざき","こまつさき"],"MeaningEn":"Komatsuzaki","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5384722,"Surface":"松宮","Readings":["まつみや","むらみや"],"MeaningEn":"Matsumiya","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5385483,"Surface":"松前","Readings":["まつまえ","まさき","まつさき","まつざき"],"MeaningEn":"Matsumae","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5387798,"Surface":"照井","Readings":["てるい","てらい","てりい"],"MeaningEn":"Terui","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5399839,"Surface":"城後","Readings":["じょうご","きご","しろあと","しろうしろ","しろご"],"MeaningEn":"Jōgo","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5402397,"Surface":"植松","Readings":["うえまつ","うかまつ","しょくまつ"],"MeaningEn":"Uematsu","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5410528,"Surface":"森信","Readings":["もりのぶ"],"MeaningEn":"Morinobu","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5432556,"Surface":"成川","Readings":["なりかわ","なるかわ"],"MeaningEn":"Narikawa","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5437840,"Surface":"清原","Readings":["きよはら","きよかわ"],"MeaningEn":"Kiyohara","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5439656,"Surface":"生井","Readings":["いくい","なまい","いい","いきい","うい","うぶい","うまい","おい","きい","しょうい","せいい"],"MeaningEn":"Ikui","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5450550,"Surface":"青井","Readings":["あおい"],"MeaningEn":"Aoi","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5456246,"Surface":"赤崎","Readings":["あかさき","あかざき","せきざき"],"MeaningEn":"Akasaki","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5466786,"Surface":"浅","Readings":["あさ","あさざき"],"MeaningEn":"Asa","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5467264,"Surface":"浅倉","Readings":["あさくら","あさぐら"],"MeaningEn":"Asakura","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5473568,"Surface":"倉島","Readings":["くらしま","くらじま"],"MeaningEn":"Kurashima","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5479840,"Surface":"増田","Readings":["ますだ","ました","ますた"],"MeaningEn":"Masuda","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5483214,"Surface":"多岐川","Readings":["たきがわ","たきかわ"],"MeaningEn":"Takigawa","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5490267,"Surface":"大熊","Readings":["おおくま","おおぐま","おおまま","おくま"],"MeaningEn":"Ookuma","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5508518,"Surface":"知念","Readings":["ちねん","ちね","ともね","ともむね"],"MeaningEn":"Chinen","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5515134,"Surface":"中岡","Readings":["なかおか","なかおな"],"MeaningEn":"Nakaoka","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5521023,"Surface":"仲根","Readings":["なかね"],"MeaningEn":"Nakane","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5529337,"Surface":"鳥井","Readings":["とりい","しまい","とらい","とりいさき"],"MeaningEn":"Torii","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5542879,"Surface":"田崎","Readings":["たざき","たさき","だざき"],"MeaningEn":"Tazaki","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5553400,"Surface":"東郷","Readings":["とうごう","おうごう"],"MeaningEn":"Tōgou","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5566294,"Surface":"徳山","Readings":["とくやま"],"MeaningEn":"Tokuyama","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5581609,"Surface":"日置","Readings":["ひおき","へき","ひお","ひき","ひじ","ひち"],"MeaningEn":"Hioki","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5590007,"Surface":"梅谷","Readings":["うめたに","うめや"],"MeaningEn":"Umetani","Level":3,"Frequency":null,"Category":"surname"}
+{"Id":5108587,"Surface":"安永","Readings":["やすなが","やすえ","やすはが"],"MeaningEn":"Yasunaga","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5127926,"Surface":"稲葉","Readings":["いなば"],"MeaningEn":"Inaba","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5132399,"Surface":"羽仁","Readings":["はに"],"MeaningEn":"Hani","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5141217,"Surface":"益岡","Readings":["ますおか"],"MeaningEn":"Masuoka","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5147498,"Surface":"奥野","Readings":["おくの"],"MeaningEn":"Okuno","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5168729,"Surface":"河原","Readings":["かわはら","かわら","かはら","かはらざき","かわはて","かわはらさき","かわはらざき","かわばら","かわばらざき","かわらざき","ごうはら","ごうばら","ろわはら"],"MeaningEn":"Kawahara","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5169125,"Surface":"河盛","Readings":["かわもり"],"MeaningEn":"Kawamori","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5169334,"Surface":"河東","Readings":["かとう","かわひがし","かわとう"],"MeaningEn":"Katou","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5173119,"Surface":"我孫子","Readings":["あびこ","がまごし","わびこ"],"MeaningEn":"Abiko","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5186388,"Surface":"鎌田","Readings":["かまた","かまだ","かねだ"],"MeaningEn":"Kamata","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5197989,"Surface":"喜納","Readings":["きな","かのう","きとう","きない","きの","きのう","よしの","よしのう"],"MeaningEn":"Kina","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5208075,"Surface":"菊池","Readings":["きくち","きくいけ","まさよし"],"MeaningEn":"Kikuchi","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5209854,"Surface":"吉田","Readings":["よしだ","よした","きちだ","きった","よじだ","よつだ","らいで"],"MeaningEn":"Yoshida","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5212763,"Surface":"久世","Readings":["くぜ","きゅうせい","くせ","ぐぜ"],"MeaningEn":"Kuze","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5214588,"Surface":"及川","Readings":["おいかわ","おいがわ","おおいかわ","おがわ","おしかわ","おびかわ","およかわ","およがわ","きゅうかわ","しきかわ","しのかわ","もりかわ"],"MeaningEn":"Oikawa","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5223578,"Surface":"郷","Readings":["ごう","きょう","ごお","さと","たかざと","みさと","やなさと"],"MeaningEn":"Gou","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5232220,"Surface":"九条","Readings":["くじょう","きゅうじょう"],"MeaningEn":"Kujō","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5255615,"Surface":"古河","Readings":["ふるかわ","こが","こうが","こかわ","こがさき","こがわ","ふるが"],"MeaningEn":"Furukawa","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5275222,"Surface":"広瀬","Readings":["ひろせ","せるじお","ひろしげ"],"MeaningEn":"Hirose","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5284787,"Surface":"荒木","Readings":["あらき","あらぎ","あらもと"],"MeaningEn":"Araki","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5294708,"Surface":"国枝","Readings":["くにえだ","くにえ"],"MeaningEn":"Kunieda","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5305058,"Surface":"砂田","Readings":["すなだ","さた","さだ","すだ","すなた"],"MeaningEn":"Sunada","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5312591,"Surface":"桜","Readings":["さくら","さくらさき"],"MeaningEn":"Sakura","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5317612,"Surface":"三条","Readings":["さんじょう","みじょう"],"MeaningEn":"Sanjō","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5329156,"Surface":"師岡","Readings":["もろおか","しおか","みろおか","もりおか"],"MeaningEn":"Morooka","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5331301,"Surface":"支倉","Readings":["はせくら","あぜくら","はぜくら"],"MeaningEn":"Hasekura","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5345775,"Surface":"若菜","Readings":["わかな"],"MeaningEn":"Wakana","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5347510,"Surface":"手塚","Readings":["てづか","たづか","てずか","てつか","でづか"],"MeaningEn":"Tezuka","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5357344,"Surface":"十河","Readings":["そごう","じゅうかわ","じゅが","そうかわ","そかわ","そが","そがわ","とうかわ","とうが","とうがわ","とうごう","とおが","とかわ","とがわ","とごう","とつかわ"],"MeaningEn":"Sogou","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5366896,"Surface":"諸橋","Readings":["もろはし","もろばし"],"MeaningEn":"Morohashi","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5373812,"Surface":"小杉","Readings":["こすぎ","こすき","こすげ","こずき"],"MeaningEn":"Kosugi","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5384710,"Surface":"松久","Readings":["まつひさ"],"MeaningEn":"Matsuhisa","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5400720,"Surface":"常見","Readings":["つねみ","じょうけん","じょうみ","ときみ","とこみ"],"MeaningEn":"Tsunemi","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5414930,"Surface":"真鍋","Readings":["まなべ","あみたに"],"MeaningEn":"Manabe","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5421251,"Surface":"仁木","Readings":["にき","にっき","じんき","じんぎ","にぎ","につき","ひとき","ひとぎ","まさき","よしき"],"MeaningEn":"Niki","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5427871,"Surface":"杉本","Readings":["すぎもと","すぎみち","すきもと","すぎと"],"MeaningEn":"Sugimoto","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5451020,"Surface":"青樹","Readings":["あおき"],"MeaningEn":"Aoki","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5463810,"Surface":"川喜田","Readings":["かわきた","かわきだ"],"MeaningEn":"Kawakita","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5476905,"Surface":"相沢","Readings":["あいざわ","あいさわ","そうざわ"],"MeaningEn":"Aizawa","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5479785,"Surface":"増川","Readings":["ますかわ","ますがわ"],"MeaningEn":"Masukawa","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5491033,"Surface":"大江","Readings":["おおえ"],"MeaningEn":"Ooe","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5497584,"Surface":"大武","Readings":["おおたけ","おおだけ","おおぶ"],"MeaningEn":"Ootake","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5510863,"Surface":"池永","Readings":["いけなが"],"MeaningEn":"Ikenaga","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5523559,"Surface":"張","Readings":["ちょう","えい","が","きん","ざん","じやん","じよん","じん","すん","ちあん","ちおんぐ","ちゃん","ちやう","ちやん","ちょ","つあん","はら","はり","はりさき"],"MeaningEn":"Chō","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5529762,"Surface":"鳥飼","Readings":["とりかい","うかい","とりい","とりがい","とりがす"],"MeaningEn":"Torikai","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5537728,"Surface":"程","Readings":["てい","のり","ほど"],"MeaningEn":"Tei","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5549607,"Surface":"土肥","Readings":["どい","どひ","つちこい","つちこえ","つちごえ","つちひ","とい","とひ"],"MeaningEn":"Doi","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5561126,"Surface":"藤岡","Readings":["ふじおか","ふぢおか","ふづおか"],"MeaningEn":"Fujioka","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5562702,"Surface":"藤本","Readings":["ふじもと","ひじもと","ふぢもと"],"MeaningEn":"Fujimoto","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5574650,"Surface":"南条","Readings":["なんじょう","みなみじょう"],"MeaningEn":"Nanjō","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5583823,"Surface":"入江","Readings":["いりえ","いのえ"],"MeaningEn":"Irie","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5592282,"Surface":"白河","Readings":["しらかわ"],"MeaningEn":"Shirakawa","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5613214,"Surface":"百済","Readings":["くだら","ひゃくさい","ひやくさい","ももずみ"],"MeaningEn":"Kudara","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5617343,"Surface":"富士","Readings":["ふじ","とみお","とみし","とみじ","ふじさき"],"MeaningEn":"Fuji","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5621105,"Surface":"武者","Readings":["むしゃ","たけば","たけもの","ぶしゃ"],"MeaningEn":"Musha","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5621772,"Surface":"武部","Readings":["たけべ","たけうち"],"MeaningEn":"Takebe","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5630475,"Surface":"並河","Readings":["なみかわ","なびか","なびかわ"],"MeaningEn":"Namikawa","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5633827,"Surface":"保坂","Readings":["ほさか","ほざか","やすさか"],"MeaningEn":"Hosaka","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5639857,"Surface":"豊","Readings":["とよ","ぶ","ほう","とよさき","とよざき","とよはま","とよむら","ふ","ぶん","ぶんの","ぶんのう","みのり","ゆたか"],"MeaningEn":"Toyo","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5640708,"Surface":"豊竹","Readings":["とよたけ"],"MeaningEn":"Toyotake","Level":4,"Frequency":null,"Category":"surname"}
+{"Id":5101892,"Surface":"阿部","Readings":["あべ","あへ","あんべ"],"MeaningEn":"Abe","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5126778,"Surface":"逸見","Readings":["へんみ","いつみ","はやみ","へみ"],"MeaningEn":"Henmi","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5134906,"Surface":"浦山","Readings":["うらやま"],"MeaningEn":"Urayama","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5138659,"Surface":"永尾","Readings":["ながお"],"MeaningEn":"Nagao","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5148005,"Surface":"押尾","Readings":["おしお","おしび","おすお","おび"],"MeaningEn":"Oshio","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5169116,"Surface":"河瀬","Readings":["かわせ","かせ"],"MeaningEn":"Kawase","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5177218,"Surface":"海老沢","Readings":["えびさわ","えびざわ"],"MeaningEn":"Ebisawa","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5183826,"Surface":"梶原","Readings":["かじわら","かじはら","かしはら","かしわら","かじばら","かずわら","かぢはら","かぢわら","かづはら"],"MeaningEn":"Kajiwara","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5193642,"Surface":"丸尾","Readings":["まるお","まるび"],"MeaningEn":"Maruo","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5207764,"Surface":"菊岡","Readings":["きくおか"],"MeaningEn":"Kikuoka","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5209213,"Surface":"吉松","Readings":["よしまつ","きちまつ","ねるそん"],"MeaningEn":"Yoshimatsu","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5217166,"Surface":"朽木","Readings":["くちき","くつき","きゅうき","きゅうぎ","きゅうぼく","ぎょうぼく","くき","くぎ","くたぎ","くちぎ","くつぎ"],"MeaningEn":"Kuchiki","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5231956,"Surface":"九鬼","Readings":["くき","きゅうき","くおに"],"MeaningEn":"Kuki","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5236883,"Surface":"桑島","Readings":["くわしま","くわじま"],"MeaningEn":"Kuwashima","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5249172,"Surface":"犬塚","Readings":["いぬづか","いぬずか","いぬつか"],"MeaningEn":"Inuzuka","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5264367,"Surface":"御手洗","Readings":["みたらい","おてあらい","みたあらい","みたいら","みたらし","みてらい"],"MeaningEn":"Mitarai","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5279481,"Surface":"江坂","Readings":["えさか","えざか"],"MeaningEn":"Esaka","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5280264,"Surface":"江木","Readings":["えぎ","えき"],"MeaningEn":"Egi","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5284848,"Surface":"荒木田","Readings":["あらきだ","あらきた"],"MeaningEn":"Arakida","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5291293,"Surface":"高尾","Readings":["たかお"],"MeaningEn":"Takao","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5298026,"Surface":"今津","Readings":["いまづ","いまず","いまつ"],"MeaningEn":"Imazu","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5310887,"Surface":"榊原","Readings":["さかきばら","さかきはら","やなぎはら"],"MeaningEn":"Sakakibara","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5334683,"Surface":"寺沢","Readings":["てらさわ","てらざわ","てるさわ"],"MeaningEn":"Terasawa","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5345993,"Surface":"若杉","Readings":["わかすぎ"],"MeaningEn":"Wakasugi","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5356193,"Surface":"舟木","Readings":["ふなき","ふたき","ふなぎ","ふねき"],"MeaningEn":"Funaki","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5373490,"Surface":"小沼","Readings":["こぬま","おぬま","こぬみ","ちぬま"],"MeaningEn":"Konuma","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5381707,"Surface":"昇","Readings":["のぼり","のぼる"],"MeaningEn":"Nobori","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5410920,"Surface":"森繁","Readings":["もりしげ"],"MeaningEn":"Morishige","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5418217,"Surface":"神尾","Readings":["かみお","かんお","かなお","かむお","かんの","かんのお","しんのお"],"MeaningEn":"Kamio","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5423257,"Surface":"吹石","Readings":["ふきいし"],"MeaningEn":"Fukiishi","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5427796,"Surface":"杉内","Readings":["すぎうち","すぎない"],"MeaningEn":"Sugiuchi","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5430438,"Surface":"瀬尾","Readings":["せお","せのお"],"MeaningEn":"Seo","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5447408,"Surface":"西端","Readings":["にしはた","にしばた","にしはし","にしはな","にしべり"],"MeaningEn":"Nishihata","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5456645,"Surface":"赤沢","Readings":["あかざわ","あかさわ","せきざわ"],"MeaningEn":"Akazawa","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5464670,"Surface":"川瀬","Readings":["かわせ"],"MeaningEn":"Kawase","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5471816,"Surface":"曽田","Readings":["そだ","そうだ","そた","そねだ","そのだ"],"MeaningEn":"Soda","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5478983,"Surface":"荘田","Readings":["しょうだ","そうだ"],"MeaningEn":"Shouda","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5490194,"Surface":"大隅","Readings":["おおすみ","おおくま","おおすぎ","おおずみ"],"MeaningEn":"Oosumi","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5497501,"Surface":"大浜","Readings":["おおはま","おおはまざき","おおばま"],"MeaningEn":"Oohama","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5502212,"Surface":"沢松","Readings":["さわまつ"],"MeaningEn":"Sawamatsu","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5506237,"Surface":"淡路","Readings":["あわじ","あわぢ"],"MeaningEn":"Awaji","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5518648,"Surface":"中塚","Readings":["なかつか","なかずか","なかづか"],"MeaningEn":"Nakatsuka","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5529463,"Surface":"鳥越","Readings":["とりごえ","とりえつ","とりこえ","とりこし","とりごい","とりごし"],"MeaningEn":"Torigoe","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5532375,"Surface":"津野","Readings":["つの","しんの","つのざき","つや"],"MeaningEn":"Tsuno","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5535043,"Surface":"鶴岡","Readings":["つるおか","えじなら","つるかお"],"MeaningEn":"Tsuruoka","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5546142,"Surface":"渡瀬","Readings":["わたせ","わたぜ","わたらせ"],"MeaningEn":"Watase","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5561225,"Surface":"藤巻","Readings":["ふじまき","とうまき","ふしまき","ふぢまき"],"MeaningEn":"Fujimaki","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5562245,"Surface":"藤谷","Readings":["ふじたに","ふじや","とうや","ふじだに","ふぢや"],"MeaningEn":"Fujitani","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5566247,"Surface":"徳江","Readings":["とくえ"],"MeaningEn":"Tokue","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5589994,"Surface":"梅沢","Readings":["うめざわ","うめさわ","うめはら","ねるそん"],"MeaningEn":"Umezawa","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5600030,"Surface":"帆足","Readings":["ほあし","はんそく","ほそく","ほたり","ほだて","ほはる"],"MeaningEn":"Hoashi","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5605860,"Surface":"尾山","Readings":["おやま","おのうえ","おのやま"],"MeaningEn":"Oyama","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5615591,"Surface":"浜辺","Readings":["はまべ","はまなべ"],"MeaningEn":"Hamabe","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5623684,"Surface":"伏見宮","Readings":["ふしみのみや","ふしのみや"],"MeaningEn":"Fushiminomiya","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5631360,"Surface":"米沢","Readings":["よねざわ","こめさわ","こめざわ","まいさわ","よねさわ"],"MeaningEn":"Yonezawa","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5639828,"Surface":"蜂谷","Readings":["はちや","はたや","はちたに","ほうたに"],"MeaningEn":"Hachiya","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5648350,"Surface":"堀越","Readings":["ほりこし","ほりこえ","ほりごえ","ほりごし"],"MeaningEn":"Horikoshi","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5654265,"Surface":"末吉","Readings":["すえよし","すいきち","すえきち","まつきち","まつよし"],"MeaningEn":"Sueyoshi","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5672250,"Surface":"野沢","Readings":["のざわ","のさわ","のざは"],"MeaningEn":"Nozawa (onsen)","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5676444,"Surface":"柳瀬","Readings":["やなせ","うぜ","やぎせ","やながせ","やなぎせ","りゅうせ"],"MeaningEn":"Yanase","Level":5,"Frequency":null,"Category":"surname"}
+{"Id":5100158,"Surface":"阿井","Readings":["あい"],"MeaningEn":"Ai","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5101598,"Surface":"阿藤","Readings":["あとう","あどう","あふじ","あんどう"],"MeaningEn":"Atō","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5105290,"Surface":"葵","Readings":["あおい","き","ぎ"],"MeaningEn":"Aoi","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5106591,"Surface":"芦沢","Readings":["あしざわ","あしさわ","あじざわ"],"MeaningEn":"Ashizawa","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5107973,"Surface":"鮎川","Readings":["あゆかわ","あゆがわ"],"MeaningEn":"Ayukawa","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5113452,"Surface":"伊井","Readings":["いい","いのい","これい"],"MeaningEn":"Ii","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5114481,"Surface":"伊吹","Readings":["いぶき"],"MeaningEn":"Ibuki","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5115198,"Surface":"伊庭","Readings":["いば","いてい","いにわ","いのば"],"MeaningEn":"Iba","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5119417,"Surface":"衣笠","Readings":["きぬがさ","いかさ","いがさ","きぬかさ","ころもかさ"],"MeaningEn":"Kinugasa","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5123026,"Surface":"磯村","Readings":["いそむら"],"MeaningEn":"Isomura","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5132277,"Surface":"羽柴","Readings":["はしば","うし","はたしば","はねしば"],"MeaningEn":"Hashiba","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5142801,"Surface":"榎田","Readings":["えのきだ","えだ","えのた","えのだ"],"MeaningEn":"Enokida","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5152147,"Surface":"荻野","Readings":["おぎの","おきの","はぎの"],"MeaningEn":"Ogino","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5178281,"Surface":"芥川","Readings":["あくたがわ","あいかわ","あしかわ","あたがわ"],"MeaningEn":"Akutagawa","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5183580,"Surface":"樫山","Readings":["かしやま","かじやま"],"MeaningEn":"Kashiyama","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5183932,"Surface":"梶谷","Readings":["かじたに","かしがや","かじがや","かじや"],"MeaningEn":"Kajitani","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5185711,"Surface":"蒲生","Readings":["がもう","がも","かばう","かばお","かばせい","かまい","かまいく","かまう","かまお","かましょう","かもう","かもお","がまいく","がまお","がませい","ふせい","ぶせい","ほせい","ほなま"],"MeaningEn":"Gamou","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5186932,"Surface":"茅島","Readings":["かやしま","かやじま","ちしま"],"MeaningEn":"Kayashima","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5195829,"Surface":"岩槻","Readings":["いわつき","いわき"],"MeaningEn":"Iwatsuki","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5211052,"Surface":"橘田","Readings":["きった","きつた","きつだ","きた","きだ","たちだ","たちばた","たちばなた","たちばなだ","たなだ","はした","ひだ"],"MeaningEn":"Kitta","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5224421,"Surface":"饗庭","Readings":["あえば","あいば","あえにわ","えにわ","きゅうば","きょうてい","きょうにわ","きょうば"],"MeaningEn":"Aeba","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5228065,"Surface":"芹川","Readings":["せりかわ","かりかわ","せりがわ"],"MeaningEn":"Serikawa","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5234867,"Surface":"窪田","Readings":["くぼた"],"MeaningEn":"Kubota","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5243186,"Surface":"桂木","Readings":["かつらぎ","かつらき","けいき"],"MeaningEn":"Katsuragi","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5264303,"Surface":"御子柴","Readings":["みこしば","おこし","おこしば","ごこしば","ごししば","みこし","みねしば","みもこしば"],"MeaningEn":"Mikoshiba","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5290966,"Surface":"高嶋","Readings":["たかしま","たかじま"],"MeaningEn":"Takashima","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5302402,"Surface":"嵯峨","Readings":["さが","さがさき","そが"],"MeaningEn":"Saga","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5313627,"Surface":"笹山","Readings":["ささやま"],"MeaningEn":"Sasayama","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5314259,"Surface":"薩摩","Readings":["さつま"],"MeaningEn":"Satsuma","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5323785,"Surface":"山之口","Readings":["やまのぐち","やまのくち"],"MeaningEn":"Yamanoguchi","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5334266,"Surface":"児嶋","Readings":["こじま","こしま"],"MeaningEn":"Kojima","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5342971,"Surface":"柴","Readings":["しば","さい","さき","しのざき","しばさき","しばざき","むらさき"],"MeaningEn":"Shiba","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5361539,"Surface":"出渕","Readings":["いずぶち","いづぶち","いず","いでぶち","てぶち","でぶち"],"MeaningEn":"Izubuchi","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5372996,"Surface":"小柴","Readings":["こしば","おしば"],"MeaningEn":"Koshiba","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5377734,"Surface":"小俣","Readings":["おまた","おのまた","おばた","こまた"],"MeaningEn":"Omata","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5384154,"Surface":"松旭斎","Readings":["しょうきょくさい"],"MeaningEn":"Shoukyokusai","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5412458,"Surface":"深澤","Readings":["ふかざわ","ふかさわ","ふかさづわ","ふかつ","ふくざわ"],"MeaningEn":"Fukazawa","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5428366,"Surface":"菅谷","Readings":["すがや","すげのや","すがたに","すげたに"],"MeaningEn":"Sugaya","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5457255,"Surface":"赤澤","Readings":["あかざわ","あかさわ","せきざわ"],"MeaningEn":"Akazawa","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5471419,"Surface":"曾根","Readings":["そね","そねざき"],"MeaningEn":"Sone","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5490296,"Surface":"大隈","Readings":["おおくま","おおすみ","おおぐま","おおずみ"],"MeaningEn":"Ookuma","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5499968,"Surface":"大藪","Readings":["おおやぶ"],"MeaningEn":"Ooyabu","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5501323,"Surface":"瀧口","Readings":["たきぐち","たにぐち","たつぐち"],"MeaningEn":"Takiguchi","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5509446,"Surface":"智","Readings":["さと","ち","とも","たかち","はまち"],"MeaningEn":"Sato","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5520739,"Surface":"中澤","Readings":["なかざわ","なかさわ","なかつ","ながさわ","ながざわ"],"MeaningEn":"Nakazawa","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5523256,"Surface":"猪野","Readings":["いの","いいの","いのの","いのや","いよの","かりの","ししの"],"MeaningEn":"Ino","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5533878,"Surface":"辻井","Readings":["つじい","つじもと"],"MeaningEn":"Tsujii","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5538229,"Surface":"鏑木","Readings":["かぶらき","かぶらぎ","かぶらやき","かぶらやぎ","かやき","つちき","つみき","てきき","てきぎ","てつき","なべき","はちき","やじりき","やじりぎ"],"MeaningEn":"Kaburaki","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5545170,"Surface":"田邉","Readings":["たなべ","たべ","だなべ","よなべ"],"MeaningEn":"Tanabe","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5551787,"Surface":"嶋村","Readings":["しまむら"],"MeaningEn":"Shimamura","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5568074,"Surface":"苫米地","Readings":["とまべち","せんまいち","とべち","とまいち","とまこめじ","とまこめち","とまごめち","とまち","とまべじ","とままいち","とまめいち","とまめち","とまよち","とまよねち","とめじ","とめち","とめぢ"],"MeaningEn":"Tomabechi","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5577160,"Surface":"楠木","Readings":["くすのき","くすき","くすぎ","くすもと","なんき"],"MeaningEn":"Kusunoki","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5590862,"Surface":"萩尾","Readings":["はぎお"],"MeaningEn":"Hagio","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5593652,"Surface":"白幡","Readings":["しらはた","しろはた","しろばた","しろまん"],"MeaningEn":"Shirahata","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5599031,"Surface":"鳩山","Readings":["はとやま"],"MeaningEn":"Hatoyama","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5611320,"Surface":"柊","Readings":["ひいらぎ","ひいらぎさき","ひらぎ"],"MeaningEn":"Hiiragi","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5618512,"Surface":"冨永","Readings":["とみなが","ふなが"],"MeaningEn":"Tominaga","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5630312,"Surface":"平澤","Readings":["ひらさわ","ひらざわ"],"MeaningEn":"Hirasawa","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5647344,"Surface":"卜部","Readings":["うらべ","うべ","とべ","とらべ","ほくべ","ぼくべ"],"MeaningEn":"Urabe","Level":6,"Frequency":null,"Category":"surname"}
+{"Id":5658888,"Surface":"湊","Readings":["みなと","しん","すすむ","そう","はた","みなとざき"],"MeaningEn":"Minato","Level":6,"Frequency":null,"Category":"surname"}

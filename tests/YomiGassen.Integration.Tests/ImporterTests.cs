@@ -46,6 +46,45 @@ public class WordSelectorTests
     public void Embedded_exclusion_list_loads() => Assert.Contains("自殺", ExclusionList.Load());
 }
 
+public class NameSelectorTests
+{
+    private static readonly Dictionary<string, int> Grades = new() { ["山"] = 1, ["田"] = 1, ["中"] = 1, ["新"] = 2, ["宿"] = 3, ["谷"] = 2, ["渋"] = 8 };
+    private static readonly IReadOnlySet<string> Nothing = new HashSet<string>();
+    private int _id = 5_000_000;
+
+    private NameEntry Name(string kanji, string type, params string[] readings) => new(
+        _id++, [kanji], [.. readings.Select(r => new ReadingForm(r, Nothing, Nothing, Nothing, false))], new HashSet<string> { type }, null);
+
+    private static IReadOnlyList<WordRow> Select(params NameEntry[] names) =>
+        new NameSelector(new KanjiText(Grades), new HashSet<string> { "中田" }).Select(names);
+
+    [Fact]
+    public void Stations_lose_their_suffix_and_merge_namesakes()
+    {
+        var station = Assert.Single(Select(
+            Name("渋谷駅", "station", "しぶやえき"), Name("渋谷駅", "station", "しぶたにえき"), Name("駅", "station", "えき")));
+        Assert.Equal(("渋谷", "station", 5), (station.Surface, station.Category, station.Level));
+        Assert.Equal(["しぶや", "しぶたに"], station.Readings);
+    }
+
+    [Fact]
+    public void Surnames_need_known_bearers_and_put_their_reading_first()
+    {
+        var words = Select(
+            Name("新谷", "surname", "あらたに"), Name("新谷", "surname", "しんたに"), Name("山田", "surname", "やまだ"),
+            Name("山", "surname", "やま"), Name("中田", "surname", "なかた"),
+            Name("新谷中", "person", "しんたにあたる"), Name("新谷山", "person", "しんたにたかし"), Name("新谷宿", "person", "あらたにやどる"),
+            Name("山田宿", "person", "やまだやどる"), Name("山田中", "person", "やまだあたる"),
+            Name("中田山", "person", "なかたたかし"), Name("中田中", "person", "なかたあたる"), Name("中田宿", "person", "なかたやどる"));
+        var surname = Assert.Single(words);
+        Assert.Equal(("新谷", "surname"), (surname.Surface, surname.Category));
+        Assert.Equal(["しんたに", "あらたに"], surname.Readings);
+    }
+
+    [Fact]
+    public void Places_are_left_out() => Assert.Empty(Select(Name("新宿", "place", "しんじゅく")));
+}
+
 public class WordImportTests(PostgresFixture postgres) : IClassFixture<PostgresFixture>
 {
     [Fact]
@@ -86,7 +125,7 @@ internal static class Fixtures
     {
         var folder = Path.Combine(AppContext.BaseDirectory, "Fixtures");
         var selector = new WordSelector(
-            DictionaryReader.ReadKanjiGrades(Path.Combine(folder, "kanjidic.xml")),
+            new KanjiText(DictionaryReader.ReadKanjiGrades(Path.Combine(folder, "kanjidic.xml"))),
             ExclusionList.Parse("自殺 # comentario\n\n"));
         return selector.Select(DictionaryReader.ReadJmdict(Path.Combine(folder, "jmdict.xml")));
     }

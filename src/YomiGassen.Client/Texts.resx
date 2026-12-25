@@ -62,7 +62,7 @@
   <data name="WaitingRematch" xml:space="preserve"><value>El anfitrión puede pedir la revancha.</value></data>
   <data name="LeaveRoom" xml:space="preserve"><value>Salir de la sala</value></data>
   <data name="Delete" xml:space="preserve"><value>Borrar</value></data>
-  <data name="Credits" xml:space="preserve"><value>Palabras de JMdict y KANJIDIC2, del</value></data>
+  <data name="Credits" xml:space="preserve"><value>Palabras de JMdict, JMnedict y KANJIDIC2, del</value></data>
   <data name="Error_WrongState" xml:space="preserve"><value>La partida ya ha empezado.</value></data>
   <data name="Error_NotHost" xml:space="preserve"><value>Solo puede hacerlo el anfitrión.</value></data>
   <data name="Error_UnknownPlayer" xml:space="preserve"><value>Ese jugador ya no está en la sala.</value></data>
@@ -114,4 +114,17 @@
   <data name="MissedWords" xml:space="preserve"><value>Palabras que se resisten</value></data>
   <data name="MissedOf" xml:space="preserve"><value>{0} fallos de {1}</value></data>
   <data name="RecentMatches" xml:space="preserve"><value>Últimas partidas</value></data>
+  <data name="Category" xml:space="preserve"><value>Palabras</value></data>
+  <data name="Category_general" xml:space="preserve"><value>Generales</value></data>
+  <data name="Category_surname" xml:space="preserve"><value>Apellidos</value></data>
+  <data name="Category_station" xml:space="preserve"><value>Estaciones</value></data>
+  <data name="Replay" xml:space="preserve"><value>Repetición</value></data>
+  <data name="WatchReplay" xml:space="preserve"><value>Ver repetición</value></data>
+  <data name="NoReplay" xml:space="preserve"><value>Esa partida no está guardada. Si acaba de terminar, prueba en unos segundos.</value></data>
+  <data name="Play" xml:space="preserve"><value>Reproducir</value></data>
+  <data name="Pause" xml:space="preserve"><value>Pausa</value></data>
+  <data name="Speed" xml:space="preserve"><value>Velocidad</value></data>
+  <data name="PreviousRound" xml:space="preserve"><value>Ronda anterior</value></data>
+  <data name="NextRound" xml:space="preserve"><value>Ronda siguiente</value></data>
+  <data name="Position_replay" xml:space="preserve"><value>Momento de la partida</value></data>
 </root>

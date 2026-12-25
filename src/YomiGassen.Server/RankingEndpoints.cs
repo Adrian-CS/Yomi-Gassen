@@ -8,7 +8,7 @@ using YomiGassen.Server.Identity;
 
 namespace YomiGassen.Server;
 
-/// <summary>API REST de clasificaciones, perfil e historial.</summary>
+/// <summary>API REST de clasificaciones, perfil, historial y repeticiones.</summary>
 public static class RankingEndpoints
 {
     private const int PageSize = 50;
@@ -25,6 +25,10 @@ public static class RankingEndpoints
             RankingQueries.SinceAsync(db, WeekStart(time.GetUtcNow()), PageSize, ct));
         app.MapGet(ApiRoutes.FriendsLeaderboard, (ClaimsPrincipal user, YomiDbContext db, TimeProvider time, CancellationToken ct) =>
             RankingQueries.FriendsAsync(db, GuestTokens.PlayerIdOf(user), Current(time).Id, PageSize, ct)).RequireAuthorization();
+
+        app.MapGet(ApiRoutes.Matches + "/{id:guid}/replay", async Task<Results<Ok<ReplayView>, NotFound>> (
+            Guid id, YomiDbContext db, CancellationToken ct) =>
+            await ReplayStore.LoadAsync(db, id, ct) is { } replay ? TypedResults.Ok(replay) : TypedResults.NotFound());
 
         var player = app.MapGroup(ApiRoutes.Players + "/{id:guid}");
         player.MapGet("", async Task<Results<Ok<PlayerProfile>, NotFound>> (

@@ -73,6 +73,16 @@
                 <option value="@GameMode.Survival">@L["Mode_survival"]</option>
             </select>
         </label>
+        <label>
+            <span>@L["Category"]</span>
+            <select disabled="@(!IsHost)" value="@Room.Settings.Category"
+                    @onchange="e => Run(Game.UpdateSettingsAsync(Room.Settings with { Category = (string)e.Value! }))">
+                @foreach (var category in WordCategories.All)
+                {
+                    <option value="@category">@L[$"Category_{category}"]</option>
+                }
+            </select>
+        </label>
         @if (Room.Settings.Mode == GameMode.Race)
         {
             @Choice("Rounds", Room.Settings.Rounds, [5, 10, 15, 20], v => Room.Settings with { Rounds = v })
