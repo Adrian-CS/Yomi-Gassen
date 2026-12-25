@@ -55,12 +55,12 @@ public sealed class GameSession(Room room, TimeProvider time, ulong seed)
         var order = 0;
         for (var i = 0; i < Room.Players.Count; i++)
         {
-            if (Room.Players[i] is not { Bot: { } difficulty } bot)
+            if (Room.Players[i] is not { Bot: { } difficulty, IsAlive: true } bot)
             {
                 continue;
             }
 
-            foreach (var planned in BotBrain.Plan(seed, i, Room.RoundId, difficulty, word, Room.Settings.RoundTime))
+            foreach (var planned in BotBrain.Plan(seed, i, Room.RoundId, difficulty, word, Room.CurrentRoundTime))
             {
                 _pending.Enqueue((bot.Id, planned.Answer), (startedAt + planned.After, order++));
             }

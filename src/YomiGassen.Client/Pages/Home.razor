@@ -1,6 +1,7 @@
 @page "/"
 @inject IStringLocalizer<Texts> L
 @inject GameClient Game
+@implements IAsyncDisposable
 @inject NavigationManager Navigation
 
 <PageTitle>Yomi Gassen</PageTitle>
@@ -11,10 +12,24 @@
 </section>
 
 <section class="panel">
-    <form @onsubmit="Create">
+    <form @onsubmit="QuickMatch">
         <label for="name">@L["YourName"]</label>
         <input id="name" @bind="_name" @bind:event="oninput" maxlength="@Core.Game.Room.MaxNameLength" autocomplete="nickname" />
-        <button class="primary" disabled="@_busy">@L["CreateRoom"]</button>
+        @if (Game.IsSearching)
+        {
+            <p class="searching" role="status">@L["Searching"]</p>
+            <button type="button" @onclick="Game.CancelQuickMatchAsync">@L["Cancel"]</button>
+        }
+        else
+        {
+            <button type="submit" class="primary" disabled="@_busy">@L["QuickMatch"]</button>
+            <p class="label center">@L["QuickMatchHint"]</p>
+        }
+    </form>
+
+    <form class="join" @onsubmit="Create">
+        <span class="label">@L["Friendly"]</span>
+        <button disabled="@_busy">@L["CreateRoom"]</button>
     </form>
 
     <form class="join" @onsubmit="Join">
@@ -36,11 +51,54 @@
     private string? _error;
     private bool _busy;
 
+    /// <summary>Con «?rapida» se busca rival nada más abrir la página.</summary>
+    [SupplyParameterFromQuery(Name = "rapida")]
+    public string? Quick { get; set; }
+
     protected override async Task OnInitializedAsync()
     {
+        Game.Changed += OnChanged;
         await Game.LoadNameAsync();
         _name = Game.Name;
+        if (Quick is not null && Core.Game.Room.IsValidName(_name))
+        {
+            await QuickMatch();
+        }
     }
+
+    public async ValueTask DisposeAsync()
+    {
+        Game.Changed -= OnChanged;
+        try
+        {
+            if (Game.IsSearching)
+            {
+                await Game.CancelQuickMatchAsync();
+            }
+        }
+        catch (Exception)
+        {
+            // Sin conexión, el servidor ya lo ha sacado de la cola.
+        }
+    }
+
+    private void OnChanged() => InvokeAsync(() =>
+    {
+        if (Game.FoundRoom is { } code)
+        {
+            Navigation.NavigateTo($"sala/{code}");
+            return;
+        }
+
+        if (Game.Exit == RoomExit.Replaced)
+        {
+            _error = L["QueueReplaced"];
+        }
+
+        StateHasChanged();
+    });
+
+    private Task QuickMatch() => EnterAsync(async () => (await Game.QuickMatchAsync(_name), null));
 
     private Task Create() => EnterAsync(async () =>
     {
@@ -69,7 +127,11 @@
             var (error, code) = await enter();
             if (error == RoomError.None)
             {
-                Navigation.NavigateTo($"sala/{code}");
+                if (code is not null)
+                {
+                    Navigation.NavigateTo($"sala/{code}");
+                }
+
                 return;
             }
 

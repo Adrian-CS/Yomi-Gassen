@@ -4,6 +4,7 @@ using Microsoft.AspNetCore.SignalR;
 using Microsoft.Extensions.Options;
 using YomiGassen.Contracts;
 using YomiGassen.Core.Game;
+using YomiGassen.Core.Words;
 using YomiGassen.Server.Persistence;
 
 namespace YomiGassen.Server.Rooms;
@@ -25,14 +26,22 @@ public sealed class RoomRegistry(
         code is not null && _rooms.TryGetValue(code.Trim().ToUpperInvariant(), out var room) ? room : null;
 
     /// <returns><c>null</c> si se ha alcanzado el máximo de salas.</returns>
-    public RoomActor? Create(Guid hostId, string hostName, RoomSettings settings)
+    public RoomActor? Create(Guid hostId, string hostName, RoomSettings settings) =>
+        Open(() => new Room(time, hostId, hostName, settings));
+
+    /// <returns><c>null</c> si se ha alcanzado el máximo de salas.</returns>
+    public RoomActor? CreateRanked(
+        IReadOnlyList<(Guid Id, string Name)> players, RoomSettings settings, IReadOnlyList<Word> words) =>
+        Open(() => Room.CreateRanked(time, players, settings, words));
+
+    private RoomActor? Open(Func<Room> create)
     {
         // El límite es orientativo: varias creaciones simultáneas pueden pasarlo por unas pocas.
         while (_rooms.Count < options.Value.MaxRooms)
         {
             var code = RandomNumberGenerator.GetString(CodeAlphabet, CodeLength);
             var seed = BitConverter.ToUInt64(RandomNumberGenerator.GetBytes(sizeof(ulong)));
-            var actor = new RoomActor(code, new Room(time, hostId, hostName, settings), seed, hub, saver, time, logger);
+            var actor = new RoomActor(code, create(), seed, hub, saver, time, logger);
             if (_rooms.TryAdd(code, actor))
             {
                 _ = RunAsync(actor);

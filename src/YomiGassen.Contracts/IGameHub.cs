@@ -15,6 +15,9 @@ public interface IGameHub
     /// <summary>Entra, o vuelve a su sitio si ya estaba. Antes de responder llega <see cref="IGameClient.Snapshot"/>.</summary>
     Task<RoomError> JoinRoom(string code, string displayName);
 
+    /// <summary>Entra en la cola de la partida clasificatoria; cuando hay rivales llega <see cref="IGameClient.MatchFound"/>.</summary>
+    Task<RoomError> QuickMatch(string displayName);
+    Task CancelQuickMatch();
     Task LeaveRoom();
     Task<RoomError> SetReady(bool ready);
     Task<RoomError> UpdateSettings(RoomSettings settings);
@@ -34,8 +37,12 @@ public interface IGameClient
     Task RoundStarted(RoundView round);
     Task PlayerSolved(SolveView solve);
     Task RoundEnded(RoundResult result);
+    /// <summary>En las clasificatorias se repite con los cambios de puntuación en cuanto se guardan.</summary>
     Task GameEnded(GameResult result);
     Task RoomClosed();
+
+    /// <summary>Hay rivales: su sitio ya está reservado y se entra con <see cref="IGameHub.JoinRoom"/>.</summary>
+    Task MatchFound(string code);
 
     /// <summary>El mismo jugador ha entrado desde otra pestaña o dispositivo; esta conexión deja la sala.</summary>
     Task Replaced();

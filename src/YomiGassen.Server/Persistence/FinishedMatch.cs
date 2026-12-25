@@ -9,7 +9,7 @@ public sealed record Participant(Guid Id, string Name, bool IsBot);
 
 /// <summary>Copia inmutable de una partida terminada, lista para guardarse fuera del actor de la sala.</summary>
 public sealed record FinishedMatch(
-    Guid Id, RoomSettings Settings, ulong BotSeed, DateTimeOffset StartedAt,
+    Guid Id, bool IsRanked, RoomSettings Settings, ulong BotSeed, DateTimeOffset StartedAt,
     IReadOnlyList<Participant> Participants, IReadOnlyList<RoomEvent> Events)
 {
     public IEnumerable<PlayerRow> ToPlayerRows() =>
@@ -21,7 +21,7 @@ public sealed record FinishedMatch(
         return new MatchRow
         {
             Id = Id,
-            Mode = "race",
+            Mode = IsRanked ? "ranked" : Settings.Mode == GameMode.Survival ? "survival" : "race",
             Settings = Json(new
             {
                 Settings.Rounds,
@@ -47,7 +47,7 @@ public sealed record FinishedMatch(
             RoundStarted r => ("round_started", null, Json(new { r.RoundNumber, r.WordId, r.Surface, r.Level })),
             AnswerSubmitted a => ("answer", a.PlayerId, Json(new { a.Answer, a.Correct })),
             PlayerSolved s => ("solved", s.PlayerId, Json(new { s.Order, s.Points })),
-            RoundEnded r => ("round_ended", null, Json(new { r.Readings, r.MeaningEn, r.Standings })),
+            RoundEnded r => ("round_ended", null, Json(new { r.WordId, r.Surface, r.Readings, r.MeaningEn, r.Missed, r.Standings })),
             GameEnded g => ("game_ended", null, Json(new { g.Standings })),
             _ => throw new InvalidOperationException($"Evento sin representación: {e.GetType().Name}"),
         };

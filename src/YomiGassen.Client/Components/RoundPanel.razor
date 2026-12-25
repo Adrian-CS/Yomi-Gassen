@@ -3,7 +3,7 @@
 
 <section class="round">
     <p class="meta">
-        @L["RoundOf", Round.Number, Room.Settings.Rounds] · @L["Level", Round.Level]
+        @(IsSurvival ? L["RoundNumber", Round.Number] : L["RoundOf", Round.Number, Room.Settings.Rounds]) · @L["Level", Round.Level]
         @if (Round.Level >= Word.HardLevel)
         {
             <strong>@L["HardBonus"]</strong>
@@ -21,10 +21,14 @@
     @if (Result is null)
     {
         @* Las claves de componentes hermanos no se pueden repetir. *@
-        <TimeBar @key="(nameof(TimeBar), Round.RoundId)" DeadlineMs="Round.DeadlineMs" TotalSeconds="Room.Settings.SecondsPerRound" />
+        <TimeBar @key="(nameof(TimeBar), Round.RoundId)" DeadlineMs="Round.DeadlineMs" Duration="Room.Settings.RoundTime(Round.Number)" />
         @if (MySolve is { } solve)
         {
             <p class="solved" role="status">@L["Solved", solve.Order, solve.Points]</p>
+        }
+        else if (IsEliminated)
+        {
+            <p class="solved" role="status">@L["Eliminated"]</p>
         }
         else
         {
@@ -59,6 +63,8 @@
     [Parameter]
     public EventCallback<bool> FlickChanged { get; set; }
 
+    private bool IsSurvival => Room.Settings.Mode == GameMode.Survival;
+    private bool IsEliminated => Room.Players.Any(p => p.Id == Game.PlayerId && p.Lives == 0);
     private RoundResult? Result => Game.State.Result;
     private SolveView? MySolve => Game.State.Solves.FirstOrDefault(s => s.PlayerId == Game.PlayerId);
 }

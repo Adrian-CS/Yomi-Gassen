@@ -3,9 +3,14 @@
 Juego web multijugador en tiempo real: aparece una palabra en kanji y gana quien antes escriba su lectura.
 Todo en C#: ASP.NET Core, SignalR, Blazor WebAssembly y PostgreSQL.
 
-**Estado: fase 2 de 4.** Se puede jugar en salas privadas, con amigos o con bots, desde el ordenador
-(rōmaji) o el móvil (teclado flick), en español, inglés y japonés. Faltan la puntuación de habilidad, las
-clasificaciones y las repeticiones.
+**Estado: fase 3 de 4.** Se juega desde el ordenador (rōmaji) o el móvil (teclado flick), en español, inglés
+y japonés. Faltan las repeticiones y la prueba de carga.
+
+- **Partida rápida** clasificatoria, contra gente de tu nivel.
+- **Salas privadas** por código, con amigos o bots, en modo **carrera** o **supervivencia** (3 vidas, palabras
+  cada vez más difíciles y menos tiempo).
+- **Clasificación** por temporada, semana y amigos, y **perfil** con evolución, rachas, historial y las
+  palabras que más se te resisten.
 
 ## Jugar en local
 
@@ -26,7 +31,28 @@ mira [Importar las palabras](#importar-las-palabras).
   `Channel`. No hay bloqueos ni condiciones de carrera dentro de una sala.
 - **La base de datos no frena el juego.** Las partidas viven en memoria y se guardan al terminar, en segundo
   plano, con todos sus eventos.
+- **Glicko-2.** La puntuación de habilidad está implementada a partir del artículo de Glickman y probada con su
+  ejemplo. Se muestra restando dos desviaciones, para que nadie lidere la tabla con tres partidas afortunadas.
 - **Reconexión.** Quien pierde la conexión o recarga la página conserva su sitio 30 segundos.
+
+## Rendimiento de las consultas
+
+Con un millón de eventos y 20.000 partidas, para el jugador que más ha jugado (1.276 partidas):
+
+| Consulta | Mediana | Máximo |
+| --- | ---: | ---: |
+| Clasificación de temporada, primera página | 0,1 ms | 0,3 ms |
+| Clasificación de temporada, última página | 0,1 ms | 0,2 ms |
+| Clasificación semanal | 16,9 ms | 23,8 ms |
+| Clasificación entre amigos | 14,2 ms | 19,9 ms |
+| Perfil con rachas | 5,8 ms | 8,8 ms |
+| Evolución de la puntuación | 4,7 ms | 7,7 ms |
+| Historial, primera página | 4,5 ms | 4,8 ms |
+| Historial, página central | 3,6 ms | 4,1 ms |
+| Palabras que más se fallan | 28,7 ms | 34,9 ms |
+| Refrescar la clasificación (en segundo plano) | 56,4 ms | 78,6 ms |
+
+El informe completo, con los planes de `EXPLAIN (ANALYZE, BUFFERS)`, está en [docs/consultas.md](docs/consultas.md).
 
 ## Proyectos
 
@@ -40,6 +66,8 @@ mira [Importar las palabras](#importar-las-palabras).
 | `src/YomiGassen.Importer` | Consola que lleva JMdict y KANJIDIC2 a PostgreSQL |
 | `tests/YomiGassen.Core.Tests` | Tests unitarios y de propiedades |
 | `tests/YomiGassen.Client.Tests` | Componentes Blazor con bUnit, teclado flick y traducciones |
+| `tests/YomiGassen.E2E.Tests` | Playwright: varios navegadores contra el juego completo |
+| `tests/YomiGassen.Benchmarks` | Mide las consultas con un millón de eventos generados |
 | `tests/YomiGassen.Integration.Tests` | Clientes SignalR reales contra el servidor y un PostgreSQL de Testcontainers |
 
 ## Desarrollo
@@ -53,6 +81,17 @@ docker compose up -d postgres importer
 dotnet run --project src/YomiGassen.Server   # http://localhost:5080
 dotnet run --project src/YomiGassen.Client   # http://localhost:5090
 ```
+
+Los tests de extremo a extremo solo se ejecutan si se les dice dónde está el juego:
+
+```sh
+docker compose up --build -d
+dotnet build tests/YomiGassen.E2E.Tests
+pwsh tests/YomiGassen.E2E.Tests/bin/Debug/net10.0/playwright.ps1 install chromium
+YOMI_E2E_URL=http://localhost:8080 dotnet test tests/YomiGassen.E2E.Tests
+```
+
+La API REST se describe en `/openapi/v1.json`.
 
 ## Configuración del servidor
 

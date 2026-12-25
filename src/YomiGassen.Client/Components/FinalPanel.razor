@@ -9,13 +9,27 @@
         {
             <li @key="standing.PlayerId" class="@(standing.PlayerId == Game.PlayerId ? "me" : "")">
                 <span class="rank">@standing.Rank</span>
-                <span class="name">@standing.DisplayName</span>
+                <span class="name">
+                    @standing.DisplayName
+                    @if (Result.Ratings?.FirstOrDefault(r => r.PlayerId == standing.PlayerId) is { } rating)
+                    {
+                        <small>@rating.After <span class="@(rating.After >= rating.Before ? "up" : "down")">@Signed.Format(rating.After - rating.Before)</span></small>
+                    }
+                </span>
                 <span class="score">@L["Points", standing.Score]</span>
             </li>
         }
     </ol>
     <div class="center">
-        @if (Room.HostId == Game.PlayerId)
+        @if (Room.IsRanked)
+        {
+            @if (Result.Ratings is null)
+            {
+                <p>@L["RatingPending"]</p>
+            }
+            <a class="button primary big" href="?rapida">@L["PlayAgain"]</a>
+        }
+        else if (Room.HostId == Game.PlayerId)
         {
             <button class="primary big" @onclick="Rematch">@L["Rematch"]</button>
         }

@@ -52,6 +52,9 @@ namespace YomiGassen.Infrastructure.Migrations
 
                     b.HasKey("MatchId", "Seq");
 
+                    b.HasIndex("MatchId")
+                        .HasFilter("type = 'round_ended'");
+
                     b.ToTable("match_events", (string)null);
                 });
 
@@ -68,6 +71,14 @@ namespace YomiGassen.Infrastructure.Migrations
                     b.Property<short>("FinalRank")
                         .HasColumnType("smallint")
                         .HasColumnName("final_rank");
+
+                    b.Property<float?>("RatingAfter")
+                        .HasColumnType("real")
+                        .HasColumnName("rating_after");
+
+                    b.Property<float?>("RatingBefore")
+                        .HasColumnType("real")
+                        .HasColumnName("rating_before");
 
                     b.Property<int>("Score")
                         .HasColumnType("integer")
@@ -95,6 +106,10 @@ namespace YomiGassen.Infrastructure.Migrations
                         .HasColumnType("text")
                         .HasColumnName("mode");
 
+                    b.Property<int?>("SeasonId")
+                        .HasColumnType("integer")
+                        .HasColumnName("season_id");
+
                     b.Property<string>("Settings")
                         .IsRequired()
                         .HasColumnType("jsonb")
@@ -105,6 +120,11 @@ namespace YomiGassen.Infrastructure.Migrations
                         .HasColumnName("started_at");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("EndedAt")
+                        .HasFilter("season_id is not null");
+
+                    b.HasIndex("SeasonId");
 
                     b.ToTable("matches", (string)null);
                 });
@@ -135,6 +155,69 @@ namespace YomiGassen.Infrastructure.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("players", (string)null);
+                });
+
+            modelBuilder.Entity("YomiGassen.Infrastructure.RatingRow", b =>
+                {
+                    b.Property<int>("SeasonId")
+                        .HasColumnType("integer")
+                        .HasColumnName("season_id");
+
+                    b.Property<Guid>("PlayerId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("player_id");
+
+                    b.Property<double>("Deviation")
+                        .HasColumnType("double precision")
+                        .HasColumnName("deviation");
+
+                    b.Property<int>("Games")
+                        .HasColumnType("integer")
+                        .HasColumnName("games");
+
+                    b.Property<double>("Rating")
+                        .HasColumnType("double precision")
+                        .HasColumnName("rating");
+
+                    b.Property<double>("Visible")
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("double precision")
+                        .HasColumnName("visible")
+                        .HasComputedColumnSql("rating - 2 * deviation", true);
+
+                    b.Property<double>("Volatility")
+                        .HasColumnType("double precision")
+                        .HasColumnName("volatility");
+
+                    b.HasKey("SeasonId", "PlayerId");
+
+                    b.HasIndex("PlayerId");
+
+                    b.ToTable("ratings", (string)null);
+                });
+
+            modelBuilder.Entity("YomiGassen.Infrastructure.SeasonRow", b =>
+                {
+                    b.Property<int>("Id")
+                        .HasColumnType("integer")
+                        .HasColumnName("id");
+
+                    b.Property<DateTimeOffset>("EndsAt")
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("ends_at");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("name");
+
+                    b.Property<DateTimeOffset>("StartsAt")
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("starts_at");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("seasons", (string)null);
                 });
 
             modelBuilder.Entity("YomiGassen.Infrastructure.WordRow", b =>
@@ -207,6 +290,28 @@ namespace YomiGassen.Infrastructure.Migrations
                     b.HasOne("YomiGassen.Infrastructure.PlayerRow", null)
                         .WithMany()
                         .HasForeignKey("PlayerId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("YomiGassen.Infrastructure.MatchRow", b =>
+                {
+                    b.HasOne("YomiGassen.Infrastructure.SeasonRow", null)
+                        .WithMany()
+                        .HasForeignKey("SeasonId");
+                });
+
+            modelBuilder.Entity("YomiGassen.Infrastructure.RatingRow", b =>
+                {
+                    b.HasOne("YomiGassen.Infrastructure.PlayerRow", null)
+                        .WithMany()
+                        .HasForeignKey("PlayerId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("YomiGassen.Infrastructure.SeasonRow", null)
+                        .WithMany()
+                        .HasForeignKey("SeasonId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
                 });

@@ -10,14 +10,16 @@ public sealed record GuestSession(Guid PlayerId, string Token);
 
 public sealed record CreateRoomResult(RoomError Error, string? Code);
 
-public sealed record PlayerView(Guid Id, string Name, BotDifficulty? Bot, bool IsReady, bool IsConnected, int Score);
+/// <param name="Lives">Solo durante una partida de supervivencia.</param>
+public sealed record PlayerView(Guid Id, string Name, BotDifficulty? Bot, bool IsReady, bool IsConnected, int Score, int? Lives = null);
 
 public sealed record RoomView(
-    string Code, RoomState State, RoomSettings Settings, Guid HostId, IReadOnlyList<PlayerView> Players)
+    string Code, RoomState State, RoomSettings Settings, Guid HostId, IReadOnlyList<PlayerView> Players,
+    bool IsRanked = false)
 {
     public bool Equals(RoomView? other) =>
         other is not null && Code == other.Code && State == other.State && Settings == other.Settings
-        && HostId == other.HostId && Players.SequenceEqual(other.Players);
+        && HostId == other.HostId && IsRanked == other.IsRanked && Players.SequenceEqual(other.Players);
 
     public override int GetHashCode() => HashCode.Combine(Code, State, Settings, HostId, Players.Count);
 }
@@ -30,7 +32,9 @@ public sealed record SolveView(int RoundId, Guid PlayerId, int Order, int Points
 public sealed record RoundResult(
     int RoundId, IReadOnlyList<string> Readings, string? MeaningEn, IReadOnlyList<Standing> Standings);
 
-public sealed record GameResult(Guid MatchId, IReadOnlyList<Standing> Standings);
+/// <param name="Ratings">Cambios de puntuación, cuando ya se han guardado; <c>null</c> si aún no o si no cuenta.</param>
+public sealed record GameResult(
+    Guid MatchId, IReadOnlyList<Standing> Standings, IReadOnlyList<RatingChange>? Ratings = null);
 
 /// <summary>Estado completo de la sala, para quien entra o se reconecta.</summary>
 public sealed record RoomSnapshot(

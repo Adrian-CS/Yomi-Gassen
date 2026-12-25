@@ -10,6 +10,7 @@ using YomiGassen.Server.Persistence;
 using YomiGassen.Server.Rooms;
 
 const string GuestLimit = "guests";
+const string ApiLimit = "api";
 
 var builder = WebApplication.CreateBuilder(args);
 var services = builder.Services;
@@ -23,10 +24,15 @@ services.AddDbContext<YomiDbContext>((provider, options) => options.UseNpgsql(
 services.AddSingleton<GuestTokens>();
 services.AddSingleton<ConnectionLimiter>();
 services.AddSingleton<RoomRegistry>();
+services.AddSingleton<MatchQueue>();
+services.AddHostedService(provider => provider.GetRequiredService<MatchQueue>());
+services.AddSingleton<LeaderboardRefresher>();
+services.AddHostedService(provider => provider.GetRequiredService<LeaderboardRefresher>());
 services.AddSingleton<MatchSaver>();
 services.AddHostedService(provider => provider.GetRequiredService<MatchSaver>());
 services.AddSignalR();
 services.AddHealthChecks();
+services.AddOpenApi();
 
 services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme).AddJwtBearer();
 services.AddOptions<JwtBearerOptions>(JwtBearerDefaults.AuthenticationScheme).Configure<GuestTokens>((options, tokens) =>
@@ -52,9 +58,13 @@ services.AddAuthorization();
 services.AddRateLimiter(limiter =>
 {
     limiter.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
-    limiter.AddPolicy(GuestLimit, context => RateLimitPartition.GetFixedWindowLimiter(
-        context.Connection.RemoteIpAddress?.ToString() ?? "",
-        _ => new FixedWindowRateLimiterOptions { PermitLimit = 30, Window = TimeSpan.FromMinutes(1) }));
+    AddPerMinute(GuestLimit, 30);
+    AddPerMinute(ApiLimit, 240);
+
+    void AddPerMinute(string policy, int permits) => limiter.AddPolicy(policy, context =>
+        RateLimitPartition.GetFixedWindowLimiter(
+            context.Connection.RemoteIpAddress?.ToString() ?? "",
+            _ => new FixedWindowRateLimiterOptions { PermitLimit = permits, Window = TimeSpan.FromMinutes(1) }));
 });
 
 services.AddCors(cors => cors.AddDefaultPolicy(policy => policy
@@ -92,6 +102,8 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapPost(HubRoutes.Guests, (GuestTokens tokens) => tokens.Issue()).RequireRateLimiting(GuestLimit);
+app.MapGroup("").RequireRateLimiting(ApiLimit).MapRanking();
+app.MapOpenApi();
 app.MapHub<GameHub>(HubRoutes.Game);
 app.MapHealthChecks("/health");
 

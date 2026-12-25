@@ -58,6 +58,7 @@ public sealed class Room
     public const int MaxNameLength = 20;
 
     public static readonly TimeSpan CountdownTime = TimeSpan.FromSeconds(3);
+    public static readonly TimeSpan RankedCountdownTime = TimeSpan.FromSeconds(5);
     public static readonly TimeSpan RoundEndTime = TimeSpan.FromSeconds(5);
     public static readonly TimeSpan ReconnectGrace = TimeSpan.FromSeconds(30);
     public static readonly TimeSpan IdleTimeout = TimeSpan.FromMinutes(10);
@@ -89,9 +90,33 @@ public sealed class Room
         _lastActivityAt = Now;
     }
 
+    /// <summary>Sala clasificatoria con los jugadores ya emparejados: no tiene anfitrión y empieza sola.</summary>
+    /// <remarks>Los jugadores constan como desconectados hasta que entran; conservan su sitio como en cualquier corte.</remarks>
+    public static Room CreateRanked(
+        TimeProvider time, IReadOnlyList<(Guid Id, string Name)> players, RoomSettings settings, IReadOnlyList<Word> words)
+    {
+        var room = new Room(time, players[0].Id, players[0].Name, settings) { IsRanked = true };
+        room._players.AddRange(players.Skip(1).Select(p => new Player(p.Id, p.Name, bot: null)));
+        room.HostId = Guid.Empty;
+        foreach (var player in room._players)
+        {
+            player.DisconnectedAt = room.Now;
+        }
+
+        if (!room.HasValidWords(words))
+        {
+            throw new ArgumentException("Las palabras no corresponden a los ajustes.", nameof(words));
+        }
+
+        room.BeginMatch(words, RankedCountdownTime);
+        return room;
+    }
+
     public RoomState State { get; private set; } = RoomState.Waiting;
     public RoomSettings Settings { get; private set; }
+    /// <summary>Vacío en las salas clasificatorias.</summary>
     public Guid HostId { get; private set; }
+    public bool IsRanked { get; private init; }
     public IReadOnlyList<Player> Players => _players;
 
     /// <summary>Eventos de la partida actual, en orden.</summary>
@@ -100,7 +125,7 @@ public sealed class Room
     /// <summary>Identifica la ronda durante toda la vida de la sala, también entre revanchas.</summary>
     public int RoundId { get; private set; }
 
-    /// <summary>De 1 a <see cref="RoomSettings.Rounds"/>; 0 antes de la primera ronda.</summary>
+    /// <summary>De 1 a <see cref="RoomSettings.MaxRounds"/>; 0 antes de la primera ronda.</summary>
     public int RoundNumber { get; private set; }
 
     public DateTimeOffset MatchStartedAt { get; private set; }
@@ -108,6 +133,8 @@ public sealed class Room
 
     /// <summary>Fin de la cuenta atrás, la ronda o la pausa en curso.</summary>
     public DateTimeOffset PhaseEndsAt { get; private set; }
+
+    public TimeSpan CurrentRoundTime => Settings.RoundTime(RoundNumber);
 
     /// <summary>Palabra de la ronda en curso, con sus lecturas. No debe salir del servidor.</summary>
     public Word? CurrentWord => State == RoomState.Round ? _words[RoundNumber - 1] : null;
@@ -231,27 +258,19 @@ public sealed class Room
             return RoomError.PlayersNotReady;
         }
 
-        if (words.Count != Settings.Rounds
-            || words.Any(w => w.Readings.Count == 0)
-            || words.DistinctBy(w => w.Surface).Count() != words.Count)
+        if (!HasValidWords(words))
         {
             return RoomError.InvalidWords;
         }
 
-        _words = [.. words];
-        _events.Clear();
-        RoundNumber = 0;
-        MatchStartedAt = Now;
-        State = RoomState.Countdown;
-        PhaseEndsAt = MatchStartedAt + CountdownTime;
-        Emit((seq, at) => new CountdownStarted(seq, at, PhaseEndsAt), MatchStartedAt);
+        BeginMatch(words, CountdownTime);
         return Touch();
     }
 
     public AnswerOutcome SubmitAnswer(Guid playerId, int roundId, string answer)
     {
         Tick();
-        if (State != RoomState.Round || roundId != RoundId || Find(playerId) is not { IsActive: true } player)
+        if (State != RoomState.Round || roundId != RoundId || Find(playerId) is not { IsActive: true, IsAlive: true } player)
         {
             return AnswerOutcome.Rejected;
         }
@@ -272,7 +291,7 @@ public sealed class Room
         }
 
         _solved.Add(playerId);
-        var points = Scoring.RoundPoints(now - RoundStartedAt, Settings.RoundTime, _solved.Count, word.IsHard);
+        var points = Scoring.RoundPoints(now - RoundStartedAt, CurrentRoundTime, _solved.Count, word.IsHard);
         player.Score += points;
         Emit((seq, at) => new PlayerSolved(seq, at, RoundId, playerId, _solved.Count, points), now);
         EndRoundIfEveryoneSolved(now);
@@ -316,6 +335,8 @@ public sealed class Room
         foreach (var player in _players)
         {
             player.Score = 0;
+            player.Lives = null;
+            player.EliminatedInRound = null;
             player.IsReady = player.IsBot;
         }
 
@@ -344,7 +365,7 @@ public sealed class Room
                 case RoomState.Round:
                     EndRound(due);
                     break;
-                case RoomState.RoundEnd when RoundNumber < Settings.Rounds:
+                case RoomState.RoundEnd when HasNextRound:
                     StartRound(due);
                     break;
                 case RoomState.RoundEnd:
@@ -359,8 +380,36 @@ public sealed class Room
 
     public IReadOnlyList<Standing> GetStandings() =>
         [.. _players
-            .OrderByDescending(p => p.Score)
-            .Select(p => new Standing(p.Id, p.DisplayName, p.Score, 1 + _players.Count(o => o.Score > p.Score)))];
+            .OrderByDescending(Merit)
+            .Select(p => new Standing(p.Id, p.DisplayName, p.Score, 1 + _players.Count(o => Merit(o).CompareTo(Merit(p)) > 0)))];
+
+    /// <summary>Lo que ordena la clasificación: la ronda en que cayó (si cayó) y, a igualdad, los puntos.</summary>
+    private static (int Survived, int Score) Merit(Player player) => (player.EliminatedInRound ?? int.MaxValue, player.Score);
+
+    private bool HasNextRound => RoundNumber < Settings.MaxRounds
+        && (Settings.Mode != GameMode.Survival
+            || (_players.Count(p => p.IsAlive) > 1 && _players.Any(p => p.IsAlive && !p.IsBot)));
+
+    private bool HasValidWords(IReadOnlyList<Word> words) =>
+        words.Count == Settings.MaxRounds
+        && words.All(w => w.Readings.Count > 0)
+        && words.DistinctBy(w => w.Surface).Count() == words.Count;
+
+    private void BeginMatch(IReadOnlyList<Word> words, TimeSpan countdown)
+    {
+        _words = [.. words];
+        _events.Clear();
+        RoundNumber = 0;
+        foreach (var player in _players)
+        {
+            player.Lives = Settings.Mode == GameMode.Survival ? SurvivalRules.Lives : null;
+        }
+
+        MatchStartedAt = Now;
+        State = RoomState.Countdown;
+        PhaseEndsAt = MatchStartedAt + countdown;
+        Emit((seq, at) => new CountdownStarted(seq, at, PhaseEndsAt), MatchStartedAt);
+    }
 
     private void StartRound(DateTimeOffset at)
     {
@@ -368,7 +417,7 @@ public sealed class Room
         RoundId++;
         _solved.Clear();
         RoundStartedAt = at;
-        PhaseEndsAt = at + Settings.RoundTime;
+        PhaseEndsAt = at + CurrentRoundTime;
         State = RoomState.Round;
         var word = _words[RoundNumber - 1];
         Emit((seq, t) => new RoundStarted(seq, t, RoundId, RoundNumber, word.Id, word.Surface, word.Level, PhaseEndsAt), at);
@@ -378,8 +427,8 @@ public sealed class Room
     {
         // Si no queda nadie conectado se espera al reloj, por si alguien vuelve.
         if (State == RoomState.Round
-            && _players.Any(p => p.IsActive)
-            && _players.All(p => !p.IsActive || _solved.Contains(p.Id)))
+            && _players.Any(p => p.IsActive && p.IsAlive)
+            && _players.All(p => !p.IsActive || !p.IsAlive || _solved.Contains(p.Id)))
         {
             EndRound(at);
         }
@@ -390,7 +439,18 @@ public sealed class Room
         var word = _words[RoundNumber - 1];
         State = RoomState.RoundEnd;
         PhaseEndsAt = at + RoundEndTime;
-        Emit((seq, t) => new RoundEnded(seq, t, RoundId, word.Readings, word.MeaningEn, GetStandings()), at);
+
+        var missed = _players.Where(p => p.IsAlive && !_solved.Contains(p.Id)).ToList();
+        foreach (var player in missed.Where(p => p.Lives is not null))
+        {
+            if (--player.Lives == 0)
+            {
+                player.EliminatedInRound = RoundNumber;
+            }
+        }
+
+        Emit((seq, t) => new RoundEnded(
+            seq, t, RoundId, word.Id, word.Surface, word.Readings, word.MeaningEn, [.. missed.Select(p => p.Id)], GetStandings()), at);
     }
 
     private void Finish(DateTimeOffset at)
@@ -414,6 +474,12 @@ public sealed class Room
         }
 
         player.HasForfeited = true;
+        if (player.Lives is > 0)
+        {
+            player.Lives = 0;
+            player.EliminatedInRound = RoundNumber;
+        }
+
         if (player.Id == HostId)
         {
             TransferHost(player);

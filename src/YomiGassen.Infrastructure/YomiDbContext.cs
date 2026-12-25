@@ -11,6 +11,8 @@ public sealed partial class YomiDbContext(DbContextOptions<YomiDbContext> option
     public DbSet<MatchRow> Matches => Set<MatchRow>();
     public DbSet<MatchPlayerRow> MatchPlayers => Set<MatchPlayerRow>();
     public DbSet<MatchEventRow> MatchEvents => Set<MatchEventRow>();
+    public DbSet<SeasonRow> Seasons => Set<SeasonRow>();
+    public DbSet<RatingRow> Ratings => Set<RatingRow>();
 
     public static YomiDbContext Create(string connectionString) =>
         new(new DbContextOptionsBuilder<YomiDbContext>().UseNpgsql(connectionString).Options);
@@ -38,6 +40,8 @@ public sealed partial class YomiDbContext(DbContextOptions<YomiDbContext> option
             match.ToTable("matches");
             match.Property(m => m.Id).ValueGeneratedNever();
             match.Property(m => m.Settings).HasColumnType("jsonb");
+            match.HasOne<SeasonRow>().WithMany().HasForeignKey(m => m.SeasonId);
+            match.HasIndex(m => m.EndedAt).HasFilter("season_id is not null");
             match.HasMany(m => m.Players).WithOne().HasForeignKey(p => p.MatchId);
             match.HasMany(m => m.Events).WithOne().HasForeignKey(e => e.MatchId);
         });
@@ -54,7 +58,23 @@ public sealed partial class YomiDbContext(DbContextOptions<YomiDbContext> option
         {
             matchEvent.ToTable("match_events");
             matchEvent.HasKey(e => new { e.MatchId, e.Seq });
+            matchEvent.HasIndex(e => e.MatchId).HasFilter("type = 'round_ended'");
             matchEvent.Property(e => e.Payload).HasColumnType("jsonb");
+        });
+
+        modelBuilder.Entity<SeasonRow>(season =>
+        {
+            season.ToTable("seasons");
+            season.Property(s => s.Id).ValueGeneratedNever();
+        });
+
+        modelBuilder.Entity<RatingRow>(rating =>
+        {
+            rating.ToTable("ratings");
+            rating.HasKey(r => new { r.SeasonId, r.PlayerId });
+            rating.Property(r => r.Visible).HasComputedColumnSql("rating - 2 * deviation", stored: true);
+            rating.HasOne<SeasonRow>().WithMany().HasForeignKey(r => r.SeasonId);
+            rating.HasOne<PlayerRow>().WithMany().HasForeignKey(r => r.PlayerId);
         });
 
         foreach (var property in modelBuilder.Model.GetEntityTypes().SelectMany(e => e.GetProperties()))

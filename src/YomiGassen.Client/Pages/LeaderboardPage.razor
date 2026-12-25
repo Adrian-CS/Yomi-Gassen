@@ -1,0 +1,128 @@
+@page "/clasificacion"
+@inject IStringLocalizer<Texts> L
+@inject RankingClient Ranking
+@inject GameClient Game
+
+<PageTitle>@L["Leaderboard"] · Yomi Gassen</PageTitle>
+
+<h1>@L["Leaderboard"]</h1>
+<div class="tabs">
+    @foreach (var table in Tables)
+    {
+        <button class="small" aria-pressed="@(_table == table ? "true" : "false")" @onclick="() => ShowAsync(table)">@L[$"Tab_{table}"]</button>
+    }
+    @if (_table == "season" && _seasons.Length > 1)
+    {
+        <select aria-label="@L["Tab_season"]" value="@_season" @onchange="ChangeSeasonAsync">
+            @foreach (var season in _seasons)
+            {
+                <option value="@season.Id">@season.Name</option>
+            }
+        </select>
+    }
+</div>
+<p class="label">@L[$"Hint_{_table}"]</p>
+
+<section class="panel">
+    @if (_failed)
+    {
+        <p class="error" role="alert">@L["ConnectionLost"]</p>
+        <button @onclick="() => ShowAsync(_table)">@L["Retry"]</button>
+    }
+    else if (_rows is null)
+    {
+        <p>@L["Loading"]</p>
+    }
+    else if (_rows.Count == 0)
+    {
+        <p>@L["NobodyYet"]</p>
+    }
+    else
+    {
+        <table class="ranking">
+            <thead>
+                <tr><th class="num">#</th><th>@L["Player"]</th><th class="num">@L["RankPoints"]</th><th class="num">@L["Games"]</th></tr>
+            </thead>
+            <tbody>
+                @foreach (var row in _rows)
+                {
+                    <tr @key="row.PlayerId" class="@(row.PlayerId == Game.PlayerId ? "me" : "")">
+                        <td class="num">@row.Position</td>
+                        <td><a href="jugador/@row.PlayerId">@row.Name</a></td>
+                        <td class="num">@(_table == "week" ? Signed.Format(row.Points) : row.Points)</td>
+                        <td class="num">@row.Games</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        @if (_next is not null)
+        {
+            <p class="center"><button @onclick="MoreAsync">@L["LoadMore"]</button></p>
+        }
+    }
+</section>
+
+@code {
+    private static readonly string[] Tables = ["season", "week", "friends"];
+
+    private string _table = "season";
+    private SeasonView[] _seasons = [];
+    private int? _season;
+    private List<LeaderboardRow>? _rows;
+    private int? _next;
+    private bool _failed;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Game.LoadIdentityAsync();
+        await ShowAsync(_table);
+    }
+
+    private async Task ShowAsync(string table)
+    {
+        _table = table;
+        _rows = null;
+        _next = null;
+        _failed = false;
+        await LoadAsync(after: 0);
+    }
+
+    private Task ChangeSeasonAsync(ChangeEventArgs e)
+    {
+        _season = int.Parse((string)e.Value!, CultureInfo.InvariantCulture);
+        return ShowAsync(_table);
+    }
+
+    private Task MoreAsync() => LoadAsync(_next!.Value);
+
+    private async Task LoadAsync(int after)
+    {
+        var (table, season) = (_table, _season);
+        try
+        {
+            if (_seasons.Length == 0)
+            {
+                _seasons = await Ranking.SeasonsAsync();
+                season = _season ??= _seasons[0].Id;
+            }
+
+            var page = await (table switch
+            {
+                "week" => Ranking.WeekAsync(),
+                "friends" => Ranking.FriendsAsync(),
+                _ => Ranking.SeasonAsync(season, after),
+            });
+
+            // Si entretanto se ha cambiado de tabla, esta respuesta ya no interesa.
+            if ((table, season) == (_table, _season))
+            {
+                _rows = [.. _rows ?? [], .. page.Rows];
+                _next = page.Next;
+            }
+        }
+        catch (HttpRequestException)
+        {
+            _failed = true;
+        }
+    }
+}

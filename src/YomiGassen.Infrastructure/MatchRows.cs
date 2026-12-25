@@ -15,6 +15,8 @@ public sealed class MatchRow
 
     /// <summary>Ajustes de la sala y semilla de los bots, en JSON.</summary>
     public required string Settings { get; set; }
+    /// <summary>Solo en las clasificatorias.</summary>
+    public int? SeasonId { get; set; }
     public DateTimeOffset StartedAt { get; set; }
     public DateTimeOffset EndedAt { get; set; }
     public List<MatchPlayerRow> Players { get; set; } = [];
@@ -27,6 +29,10 @@ public sealed class MatchPlayerRow
     public Guid PlayerId { get; set; }
     public short FinalRank { get; set; }
     public int Score { get; set; }
+
+    /// <summary>Puntuación visible antes y después; <c>null</c> si la partida no es clasificatoria.</summary>
+    public float? RatingBefore { get; set; }
+    public float? RatingAfter { get; set; }
 }
 
 /// <summary>Lista de eventos de la partida: la base de las repeticiones.</summary>

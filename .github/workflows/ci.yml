@@ -29,6 +29,13 @@ jobs:
       - run: docker compose up --build --detach
       - name: Esperar a que el juego responda
         run: curl --fail --silent --show-error --retry 30 --retry-delay 2 --retry-all-errors http://localhost:8080/health
-      - run: curl --fail --silent --show-error --request POST --output /dev/null http://localhost:8080/api/guests
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - run: dotnet build tests/YomiGassen.E2E.Tests
+      - run: pwsh tests/YomiGassen.E2E.Tests/bin/Debug/net10.0/playwright.ps1 install --with-deps chromium
+      - run: dotnet test --no-build tests/YomiGassen.E2E.Tests --logger "console;verbosity=normal"
+        env:
+          YOMI_E2E_URL: http://localhost:8080
       - if: failure()
         run: docker compose logs

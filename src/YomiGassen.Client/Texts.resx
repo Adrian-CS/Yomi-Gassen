@@ -75,4 +75,43 @@
   <data name="Error_InvalidWords" xml:space="preserve"><value>No hay palabras suficientes para esos ajustes. Amplía los niveles.</value></data>
   <data name="Error_RoomNotFound" xml:space="preserve"><value>No existe ninguna sala con ese código.</value></data>
   <data name="Error_ServerFull" xml:space="preserve"><value>El servidor está lleno. Prueba dentro de un rato.</value></data>
+  <data name="QuickMatch" xml:space="preserve"><value>Partida rápida</value></data>
+  <data name="QuickMatchHint" xml:space="preserve"><value>Clasificatoria, contra gente de tu nivel</value></data>
+  <data name="Searching" xml:space="preserve"><value>Buscando rivales…</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Friendly" xml:space="preserve"><value>Con amigos o bots</value></data>
+  <data name="QueueReplaced" xml:space="preserve"><value>Estás buscando partida desde otra pestaña.</value></data>
+  <data name="Mode" xml:space="preserve"><value>Modo</value></data>
+  <data name="Mode_race" xml:space="preserve"><value>Carrera</value></data>
+  <data name="Mode_survival" xml:space="preserve"><value>Supervivencia</value></data>
+  <data name="Mode_ranked" xml:space="preserve"><value>Clasificatoria</value></data>
+  <data name="SurvivalHint" xml:space="preserve"><value>3 vidas: quien no acierta pierde una. Las palabras se complican y el tiempo se acorta.</value></data>
+  <data name="RoundNumber" xml:space="preserve"><value>Ronda {0}</value></data>
+  <data name="LivesLeft" xml:space="preserve"><value>{0} vidas</value></data>
+  <data name="Eliminated" xml:space="preserve"><value>Te has quedado sin vidas. Puedes ver cómo acaba.</value></data>
+  <data name="RatingPending" xml:space="preserve"><value>Calculando la clasificación…</value></data>
+  <data name="PlayAgain" xml:space="preserve"><value>Jugar otra</value></data>
+  <data name="Leaderboard" xml:space="preserve"><value>Clasificación</value></data>
+  <data name="Profile" xml:space="preserve"><value>Perfil</value></data>
+  <data name="Tab_season" xml:space="preserve"><value>Temporada</value></data>
+  <data name="Tab_week" xml:space="preserve"><value>Semana</value></data>
+  <data name="Tab_friends" xml:space="preserve"><value>Amigos</value></data>
+  <data name="Hint_season" xml:space="preserve"><value>Tu nivel menos el margen de duda: sube al ganar y al jugar más.</value></data>
+  <data name="Hint_week" xml:space="preserve"><value>Puntos ganados desde el lunes en partidas clasificatorias.</value></data>
+  <data name="Hint_friends" xml:space="preserve"><value>Las personas con las que has jugado alguna vez.</value></data>
+  <data name="NobodyYet" xml:space="preserve"><value>Todavía no hay nadie. Juega una partida rápida para aparecer aquí.</value></data>
+  <data name="Player" xml:space="preserve"><value>Jugador</value></data>
+  <data name="RankPoints" xml:space="preserve"><value>Puntos</value></data>
+  <data name="Games" xml:space="preserve"><value>Partidas</value></data>
+  <data name="LoadMore" xml:space="preserve"><value>Ver más</value></data>
+  <data name="Loading" xml:space="preserve"><value>Cargando…</value></data>
+  <data name="NoProfile" xml:space="preserve"><value>Aún no hay partidas guardadas. El perfil aparece al terminar la primera.</value></data>
+  <data name="Position" xml:space="preserve"><value>Puesto</value></data>
+  <data name="Wins" xml:space="preserve"><value>Victorias</value></data>
+  <data name="BestStreak" xml:space="preserve"><value>Mejor racha</value></data>
+  <data name="CurrentStreak" xml:space="preserve"><value>Racha actual</value></data>
+  <data name="Evolution" xml:space="preserve"><value>Evolución</value></data>
+  <data name="MissedWords" xml:space="preserve"><value>Palabras que se resisten</value></data>
+  <data name="MissedOf" xml:space="preserve"><value>{0} fallos de {1}</value></data>
+  <data name="RecentMatches" xml:space="preserve"><value>Últimas partidas</value></data>
 </root>

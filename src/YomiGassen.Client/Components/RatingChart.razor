@@ -1,0 +1,65 @@
+@* Una sola serie: sin leyenda, con el último valor marcado y el detalle de cada partida al señalarla.
+   Las etiquetas son HTML para que el texto no se deforme al estirar el dibujo. *@
+@inject IStringLocalizer<Texts> L
+
+<div class="chart" @onpointerleave="() => _selected = null">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" role="img" aria-label="@L["Evolution"]">
+        @foreach (var tick in Ticks)
+        {
+            <line x1="0" x2="100" y1="@Css(100 - Y(tick))" y2="@Css(100 - Y(tick))" />
+        }
+        <polyline points="@Line" />
+        @for (var i = 0; i < Points.Count; i++)
+        {
+            var index = i;
+            <rect x="@Css(X(i) - (Step / 2))" y="0" width="@Css(Step)" height="100" @onpointerenter="() => _selected = index" />
+        }
+    </svg>
+    @foreach (var tick in Ticks)
+    {
+        <span class="tick" style="bottom:@Css(Y(tick))%">@tick</span>
+    }
+    <span class="date">@Date(Points[0])</span>
+    <span class="date last">@Date(Points[^1])</span>
+    @if (_selected is { } hovered && hovered < Points.Count)
+    {
+        <span class="cross" style="left:@Css(X(hovered))%"></span>
+        <span class="tip" style="@(X(hovered) < 50 ? $"left:calc({Css(X(hovered))}% + 12px)" : $"right:calc({Css(100 - X(hovered))}% + 12px)")">
+            <strong>@L["Points", Points[hovered].Points]</strong>
+            @Signed.Format(Points[hovered].Change) · @Date(Points[hovered])
+        </span>
+    }
+    <span class="dot" style="left:@Css(X(Marked))%;bottom:@Css(Y(Points[Marked].Points))%"></span>
+</div>
+
+@code {
+    private static readonly int[] TickSteps = [10, 20, 50, 100, 200, 500, 1000];
+    private int? _selected;
+
+    /// <summary>De la más antigua a la más reciente; al menos dos.</summary>
+    [Parameter, EditorRequired]
+    public required IReadOnlyList<RatingPoint> Points { get; set; }
+
+    private int Marked => _selected is { } index && index < Points.Count ? index : Points.Count - 1;
+    private double Step => 100.0 / (Points.Count - 1);
+
+    private int TickStep
+    {
+        get
+        {
+            var range = Points.Max(p => p.Points) - Points.Min(p => p.Points);
+            return TickSteps.FirstOrDefault(s => range <= s * 4, TickSteps[^1]);
+        }
+    }
+
+    private int Low => (int)Math.Floor((double)Points.Min(p => p.Points) / TickStep) * TickStep;
+    private int High => Math.Max(Low + TickStep, (int)Math.Ceiling((double)Points.Max(p => p.Points) / TickStep) * TickStep);
+    private IEnumerable<int> Ticks => Enumerable.Range(0, ((High - Low) / TickStep) + 1).Select(i => Low + (i * TickStep));
+
+    private string Line => string.Join(' ', Points.Select((p, i) => $"{Css(X(i))},{Css(100 - Y(p.Points))}"));
+
+    private double X(int index) => index * Step;
+    private double Y(int points) => 100.0 * (points - Low) / (High - Low);
+    private static string Css(double value) => value.ToString("0.##", CultureInfo.InvariantCulture);
+    private static string Date(RatingPoint point) => DateTimeOffset.FromUnixTimeMilliseconds(point.AtMs).ToLocalTime().ToString("d", CultureInfo.CurrentCulture);
+}

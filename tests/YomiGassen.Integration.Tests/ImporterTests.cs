@@ -46,8 +46,7 @@ public class WordSelectorTests
     public void Embedded_exclusion_list_loads() => Assert.Contains("自殺", ExclusionList.Load());
 }
 
-[Collection(PostgresCollection.Name)]
-public class WordImportTests(PostgresFixture postgres)
+public class WordImportTests(PostgresFixture postgres) : IClassFixture<PostgresFixture>
 {
     [Fact]
     public async Task Import_is_repeatable_and_follows_changes()
