@@ -1,0 +1,133 @@
+@implements IDisposable
+@inject IStringLocalizer<Texts> L
+
+<div class="kb" lang="ja" @oncontextmenu:preventDefault>
+    @for (var r = 0; r < FlickKeys.Rows.Count; r++)
+    {
+        @for (var c = 0; c < FlickKeys.Rows[r].Count; c++)
+        {
+            var key = FlickKeys.Rows[r][c];
+            if (string.IsNullOrWhiteSpace(key))
+            {
+                continue;
+            }
+
+            var pressed = _presses.Values.FirstOrDefault(p => p.Key == key);
+            <button type="button" class="kb-key @(pressed is null ? "" : "active")" style="grid-area:@(r + 1)/@(c + 2)" aria-label="@(IsModifier(key) ? key : key[..1])"
+                    @onpointerdown="e => Down(e, key)" @onpointerdown:preventDefault
+                    @onpointermove="Move" @onpointerup="Up" @onpointercancel="Cancel">
+                @if (IsModifier(key))
+                {
+                    <span class="small">@key</span>
+                }
+                else
+                {
+                    <span>@key[0]</span>
+                    @if (pressed is not null)
+                    {
+                        <span class="fan" aria-hidden="true">
+                            @foreach (var direction in Enum.GetValues<FlickDirection>())
+                            {
+                                if (FlickKeys.KanaFor(key, direction) is { } kana)
+                                {
+                                    <span class="@direction.ToString().ToLowerInvariant() @(pressed.Direction == direction ? "on" : "")">@kana</span>
+                                }
+                            }
+                        </span>
+                    }
+                }
+            </button>
+        }
+    }
+
+    <button type="button" class="kb-key fn romaji" aria-label="@L["UseRomaji"]" @onclick="OnRomaji">ABC</button>
+    <button type="button" class="kb-key fn delete" aria-label="@L["Delete"]" @onpointerdown="StartDeleting" @onpointerdown:preventDefault
+            @onpointerup="StopDeleting" @onpointercancel="StopDeleting">⌫</button>
+    <button type="button" class="kb-key fn enter" @onclick="OnEnter">@L["Submit"]</button>
+</div>
+
+@code {
+    private const int RepeatDelayMs = 450;
+    private const int RepeatEveryMs = 70;
+
+    private sealed class Press(string key, double x, double y)
+    {
+        public string Key { get; } = key;
+        public double X { get; } = x;
+        public double Y { get; } = y;
+        public FlickDirection Direction { get; set; }
+    }
+
+    // Cada dedo se sigue por separado: se puede bajar el siguiente antes de levantar el anterior.
+    private readonly Dictionary<long, Press> _presses = [];
+    private CancellationTokenSource? _deleting;
+
+    [Parameter]
+    public EventCallback<char> OnKana { get; set; }
+
+    [Parameter]
+    public EventCallback OnModifier { get; set; }
+
+    [Parameter]
+    public EventCallback OnBackspace { get; set; }
+
+    [Parameter]
+    public EventCallback OnEnter { get; set; }
+
+    /// <summary>Cambiar a la entrada en rōmaji.</summary>
+    [Parameter]
+    public EventCallback OnRomaji { get; set; }
+
+    public void Dispose() => _deleting?.Cancel();
+
+    private static bool IsModifier(string key) => key == FlickKeys.Modifier;
+
+    private void Down(PointerEventArgs e, string key) => _presses[e.PointerId] = new(key, e.ClientX, e.ClientY);
+
+    private void Move(PointerEventArgs e)
+    {
+        if (_presses.TryGetValue(e.PointerId, out var press))
+        {
+            press.Direction = FlickKeys.Classify(e.ClientX - press.X, e.ClientY - press.Y);
+        }
+    }
+
+    private async Task Up(PointerEventArgs e)
+    {
+        if (!_presses.Remove(e.PointerId, out var press))
+        {
+            return;
+        }
+
+        var direction = FlickKeys.Classify(e.ClientX - press.X, e.ClientY - press.Y);
+        if (IsModifier(press.Key))
+        {
+            // Como en iOS: deslizar sobre 小゛゜ no hace nada.
+            if (direction == FlickDirection.Tap)
+            {
+                await OnModifier.InvokeAsync();
+            }
+        }
+        else if (FlickKeys.KanaFor(press.Key, direction) is { } kana)
+        {
+            await OnKana.InvokeAsync(kana);
+        }
+    }
+
+    private void Cancel(PointerEventArgs e) => _presses.Remove(e.PointerId);
+
+    private async Task StartDeleting()
+    {
+        StopDeleting();
+        var deleting = _deleting = new CancellationTokenSource();
+        await OnBackspace.InvokeAsync();
+        await Task.Delay(RepeatDelayMs);
+        while (!deleting.IsCancellationRequested)
+        {
+            await OnBackspace.InvokeAsync();
+            await Task.Delay(RepeatEveryMs);
+        }
+    }
+
+    private void StopDeleting() => _deleting?.Cancel();
+}

@@ -1,0 +1,131 @@
+@inject IStringLocalizer<Texts> L
+@inject GameClient Game
+@inject IBrowser Browser
+@inject NavigationManager Navigation
+
+<section class="panel center">
+    <p class="label">@L["RoomCode"]</p>
+    <p class="code big">@Room.Code</p>
+    <button @onclick="CopyLink">@L[_copied ? "Copied" : "CopyLink"]</button>
+</section>
+
+<section class="panel">
+    <h2>@L["Players"] <small>@Room.Players.Count/@Core.Game.Room.MaxPlayers</small></h2>
+    <ul class="players">
+        @foreach (var player in Room.Players)
+        {
+            <li @key="player.Id">
+                <span class="name">
+                    @player.Name
+                    @if (player.Bot is { } bot)
+                    {
+                        <small>bot · @L[$"Bot_{bot}"]</small>
+                    }
+                    else if (player.Id == Room.HostId)
+                    {
+                        <small>@L["Host"]</small>
+                    }
+                    @if (player.Id == Game.PlayerId)
+                    {
+                        <small>@L["You"]</small>
+                    }
+                </span>
+                @if (player.Bot is not null)
+                {
+                    @if (IsHost)
+                    {
+                        <button class="small" aria-label="@L["RemoveBot", player.Name]"
+                                @onclick="() => Run(Game.RemoveBotAsync(player.Id))">✕</button>
+                    }
+                }
+                else if (!player.IsConnected)
+                {
+                    <span class="status off">@L["Disconnected"]</span>
+                }
+                else if (player.Id != Room.HostId)
+                {
+                    <span class="status @(player.IsReady ? "on" : "")">@L[player.IsReady ? "Ready" : "NotReady"]</span>
+                }
+            </li>
+        }
+    </ul>
+
+    @if (IsHost && Room.Players.Count < Core.Game.Room.MaxPlayers)
+    {
+        <div class="bots" role="group" aria-label="@L["AddBot"]">
+            <span>@L["AddBot"]:</span>
+            @foreach (var difficulty in Enum.GetValues<BotDifficulty>())
+            {
+                <button class="small" @onclick="() => Run(Game.AddBotAsync(difficulty))">@L[$"Bot_{difficulty}"]</button>
+            }
+        </div>
+    }
+</section>
+
+<section class="panel">
+    <h2>@L["Settings"]</h2>
+    <div class="settings">
+        @Choice("Rounds", Room.Settings.Rounds, [5, 10, 15, 20], v => Room.Settings with { Rounds = v })
+        @Choice("SecondsPerRound", Room.Settings.SecondsPerRound, [5, 8, 10, 15, 20], v => Room.Settings with { SecondsPerRound = v })
+        @Choice("MinLevel", Room.Settings.MinLevel, Levels, v => Room.Settings with { MinLevel = v, MaxLevel = Math.Max(v, Room.Settings.MaxLevel) })
+        @Choice("MaxLevel", Room.Settings.MaxLevel, Levels, v => Room.Settings with { MaxLevel = v, MinLevel = Math.Min(v, Room.Settings.MinLevel) })
+    </div>
+</section>
+
+<section class="center">
+    @if (IsHost)
+    {
+        <button class="primary big" disabled="@(StartHint is not null || _starting)" @onclick="Start">@L["Start"]</button>
+        @if (StartHint is { } hint)
+        {
+            <p>@L[hint]</p>
+        }
+    }
+    else if (Me is { } me)
+    {
+        <button class="primary big" @onclick="() => Run(Game.SetReadyAsync(!me.IsReady))">@L[me.IsReady ? "CancelReady" : "ImReady"]</button>
+        <p>@L["WaitingHost"]</p>
+    }
+</section>
+
+@code {
+    private static readonly int[] Levels = [.. Enumerable.Range(Word.MinLevel, Word.MaxLevel)];
+    private bool _copied;
+    private bool _starting;
+
+    [Parameter, EditorRequired]
+    public required RoomView Room { get; set; }
+
+    [Parameter]
+    public EventCallback<RoomError> OnError { get; set; }
+
+    private bool IsHost => Room.HostId == Game.PlayerId;
+    private PlayerView? Me => Room.Players.FirstOrDefault(p => p.Id == Game.PlayerId);
+
+    private string? StartHint =>
+        Room.Players.Count < Core.Game.Room.MinPlayers ? "NeedPlayers"
+        : Room.Players.Any(p => p.Id != Room.HostId && !(p.IsReady && p.IsConnected)) ? "WaitingReady"
+        : null;
+
+    private RenderFragment Choice(string label, int value, int[] options, Func<int, RoomSettings> change) => @<label>
+        <span>@L[label]</span>
+        <select disabled="@(!IsHost)" value="@value"
+                @onchange="e => Run(Game.UpdateSettingsAsync(change(int.Parse((string)e.Value!, CultureInfo.InvariantCulture))))">
+            @foreach (var option in options)
+            {
+                <option value="@option">@option</option>
+            }
+        </select>
+    </label>;
+
+    private async Task Start()
+    {
+        _starting = true;
+        await Run(Game.StartGameAsync());
+        _starting = false;
+    }
+
+    private async Task Run(Task<RoomError> command) => await OnError.InvokeAsync(await command);
+
+    private async Task CopyLink() => _copied = await Browser.CopyAsync(Navigation.ToAbsoluteUri($"sala/{Room.Code}").ToString());
+}

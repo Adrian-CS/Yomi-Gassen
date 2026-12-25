@@ -1,0 +1,20 @@
+@inject GameClient Game
+
+<div class="timebar" aria-hidden="true"><div style="@_style"></div></div>
+
+@code {
+    private string _style = "";
+
+    [Parameter, EditorRequired]
+    public long DeadlineMs { get; set; }
+
+    [Parameter, EditorRequired]
+    public int TotalSeconds { get; set; }
+
+    // Una sola animación CSS por ronda, adelantada lo que ya haya pasado: no hace falta redibujar.
+    protected override void OnInitialized()
+    {
+        var elapsed = Math.Clamp((TotalSeconds * 1000) - (DeadlineMs - Game.ServerNowMs), 0, TotalSeconds * 1000);
+        _style = $"animation-duration:{TotalSeconds}s;animation-delay:-{elapsed}ms";
+    }
+}

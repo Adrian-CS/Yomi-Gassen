@@ -1,0 +1,30 @@
+@inherits LayoutComponentBase
+@inject IStringLocalizer<Texts> L
+@inject IBrowser Browser
+@inject NavigationManager Navigation
+
+<header class="topbar">
+    <a class="brand" href=""><span lang="ja">読み合戦</span> <small>Yomi Gassen</small></a>
+    <select aria-label="@L["Language"]" value="@CultureInfo.CurrentUICulture.TwoLetterISOLanguageName" @onchange="ChangeLanguage">
+        @foreach (var language in Languages.All)
+        {
+            <option value="@language.Code" lang="@language.Code">@language.Name</option>
+        }
+    </select>
+</header>
+
+<main>@Body</main>
+
+<footer>
+    @L["Credits"] <a href="https://www.edrdg.org/edrdg/licence.html">Electronic Dictionary Research and Development Group</a> (CC BY-SA 4.0)
+</footer>
+
+@code {
+    private async Task ChangeLanguage(ChangeEventArgs e)
+    {
+        await Browser.SaveAsync(Languages.StorageKey, (string)e.Value!);
+
+        // Los textos de cada idioma se cargan al arrancar. Si hay partida, al volver se recupera el sitio.
+        Navigation.NavigateTo(Navigation.Uri, forceLoad: true);
+    }
+}

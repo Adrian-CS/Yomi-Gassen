@@ -1,0 +1,154 @@
+/* La mesa es el verde del dorso de las cartas de karuta; las cartas, papel con su borde. */
+:root {
+  --table: #17362c;
+  --table-2: #20483b;
+  --line: #3b6656;
+  --paper: #fbfaf5;
+  --ink: #1c1a17;
+  --edge: #3f8f6b;
+  --text: #eef4f0;
+  --muted: #a9c4b8;
+  --seal: #d8412f;
+  --gold: #f0c75e;
+  --radius: 10px;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--table);
+  color: var(--text);
+  font: 1rem/1.5 system-ui, -apple-system, 'Hiragino Sans', 'Yu Gothic UI', 'Noto Sans JP', sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+#app { min-height: 100dvh; display: flex; flex-direction: column; }
+main { flex: 1; width: 100%; max-width: 640px; margin: 0 auto; padding: 0 16px 24px; }
+h1 { font-size: 1.5rem; line-height: 1.25; margin: 0 0 .5rem; text-wrap: balance; }
+h2 { font-size: 1.05rem; margin: 0 0 .75rem; }
+small, .label, .meta { color: var(--muted); font-size: .875rem; font-weight: 400; }
+a { color: var(--gold); }
+.center { text-align: center; }
+
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; }
+.brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+footer { padding: 16px; text-align: center; color: var(--muted); font-size: .75rem; }
+
+.panel { background: var(--table-2); border-radius: var(--radius); padding: 16px; margin: 16px 0; }
+
+/* Controles */
+button, .button, input, select {
+  font: inherit; color: inherit; min-height: 44px; border-radius: 8px; border: 1px solid var(--line); background: transparent;
+}
+button, .button { padding: 8px 16px; cursor: pointer; font-weight: 600; text-decoration: none; display: inline-block; }
+button:hover:not(:disabled) { border-color: var(--muted); }
+button:disabled { opacity: .5; cursor: default; }
+button.primary { background: var(--seal); border-color: var(--seal); color: #fff; }
+button.big { padding: 12px 32px; font-size: 1.1rem; }
+button.small { min-height: 36px; padding: 4px 12px; font-size: .875rem; }
+button.link { border: none; color: var(--muted); font-weight: 400; font-size: .875rem; text-decoration: underline; }
+input { width: 100%; padding: 8px 12px; background: var(--table); }
+select { padding: 4px 8px; background: var(--table); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+form { display: grid; gap: 8px; }
+form.join { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+.code { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .12em; text-transform: uppercase; }
+.code::placeholder { font-family: system-ui, sans-serif; letter-spacing: 0; text-transform: none; }
+.code.big { font-size: 2.5rem; font-weight: 700; margin: 0 0 8px; line-height: 1.2; }
+.error { color: #ffb4a8; }
+.banner { display: flex; justify-content: center; align-items: center; gap: 12px; padding: 8px; background: var(--gold); color: var(--ink); border-radius: 8px; }
+.banner button { border-color: var(--ink); }
+
+/* La carta */
+.karuta {
+  background: var(--paper); color: var(--ink); border: 10px solid var(--edge); border-radius: 12px;
+  box-shadow: 0 10px 24px rgb(0 0 0 / 35%);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  min-height: 168px; padding: 12px; margin: 0 auto;
+}
+.karuta .word {
+  font-family: 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', 'Noto Serif CJK JP', serif;
+  font-size: min(5.5rem, calc(72vw / var(--chars, 2))); line-height: 1.15; white-space: nowrap;
+}
+.karuta .reading { font-size: 1.35rem; font-weight: 700; color: var(--seal); text-align: center; }
+.hero { text-align: center; padding: 8px 0; }
+.hero .karuta { width: 210px; margin-bottom: 20px; }
+
+/* Sala de espera */
+.players, .scoreboard, .standings { list-style: none; margin: 0; padding: 0; }
+.players li { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 44px; border-bottom: 1px solid var(--line); }
+.players .name { overflow-wrap: anywhere; }
+.players small { margin-left: 6px; }
+.status { font-size: .875rem; color: var(--muted); }
+.status.on { color: var(--gold); font-weight: 600; }
+.off { opacity: .55; }
+.bots { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.settings { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px 24px; }
+.settings label { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.countdown { padding: 15vh 0; }
+.seconds { font-size: 6rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+
+/* Ronda */
+.round { display: grid; gap: 12px; }
+.round .meta { margin: 0; text-align: center; }
+.meta strong { color: var(--gold); margin-left: 6px; }
+.round .karuta { width: 100%; }
+.timebar { height: 8px; border-radius: 4px; background: var(--table-2); overflow: hidden; }
+.timebar div { height: 100%; background: var(--gold); transform-origin: left; animation: drain linear forwards; }
+@keyframes drain { to { transform: scaleX(0); background: var(--seal); } }
+.answer { justify-items: stretch; text-align: center; }
+.answer .row { display: flex; gap: 8px; }
+.kana { display: block; min-height: 2.6rem; font-size: 1.75rem; font-weight: 700; line-height: 2.6rem; overflow-wrap: anywhere; }
+.kana.wrong { animation: shake .3s; }
+@keyframes shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+.hint { margin: 0; min-height: 1.5rem; color: #ffb4a8; }
+.solved { margin: 0; padding: 16px; text-align: center; font-weight: 700; color: var(--gold); font-size: 1.15rem; }
+.result { text-align: center; }
+.result p { margin: 4px 0; }
+
+.scoreboard { display: grid; gap: 4px; }
+.scoreboard li, .standings li { display: grid; grid-template-columns: 1fr auto 4rem; gap: 12px; padding: 6px 12px; border-radius: 6px; background: var(--table-2); }
+.standings li { grid-template-columns: 2rem 1fr auto; background: none; border-bottom: 1px solid var(--line); border-radius: 0; padding: 10px 12px; }
+.scoreboard .me, .standings .me { box-shadow: inset 3px 0 var(--gold); }
+.standings { margin-bottom: 20px; }
+.score { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+.gain { color: var(--gold); font-variant-numeric: tabular-nums; }
+.rank { font-weight: 700; color: var(--gold); }
+.name { overflow-wrap: anywhere; }
+
+/* Teclado flick */
+.kb {
+  display: grid; grid-template-columns: repeat(5, 1fr); grid-auto-rows: clamp(44px, 7dvh, 60px); gap: 6px;
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+/* 5 columnas, como en iOS: así el abanico de las teclas laterales no se sale de la pantalla. */
+.kb-key { position: relative; min-height: 0; padding: 0; border: none; background: var(--paper); color: var(--ink); font-size: 1.4rem; touch-action: none; }
+.kb-key .small { font-size: 1rem; }
+.kb-key.fn { background: var(--line); color: var(--text); font-size: 1rem; }
+.kb-key.romaji { grid-area: 4 / 1; }
+.kb-key.delete { grid-area: 1 / 5; }
+.kb-key.enter { grid-area: 2 / 5 / span 3; background: var(--seal); color: #fff; }
+.kb-key.active { z-index: 5; }
+.fan { position: absolute; inset: 0; pointer-events: none; }
+.fan span { position: absolute; inset: 0; display: grid; place-items: center; background: var(--paper); border: 1px solid var(--edge); border-radius: 8px; }
+.fan .left { transform: translateX(-100%); }
+.fan .right { transform: translateX(100%); }
+.fan .up { transform: translateY(-100%); }
+.fan .down { transform: translateY(100%); }
+.fan .on { background: var(--seal); color: #fff; z-index: 1; }
+
+@media (max-height: 760px) and (max-width: 640px) {
+  .karuta { min-height: 110px; border-width: 7px; }
+  .karuta .word { font-size: min(3.75rem, calc(72vw / var(--chars, 2))); }
+}
+
+/* Carga y errores */
+.loading { margin: 25vh auto 0; width: 150px; }
+.loadbar { height: 6px; margin-top: 20px; border-radius: 3px; background: var(--table-2); overflow: hidden; }
+.loadbar div { height: 100%; width: var(--blazor-load-percentage, 0%); background: var(--gold); }
+#blazor-error-ui { display: none; position: fixed; inset: auto 0 0; padding: 12px 16px; background: var(--seal); color: #fff; }
+#blazor-error-ui .dismiss { float: right; cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) { .kana.wrong { animation: none; } }

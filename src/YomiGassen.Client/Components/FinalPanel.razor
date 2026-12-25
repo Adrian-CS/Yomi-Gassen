@@ -1,0 +1,44 @@
+@inject IStringLocalizer<Texts> L
+@inject GameClient Game
+
+<section class="panel">
+    <h1 class="center">@Title</h1>
+    <p class="label center">@L["FinalResults"]</p>
+    <ol class="standings">
+        @foreach (var standing in Result.Standings)
+        {
+            <li @key="standing.PlayerId" class="@(standing.PlayerId == Game.PlayerId ? "me" : "")">
+                <span class="rank">@standing.Rank</span>
+                <span class="name">@standing.DisplayName</span>
+                <span class="score">@L["Points", standing.Score]</span>
+            </li>
+        }
+    </ol>
+    <div class="center">
+        @if (Room.HostId == Game.PlayerId)
+        {
+            <button class="primary big" @onclick="Rematch">@L["Rematch"]</button>
+        }
+        else
+        {
+            <p>@L["WaitingRematch"]</p>
+        }
+    </div>
+</section>
+
+@code {
+    [Parameter, EditorRequired]
+    public required RoomView Room { get; set; }
+
+    [Parameter, EditorRequired]
+    public required GameResult Result { get; set; }
+
+    [Parameter]
+    public EventCallback<RoomError> OnError { get; set; }
+
+    private string Title => Result.Standings.Count(s => s.Rank == 1) == 1
+        ? L["Winner", Result.Standings[0].DisplayName]
+        : L["Tie"];
+
+    private async Task Rematch() => await OnError.InvokeAsync(await Game.RematchAsync());
+}

@@ -1,0 +1,160 @@
+@page "/sala/{Code}"
+@implements IAsyncDisposable
+@inject IStringLocalizer<Texts> L
+@inject GameClient Game
+@inject IBrowser Browser
+
+<PageTitle>@Code · Yomi Gassen</PageTitle>
+
+@if (Game.State.Room is { } room && room.Code == NormalizedCode)
+{
+    @if (Game.Status != ConnectionStatus.Connected)
+    {
+        <div class="banner" role="alert">
+            @if (Game.Status == ConnectionStatus.Disconnected)
+            {
+                <span>@L["ConnectionLost"]</span>
+                <button @onclick="Join">@L["Retry"]</button>
+            }
+            else
+            {
+                <span>@L["Reconnecting"]</span>
+            }
+        </div>
+    }
+
+    @switch (room.State)
+    {
+        case RoomState.Waiting:
+            <Lobby Room="room" OnError="ShowError" />
+            break;
+        case RoomState.Countdown:
+            <section class="center countdown">
+                <p>@L["GetReady"]</p>
+                <SecondsLeft @key="Game.State.PhaseEndsAtMs" UntilMs="Game.State.PhaseEndsAtMs" />
+            </section>
+            break;
+        case RoomState.Round or RoomState.RoundEnd when Game.State.Round is { } round:
+            <RoundPanel Room="room" Round="round" Flick="_flick" FlickChanged="SetFlick" />
+            break;
+        case RoomState.Finished when Game.State.Game is { } result:
+            <FinalPanel Room="room" Result="result" OnError="ShowError" />
+            break;
+    }
+
+    @if (_error is not null)
+    {
+        <p class="error center" role="alert">@_error</p>
+    }
+
+    <p class="center"><a href="">@L["LeaveRoom"]</a></p>
+}
+else if (_joining)
+{
+    <p class="center">@L["Connecting"]</p>
+}
+else
+{
+    <section class="panel">
+        @if (Game.Exit != RoomExit.None)
+        {
+            <p class="error" role="alert">@L[Game.Exit == RoomExit.Closed ? "RoomClosed" : "Replaced"]</p>
+        }
+        else
+        {
+            <h1>@L["RoomCode"]: <span class="code">@NormalizedCode</span></h1>
+            <form @onsubmit="Join">
+                <label for="name">@L["YourName"]</label>
+                <input id="name" @bind="_name" @bind:event="oninput" maxlength="@Core.Game.Room.MaxNameLength" autocomplete="nickname" />
+                <button class="primary">@L["JoinRoom"]</button>
+            </form>
+            @if (_error is not null)
+            {
+                <p class="error" role="alert">@_error</p>
+            }
+        }
+
+        <p class="center"><a href="">@L["BackHome"]</a></p>
+    </section>
+}
+
+@code {
+    private const string KeyboardKey = "yomi.keyboard";
+
+    private string _name = "";
+    private string? _error;
+    private bool _joining = true;
+    private bool _flick;
+
+    [Parameter]
+    public required string Code { get; set; }
+
+    private string NormalizedCode => Code.Trim().ToUpperInvariant();
+
+    protected override async Task OnInitializedAsync()
+    {
+        Game.Changed += OnChanged;
+        _flick = await Browser.LoadAsync(KeyboardKey) is { } saved ? saved == "flick" : await Browser.IsTouchAsync();
+
+        // Al recargar la página o abrir un enlace se entra directamente si ya se sabe el nombre.
+        if (Game.State.Room?.Code != NormalizedCode)
+        {
+            await Game.LoadNameAsync();
+            _name = Game.Name;
+            if (Core.Game.Room.IsValidName(_name))
+            {
+                await Join();
+            }
+        }
+
+        _joining = false;
+    }
+
+    public async ValueTask DisposeAsync()
+    {
+        Game.Changed -= OnChanged;
+        try
+        {
+            await Game.LeaveRoomAsync();
+        }
+        catch (Exception)
+        {
+            // Sin conexión no hay a quién avisar: el servidor libera el sitio por su cuenta.
+        }
+    }
+
+    private async Task Join()
+    {
+        var name = _name.Length > 0 ? _name : Game.Name;
+        if (!Core.Game.Room.IsValidName(name))
+        {
+            ShowError(RoomError.InvalidName);
+            return;
+        }
+
+        _joining = true;
+        _error = null;
+        try
+        {
+            ShowError(await Game.JoinRoomAsync(NormalizedCode, name));
+        }
+        catch (Exception)
+        {
+            _error = L["ConnectionLost"];
+        }
+        finally
+        {
+            _joining = false;
+        }
+    }
+
+    private void ShowError(RoomError error) => _error = error == RoomError.None ? null : L[$"Error_{error}"].Value;
+
+    private async Task SetFlick(bool flick)
+    {
+        _flick = flick;
+        await Browser.SaveAsync(KeyboardKey, flick ? "flick" : "romaji");
+    }
+
+    private void OnChanged() => InvokeAsync(StateHasChanged);
+}

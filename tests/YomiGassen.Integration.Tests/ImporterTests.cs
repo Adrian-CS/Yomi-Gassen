@@ -33,6 +33,16 @@ public class WordSelectorTests
     public void Joins_the_glosses_of_the_first_sense() => Assert.Equal("amateur; layman", Words["素人"].MeaningEn);
 
     [Fact]
+    public void Sample_round_trips()
+    {
+        var path = Path.GetTempFileName();
+        WordSample.Save(path, Words.Values);
+        var loaded = WordSample.Load(path).Select(w => (w.Id, w.Surface, string.Join(",", w.Readings), w.MeaningEn, w.Level, w.Frequency));
+        File.Delete(path);
+        Assert.Equal(Words.Values.Select(w => (w.Id, w.Surface, string.Join(",", w.Readings), w.MeaningEn, w.Level, w.Frequency)).Order(), loaded.Order());
+    }
+
+    [Fact]
     public void Embedded_exclusion_list_loads() => Assert.Contains("自殺", ExclusionList.Load());
 }
 
@@ -45,7 +55,9 @@ public class WordImportTests(PostgresFixture postgres)
         var connection = postgres.ConnectionString("importer");
         var words = Fixtures.SelectWords();
 
+        Assert.False(await WordImportStore.HasWordsAsync(connection, "general"));
         Assert.Equal(new ImportResult(4, 0, 0, 0), await WordImportStore.SyncAsync(connection, "general", words));
+        Assert.True(await WordImportStore.HasWordsAsync(connection, "general"));
         Assert.Equal(new ImportResult(0, 0, 0, 4), await WordImportStore.SyncAsync(connection, "general", words));
 
         await using var db = YomiDbContext.Create(connection);
