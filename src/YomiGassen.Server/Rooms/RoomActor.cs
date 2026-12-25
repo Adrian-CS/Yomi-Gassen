@@ -54,6 +54,10 @@ public sealed class RoomActor
         _time = time;
         _logger = logger;
         _lastView = BuildView();
+        if (room.State != RoomState.Waiting)
+        {
+            PrepareMatch(); // las clasificatorias nacen empezadas
+        }
     }
 
     public string Code { get; }
@@ -104,13 +108,7 @@ public sealed class RoomActor
         var error = _room.Settings == settings ? _room.Start(playerId, words) : RoomError.InvalidWords;
         if (error == RoomError.None)
         {
-            _matchId = Guid.NewGuid();
-            _participants = [.. _room.Players.Select(p => new Participant(p.Id, p.DisplayName, p.IsBot))];
-            _publishedEvents = 0;
-            _round = null;
-            _solves.Clear();
-            _result = null;
-            _game = null;
+            PrepareMatch();
         }
 
         return error;
@@ -155,6 +153,28 @@ public sealed class RoomActor
 
         Send(Everyone.RoomClosed());
     }
+
+    private void PrepareMatch()
+    {
+        _matchId = Guid.NewGuid();
+        _participants = [.. _room.Players.Select(p => new Participant(p.Id, p.DisplayName, p.IsBot))];
+        _publishedEvents = 0;
+        _round = null;
+        _solves.Clear();
+        _result = null;
+        _game = null;
+    }
+
+    private void OnRated(Guid matchId, IReadOnlyList<RatingChange> ratings) => _ = AskAsync(() =>
+    {
+        if (_game?.MatchId == matchId)
+        {
+            _game = _game with { Ratings = ratings };
+            Send(Everyone.GameEnded(_game));
+        }
+
+        return RoomError.None;
+    });
 
     private Task<RoomError> AskAsync(Func<RoomError> action) => AskAsync(action, RoomError.RoomNotFound);
 
@@ -249,7 +269,10 @@ public sealed class RoomActor
                 break;
             case GameEnded e:
                 _game = new(_matchId, e.Standings);
-                _saver.Enqueue(new(_matchId, _room.Settings, _seed, _room.MatchStartedAt, _participants, [.. _room.Events]));
+                var matchId = _matchId;
+                _saver.Enqueue(
+                    new(matchId, _room.IsRanked, _room.Settings, _seed, _room.MatchStartedAt, _participants, [.. _room.Events]),
+                    onRated: ratings => OnRated(matchId, ratings));
                 Send(Everyone.GameEnded(_game));
                 break;
         }
@@ -257,7 +280,8 @@ public sealed class RoomActor
 
     private RoomView BuildView() => new(
         Code, _room.State, _room.Settings, _room.HostId,
-        [.. _room.Players.Select(p => new PlayerView(p.Id, p.DisplayName, p.Bot, p.IsReady, p.IsActive, p.Score))]);
+        [.. _room.Players.Select(p => new PlayerView(p.Id, p.DisplayName, p.Bot, p.IsReady, p.IsActive, p.Score, p.Lives))],
+        _room.IsRanked);
 
     private RoomSnapshot BuildSnapshot()
     {

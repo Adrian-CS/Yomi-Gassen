@@ -15,6 +15,7 @@ builder.Services.AddLocalization();
 builder.Services.AddSingleton(new HttpClient { BaseAddress = api });
 builder.Services.AddSingleton<IBrowser, Browser>();
 builder.Services.AddSingleton<GameClient>();
+builder.Services.AddSingleton<RankingClient>();
 
 var host = builder.Build();
 var culture = Languages.Resolve(

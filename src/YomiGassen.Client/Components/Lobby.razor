@@ -65,11 +65,29 @@
 <section class="panel">
     <h2>@L["Settings"]</h2>
     <div class="settings">
-        @Choice("Rounds", Room.Settings.Rounds, [5, 10, 15, 20], v => Room.Settings with { Rounds = v })
+        <label>
+            <span>@L["Mode"]</span>
+            <select disabled="@(!IsHost)" value="@Room.Settings.Mode"
+                    @onchange="e => Run(Game.UpdateSettingsAsync(Room.Settings with { Mode = Enum.Parse<GameMode>((string)e.Value!) }))">
+                <option value="@GameMode.Race">@L["Mode_race"]</option>
+                <option value="@GameMode.Survival">@L["Mode_survival"]</option>
+            </select>
+        </label>
+        @if (Room.Settings.Mode == GameMode.Race)
+        {
+            @Choice("Rounds", Room.Settings.Rounds, [5, 10, 15, 20], v => Room.Settings with { Rounds = v })
+        }
         @Choice("SecondsPerRound", Room.Settings.SecondsPerRound, [5, 8, 10, 15, 20], v => Room.Settings with { SecondsPerRound = v })
-        @Choice("MinLevel", Room.Settings.MinLevel, Levels, v => Room.Settings with { MinLevel = v, MaxLevel = Math.Max(v, Room.Settings.MaxLevel) })
-        @Choice("MaxLevel", Room.Settings.MaxLevel, Levels, v => Room.Settings with { MaxLevel = v, MinLevel = Math.Min(v, Room.Settings.MinLevel) })
+        @if (Room.Settings.Mode == GameMode.Race)
+        {
+            @Choice("MinLevel", Room.Settings.MinLevel, Levels, v => Room.Settings with { MinLevel = v, MaxLevel = Math.Max(v, Room.Settings.MaxLevel) })
+            @Choice("MaxLevel", Room.Settings.MaxLevel, Levels, v => Room.Settings with { MaxLevel = v, MinLevel = Math.Min(v, Room.Settings.MinLevel) })
+        }
     </div>
+    @if (Room.Settings.Mode == GameMode.Survival)
+    {
+        <p class="label">@L["SurvivalHint"]</p>
+    }
 </section>
 
 <section class="center">

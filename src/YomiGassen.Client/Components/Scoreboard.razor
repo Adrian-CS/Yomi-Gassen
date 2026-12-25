@@ -1,11 +1,18 @@
+@inject IStringLocalizer<Texts> L
 @inject GameClient Game
 
 <ol class="scoreboard">
-    @foreach (var player in Players.OrderByDescending(p => p.Score))
+    @foreach (var player in Players.OrderBy(p => p.Lives == 0).ThenByDescending(p => p.Score))
     {
         var solve = Solves.FirstOrDefault(s => s.PlayerId == player.Id);
-        <li @key="player.Id" class="@(player.Id == Game.PlayerId ? "me" : "") @(player.IsConnected ? "" : "off")">
-            <span class="name">@player.Name</span>
+        <li @key="player.Id" class="@(player.Id == Game.PlayerId ? "me" : "") @(player.IsConnected && player.Lives != 0 ? "" : "off")">
+            <span class="name">
+                @player.Name
+                @if (player.Lives is { } lives)
+                {
+                    <span class="lives" role="img" aria-label="@L["LivesLeft", lives]">@(new string('♥', lives))<i>@(new string('♥', SurvivalRules.Lives - lives))</i></span>
+                }
+            </span>
             <span class="gain">@(solve is null ? "" : $"+{solve.Points}")</span>
             <span class="score">@player.Score</span>
         </li>

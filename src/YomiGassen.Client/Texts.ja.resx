@@ -75,4 +75,43 @@
   <data name="Error_InvalidWords" xml:space="preserve"><value>この設定では単語が足りません。レベルの範囲を広げてください。</value></data>
   <data name="Error_RoomNotFound" xml:space="preserve"><value>そのコードの部屋はありません。</value></data>
   <data name="Error_ServerFull" xml:space="preserve"><value>サーバーが満員です。しばらくしてからお試しください。</value></data>
+  <data name="QuickMatch" xml:space="preserve"><value>クイックマッチ</value></data>
+  <data name="QuickMatchHint" xml:space="preserve"><value>同じくらいの実力の相手とランク戦</value></data>
+  <data name="Searching" xml:space="preserve"><value>対戦相手を探しています…</value></data>
+  <data name="Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="Friendly" xml:space="preserve"><value>友だちやボットと遊ぶ</value></data>
+  <data name="QueueReplaced" xml:space="preserve"><value>別のタブで対戦相手を探しています。</value></data>
+  <data name="Mode" xml:space="preserve"><value>モード</value></data>
+  <data name="Mode_race" xml:space="preserve"><value>レース</value></data>
+  <data name="Mode_survival" xml:space="preserve"><value>サバイバル</value></data>
+  <data name="Mode_ranked" xml:space="preserve"><value>ランク戦</value></data>
+  <data name="SurvivalHint" xml:space="preserve"><value>ライフは3つ。読めないと1つ減ります。だんだん難しく、制限時間も短くなります。</value></data>
+  <data name="RoundNumber" xml:space="preserve"><value>第{0}問</value></data>
+  <data name="LivesLeft" xml:space="preserve"><value>ライフ{0}</value></data>
+  <data name="Eliminated" xml:space="preserve"><value>ライフがなくなりました。最後まで観戦できます。</value></data>
+  <data name="RatingPending" xml:space="preserve"><value>ランキングを更新中…</value></data>
+  <data name="PlayAgain" xml:space="preserve"><value>もう一度対戦</value></data>
+  <data name="Leaderboard" xml:space="preserve"><value>ランキング</value></data>
+  <data name="Profile" xml:space="preserve"><value>プロフィール</value></data>
+  <data name="Tab_season" xml:space="preserve"><value>シーズン</value></data>
+  <data name="Tab_week" xml:space="preserve"><value>今週</value></data>
+  <data name="Tab_friends" xml:space="preserve"><value>フレンド</value></data>
+  <data name="Hint_season" xml:space="preserve"><value>実力の推定値から不確かさを引いた値。勝つほど、対戦を重ねるほど上がります。</value></data>
+  <data name="Hint_week" xml:space="preserve"><value>月曜日からランク戦で得たポイント。</value></data>
+  <data name="Hint_friends" xml:space="preserve"><value>一緒に対戦したことのある人。</value></data>
+  <data name="NobodyYet" xml:space="preserve"><value>まだ誰もいません。クイックマッチで対戦するとここに載ります。</value></data>
+  <data name="Player" xml:space="preserve"><value>プレイヤー</value></data>
+  <data name="RankPoints" xml:space="preserve"><value>ポイント</value></data>
+  <data name="Games" xml:space="preserve"><value>対戦数</value></data>
+  <data name="LoadMore" xml:space="preserve"><value>もっと見る</value></data>
+  <data name="Loading" xml:space="preserve"><value>読み込み中…</value></data>
+  <data name="NoProfile" xml:space="preserve"><value>対戦記録がありません。最初の対戦が終わると表示されます。</value></data>
+  <data name="Position" xml:space="preserve"><value>順位</value></data>
+  <data name="Wins" xml:space="preserve"><value>勝利</value></data>
+  <data name="BestStreak" xml:space="preserve"><value>最多連勝</value></data>
+  <data name="CurrentStreak" xml:space="preserve"><value>現在の連勝</value></data>
+  <data name="Evolution" xml:space="preserve"><value>ポイントの推移</value></data>
+  <data name="MissedWords" xml:space="preserve"><value>苦手な単語</value></data>
+  <data name="MissedOf" xml:space="preserve"><value>{1}回中{0}回不正解</value></data>
+  <data name="RecentMatches" xml:space="preserve"><value>最近の対戦</value></data>
 </root>

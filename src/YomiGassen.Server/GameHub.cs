@@ -4,6 +4,7 @@ using Microsoft.Extensions.Options;
 using YomiGassen.Contracts;
 using YomiGassen.Core.Bots;
 using YomiGassen.Core.Game;
+using YomiGassen.Core.Ranking;
 using YomiGassen.Infrastructure;
 using YomiGassen.Server.Identity;
 using YomiGassen.Server.Rooms;
@@ -13,7 +14,7 @@ namespace YomiGassen.Server;
 /// <summary>Traduce las llamadas de los clientes a mensajes para el actor de su sala.</summary>
 [Authorize]
 public sealed class GameHub(
-    RoomRegistry rooms, ConnectionLimiter connections, YomiDbContext db, TimeProvider time, IOptions<GameOptions> options)
+    RoomRegistry rooms, MatchQueue queue, ConnectionLimiter connections, YomiDbContext db, TimeProvider time, IOptions<GameOptions> options)
     : Hub<IGameClient>, IGameHub
 {
     /// <summary>Datos que duran lo que la conexión. SignalR atiende sus llamadas de una en una.</summary>
@@ -49,6 +50,7 @@ public sealed class GameHub(
         if (State is { } state)
         {
             connections.Release(state.Ip);
+            queue.Leave(PlayerId, Context.ConnectionId);
             if (state.Room is { } room)
             {
                 await room.ConnectionLostAsync(PlayerId, Context.ConnectionId);
@@ -81,6 +83,30 @@ public sealed class GameHub(
 
     public async Task<RoomError> JoinRoom(string code, string displayName) =>
         rooms.Find(code) is { } room ? await EnterAsync(room, displayName) : RoomError.RoomNotFound;
+
+    public async Task<RoomError> QuickMatch(string displayName)
+    {
+        if (!Room.IsValidName(displayName))
+        {
+            return RoomError.InvalidName;
+        }
+
+        if (State is null)
+        {
+            return RoomError.ServerFull;
+        }
+
+        await LeaveRoom();
+        var rating = await MatchStore.CurrentRatingAsync(db, PlayerId, Season.At(time.GetUtcNow()), Context.ConnectionAborted);
+        queue.Enter(PlayerId, displayName, rating.Value, Context.ConnectionId);
+        return RoomError.None;
+    }
+
+    public Task CancelQuickMatch()
+    {
+        queue.Leave(PlayerId, Context.ConnectionId);
+        return Task.CompletedTask;
+    }
 
     public async Task LeaveRoom()
     {
@@ -136,6 +162,7 @@ public sealed class GameHub(
             return RoomError.ServerFull;
         }
 
+        queue.Leave(PlayerId, Context.ConnectionId);
         if (state.Room is not null && state.Room != room)
         {
             await LeaveRoom();

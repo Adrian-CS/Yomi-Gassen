@@ -9,29 +9,21 @@ using YomiGassen.Infrastructure;
 
 namespace YomiGassen.Integration.Tests;
 
-[Collection(PostgresCollection.Name)]
-public class GameHubTests(PostgresFixture postgres) : IAsyncLifetime
+public class GameHubTests(PostgresFixture postgres) : IClassFixture<PostgresFixture>, IAsyncLifetime
 {
     private static readonly RoomSettings Short = new() { Rounds = 5 };
-    private readonly GameServer _server = new(postgres);
+    private readonly GameServer _server = new(postgres, "hub");
 
     public Task InitializeAsync() => _server.InitializeAsync();
 
     public Task DisposeAsync() => ((IAsyncLifetime)_server).DisposeAsync();
-
-    private static async Task<string> CreateRoomAsync(TestPlayer host, RoomSettings? settings = null)
-    {
-        var created = await host.CallAsync<CreateRoomResult>(nameof(IGameHub.CreateRoom), host.Name, settings ?? Short);
-        Assert.Equal(RoomError.None, created.Error);
-        return created.Code!;
-    }
 
     [Fact]
     public async Task Four_players_finish_a_match_and_it_is_saved()
     {
         var players = await Task.WhenAll(new[] { "Ana", "Ben", "Chie", "Dai" }.Select(n => _server.ConnectAsync(n)));
         var host = players[0];
-        var code = await CreateRoomAsync(host);
+        var code = await host.CreateRoomAsync(Short);
         foreach (var guest in players[1..])
         {
             Assert.Equal(RoomError.None, await guest.JoinAsync(code.ToLowerInvariant()));
@@ -62,7 +54,7 @@ public class GameHubTests(PostgresFixture postgres) : IAsyncLifetime
         });
 
         await using var db = YomiDbContext.Create(_server.ConnectionString);
-        var match = await WaitForMatchAsync(db, result.MatchId);
+        var match = await _server.WaitForMatchAsync(result.MatchId);
         Assert.Equal("race", match.Mode);
         Assert.InRange((match.EndedAt - match.StartedAt).TotalSeconds, 5 * 10, 5 * 16 + 5);
         Assert.Equal(
@@ -86,7 +78,7 @@ public class GameHubTests(PostgresFixture postgres) : IAsyncLifetime
     public async Task Bots_play_a_match_and_a_rematch()
     {
         await using var host = await _server.ConnectAsync("Ana");
-        await CreateRoomAsync(host);
+        await host.CreateRoomAsync(Short);
         Assert.Equal(RoomError.None, await host.CallAsync<RoomError>(nameof(IGameHub.AddBot), BotDifficulty.Expert));
         Assert.Equal(RoomError.None, await host.CallAsync<RoomError>(nameof(IGameHub.AddBot), BotDifficulty.Expert));
         host.OnRound = r => host.AnswerAsync(r, _server.Readings[r.Surface]);
@@ -101,7 +93,7 @@ public class GameHubTests(PostgresFixture postgres) : IAsyncLifetime
         var second = await host.WaitForAsync<GameResult>(r => r.MatchId != first.MatchId);
 
         await using var db = YomiDbContext.Create(_server.ConnectionString);
-        var saved = await WaitForMatchAsync(db, second.MatchId);
+        var saved = await _server.WaitForMatchAsync(second.MatchId);
         Assert.Equal(1, saved.Events.Min(e => e.Seq));
         Assert.Equal(5, saved.Events.Count(e => e.Type == "round_started"));
         Assert.Equal(2, await db.Players.CountAsync(p => p.IsBot));
@@ -112,7 +104,7 @@ public class GameHubTests(PostgresFixture postgres) : IAsyncLifetime
     {
         await using var host = await _server.ConnectAsync("Ana");
         var guest = await _server.ConnectAsync("Ben");
-        var code = await CreateRoomAsync(host, new RoomSettings { Rounds = 5, SecondsPerRound = 20 });
+        var code = await host.CreateRoomAsync(new RoomSettings { Rounds = 5, SecondsPerRound = 20 });
         await guest.JoinAsync(code);
         await guest.CallAsync<RoomError>(nameof(IGameHub.SetReady), true);
         await host.CallAsync<RoomError>(nameof(IGameHub.StartGame));
@@ -136,7 +128,7 @@ public class GameHubTests(PostgresFixture postgres) : IAsyncLifetime
     public async Task A_second_connection_replaces_the_first()
     {
         await using var first = await _server.ConnectAsync("Ana");
-        var code = await CreateRoomAsync(first);
+        var code = await first.CreateRoomAsync(Short);
         await using var second = await _server.ConnectAsync("Ana", first.Guest);
         Assert.Equal(RoomError.None, await second.JoinAsync(code));
         await first.WaitForAsync<string>(m => m == nameof(IGameClient.Replaced));
@@ -152,7 +144,7 @@ public class GameHubTests(PostgresFixture postgres) : IAsyncLifetime
     public async Task Limits_answers_per_second()
     {
         await using var host = await _server.ConnectAsync("Ana");
-        await CreateRoomAsync(host, new RoomSettings { Rounds = 5, SecondsPerRound = 20 });
+        await host.CreateRoomAsync(new RoomSettings { Rounds = 5, SecondsPerRound = 20 });
         await host.CallAsync<RoomError>(nameof(IGameHub.AddBot), BotDifficulty.Beginner);
         await host.CallAsync<RoomError>(nameof(IGameHub.StartGame));
         var round = await host.WaitForAsync<RoundView>();
@@ -173,7 +165,7 @@ public class GameHubTests(PostgresFixture postgres) : IAsyncLifetime
         Assert.Equal(RoomError.RoomNotFound, await host.JoinAsync("NOPE22"));
         Assert.Equal(RoomError.RoomNotFound, await host.CallAsync<RoomError>(nameof(IGameHub.StartGame)));
 
-        await CreateRoomAsync(host, new RoomSettings { Rounds = 20, MinLevel = 1, MaxLevel = 1 });
+        await host.CreateRoomAsync(new RoomSettings { Rounds = 20, MinLevel = 1, MaxLevel = 1 });
         Assert.Equal(RoomError.InvalidSettings, await host.CallAsync<RoomError>(nameof(IGameHub.AddBot), 99));
         Assert.Equal(RoomError.InvalidSettings, await host.CallAsync<RoomError>(nameof(IGameHub.UpdateSettings), new object?[] { null }));
         Assert.Equal(RoomError.None, await host.CallAsync<RoomError>(nameof(IGameHub.AddBot), BotDifficulty.Medium));
@@ -190,21 +182,5 @@ public class GameHubTests(PostgresFixture postgres) : IAsyncLifetime
         await using var intruder = new TestPlayer("Eva", guest, new Uri(_server.BaseAddress, HubRoutes.Game));
         var error = await Assert.ThrowsAsync<HttpRequestException>(intruder.StartAsync);
         Assert.Equal(HttpStatusCode.Unauthorized, error.StatusCode);
-    }
-
-    private static async Task<MatchRow> WaitForMatchAsync(YomiDbContext db, Guid id)
-    {
-        for (var attempt = 0; attempt < 100; attempt++)
-        {
-            if (await db.Matches.AsNoTracking().Include(m => m.Players).Include(m => m.Events)
-                .SingleOrDefaultAsync(m => m.Id == id) is { } match)
-            {
-                return match;
-            }
-
-            await Task.Delay(100);
-        }
-
-        throw new TimeoutException("La partida no se ha guardado.");
     }
 }

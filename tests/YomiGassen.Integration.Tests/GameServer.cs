@@ -4,6 +4,7 @@ using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.SignalR.Client;
 using Microsoft.AspNetCore.TestHost;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using YomiGassen.Contracts;
 using YomiGassen.Core.Game;
@@ -13,11 +14,11 @@ using YomiGassen.Infrastructure;
 namespace YomiGassen.Integration.Tests;
 
 /// <summary>El servidor completo sobre Kestrel, con sockets de verdad y el reloj del juego acelerado.</summary>
-public sealed class GameServer(PostgresFixture postgres) : WebApplicationFactory<Program>, IAsyncLifetime
+public sealed class GameServer(PostgresFixture postgres, string database) : WebApplicationFactory<Program>, IAsyncLifetime
 {
     public const double Speed = 8;
 
-    public string ConnectionString { get; } = postgres.ConnectionString("server");
+    public string ConnectionString { get; } = postgres.ConnectionString(database);
 
     /// <summary>Lecturas de las palabras cargadas, para que los clientes de prueba puedan acertar.</summary>
     public IReadOnlyDictionary<string, string> Readings { get; private set; } = new Dictionary<string, string>();
@@ -27,13 +28,14 @@ public sealed class GameServer(PostgresFixture postgres) : WebApplicationFactory
     public async Task InitializeAsync()
     {
         var kana = "かきくけこさしすせそ";
-        WordRow[] words = [.. Enumerable.Range(0, 30).Select(i => new WordRow
+        WordRow[] words = [.. Enumerable.Range(0, 45).Select(i => new WordRow
         {
             Id = i + 1,
             Surface = $"語{i}",
             Readings = [$"こ{kana[i / 10]}{kana[i % 10]}"],
             MeaningEn = $"word {i}",
-            Level = (short)(i % Word.MaxLevel + 1),
+            // 5 por nivel y 15 más del último, que son las que pide una partida de supervivencia.
+            Level = (short)(i < 30 ? i % Word.MaxLevel + 1 : Word.MaxLevel),
         })];
         await WordImportStore.SyncAsync(ConnectionString, "general", words);
         Readings = words.ToDictionary(w => w.Surface, w => w.Readings[0]);
@@ -53,12 +55,41 @@ public sealed class GameServer(PostgresFixture postgres) : WebApplicationFactory
             services.AddSingleton<TimeProvider>(new ScaledTimeProvider(Speed)));
     }
 
+    public HttpClient CreateApi(GuestSession? guest = null)
+    {
+        var http = new HttpClient { BaseAddress = BaseAddress };
+        if (guest is not null)
+        {
+            http.DefaultRequestHeaders.Authorization = new("Bearer", guest.Token);
+        }
+
+        return http;
+    }
+
     public async Task<GuestSession> NewGuestAsync()
     {
         using var http = new HttpClient { BaseAddress = BaseAddress };
         using var response = await http.PostAsync(HubRoutes.Guests, null);
         response.EnsureSuccessStatusCode();
         return (await response.Content.ReadFromJsonAsync<GuestSession>())!;
+    }
+
+    /// <summary>Espera a que se guarde la partida, que ocurre en segundo plano.</summary>
+    public async Task<MatchRow> WaitForMatchAsync(Guid id)
+    {
+        await using var db = YomiDbContext.Create(ConnectionString);
+        for (var attempt = 0; attempt < 100; attempt++)
+        {
+            if (await db.Matches.AsNoTracking().Include(m => m.Players).Include(m => m.Events)
+                .SingleOrDefaultAsync(m => m.Id == id) is { } match)
+            {
+                return match;
+            }
+
+            await Task.Delay(100);
+        }
+
+        throw new TimeoutException("La partida no se ha guardado.");
     }
 
     public async Task<TestPlayer> ConnectAsync(string name, GuestSession? guest = null)
@@ -92,6 +123,7 @@ public sealed class TestPlayer : IAsyncDisposable
         On<SolveView>(nameof(IGameClient.PlayerSolved));
         On<RoundResult>(nameof(IGameClient.RoundEnded));
         On<GameResult>(nameof(IGameClient.GameEnded));
+        On<string>(nameof(IGameClient.MatchFound));
         _connection.On(nameof(IGameClient.Replaced), () => Add(nameof(IGameClient.Replaced)));
         _connection.On(nameof(IGameClient.RoomClosed), () => Add(nameof(IGameClient.RoomClosed)));
     }
@@ -113,6 +145,13 @@ public sealed class TestPlayer : IAsyncDisposable
         CallAsync<AnswerOutcome>(nameof(IGameHub.SubmitAnswer), round.RoundId, answer);
 
     public Task<RoomError> JoinAsync(string code) => CallAsync<RoomError>(nameof(IGameHub.JoinRoom), code, Name);
+
+    public async Task<string> CreateRoomAsync(RoomSettings settings)
+    {
+        var created = await CallAsync<CreateRoomResult>(nameof(IGameHub.CreateRoom), Name, settings);
+        Assert.Equal(RoomError.None, created.Error);
+        return created.Code!;
+    }
 
     /// <summary>Primer mensaje de ese tipo que cumple la condición, haya llegado ya o no.</summary>
     public async Task<T> WaitForAsync<T>(Func<T, bool>? matches = null)

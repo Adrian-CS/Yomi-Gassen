@@ -2,9 +2,11 @@
 
   <ItemGroup>
     <ProjectReference Include="..\YomiGassen.Core\YomiGassen.Core.csproj" />
+    <ProjectReference Include="..\YomiGassen.Contracts\YomiGassen.Contracts.csproj" />
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.1.100" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>

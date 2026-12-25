@@ -1,0 +1,162 @@
+@page "/perfil"
+@page "/jugador/{Id:guid}"
+@inject IStringLocalizer<Texts> L
+@inject RankingClient Ranking
+@inject GameClient Game
+
+<PageTitle>@(_profile?.Name ?? L["Profile"]) · Yomi Gassen</PageTitle>
+
+@if (_failed)
+{
+    <section class="panel">
+        <p class="error" role="alert">@L["ConnectionLost"]</p>
+        <button @onclick="LoadAsync">@L["Retry"]</button>
+    </section>
+}
+else if (_loading)
+{
+    <p class="center">@L["Loading"]</p>
+}
+else if (_profile is null)
+{
+    <section class="panel center">
+        <p>@L["NoProfile"]</p>
+        <a href="">@L["BackHome"]</a>
+    </section>
+}
+else
+{
+    <h1>@_profile.Name @if (_profile.IsBot) { <small>bot</small> }</h1>
+    <section class="panel">
+        <dl class="tiles">
+            @Tile("RankPoints", _profile.Points?.ToString(CultureInfo.CurrentCulture) ?? "–")
+            @Tile("Position", _profile.Position?.ToString(CultureInfo.CurrentCulture) ?? "–")
+            @Tile("Games", $"{_profile.Matches}")
+            @Tile("Wins", $"{_profile.Wins}")
+            @Tile("BestStreak", $"{_profile.BestStreak}")
+            @Tile("CurrentStreak", $"{_profile.CurrentStreak}")
+        </dl>
+    </section>
+
+    @if (_rating.Length > 1)
+    {
+        <section class="panel">
+            <h2>@L["Evolution"]</h2>
+            <RatingChart Points="_rating" />
+        </section>
+    }
+
+    @if (_missed.Length > 0)
+    {
+        <section class="panel">
+            <h2>@L["MissedWords"]</h2>
+            <ul class="words">
+                @foreach (var word in _missed)
+                {
+                    <li>
+                        <span>
+                            <span lang="ja"><strong>@word.Surface</strong>@string.Join("・", word.Readings)</span>
+                            <small lang="en">@word.MeaningEn</small>
+                        </span>
+                        <small>@L["MissedOf", word.Missed, word.Seen]</small>
+                    </li>
+                }
+            </ul>
+        </section>
+    }
+
+    <section class="panel">
+        <h2>@L["RecentMatches"]</h2>
+        <ul class="matches">
+            @foreach (var match in _matches)
+            {
+                <li @key="match.Id">
+                    <span>
+                        @L[$"Mode_{match.Mode}"] · @match.Rank/@match.Players.Length
+                        <small>@string.Join(", ", match.Players)</small>
+                    </span>
+                    <span>
+                        @if (match.Change is { } change)
+                        {
+                            <span class="@(change >= 0 ? "up" : "down")">@Signed.Format(change)</span>
+                        }
+                        else
+                        {
+                            @L["Points", match.Score]
+                        }
+                        <small>@DateTimeOffset.FromUnixTimeMilliseconds(match.EndedAtMs).ToLocalTime().ToString("g", CultureInfo.CurrentCulture)</small>
+                    </span>
+                </li>
+            }
+        </ul>
+        @if (_hasMore)
+        {
+            <p class="center"><button @onclick="MoreAsync">@L["LoadMore"]</button></p>
+        }
+    </section>
+}
+
+@code {
+    private PlayerProfile? _profile;
+    private RatingPoint[] _rating = [];
+    private MissedWord[] _missed = [];
+    private readonly List<MatchSummary> _matches = [];
+    private bool _hasMore;
+    private bool _loading = true;
+    private bool _failed;
+
+    /// <summary>Sin él, el perfil propio.</summary>
+    [Parameter]
+    public Guid? Id { get; set; }
+
+    protected override Task OnParametersSetAsync() => LoadAsync();
+
+    private RenderFragment Tile(string label, string value) => @<div><dt>@L[label]</dt><dd>@value</dd></div>;
+
+    private async Task LoadAsync()
+    {
+        (_loading, _failed, _profile) = (true, false, null);
+        _matches.Clear();
+        try
+        {
+            await Game.LoadIdentityAsync();
+            var id = Id ?? Game.PlayerId;
+            if (id == Guid.Empty || await Ranking.ProfileAsync(id) is not { } profile)
+            {
+                return;
+            }
+
+            var (rating, missed, matches) = (Ranking.RatingAsync(id), Ranking.MissedAsync(id), Ranking.MatchesAsync(id));
+            await Task.WhenAll(rating, missed, matches);
+            (_rating, _missed, _profile) = (await rating, await missed, profile);
+            Append(await matches);
+        }
+        catch (HttpRequestException)
+        {
+            _failed = true;
+        }
+        finally
+        {
+            _loading = false;
+        }
+    }
+
+    private async Task MoreAsync()
+    {
+        try
+        {
+            Append(await Ranking.MatchesAsync(_profile!.Id, _matches[^1].Id));
+        }
+        catch (HttpRequestException)
+        {
+            _failed = true;
+        }
+    }
+
+    private void Append(MatchSummary[] page)
+    {
+        const int PageSize = 20;
+        _matches.AddRange(page);
+        _hasMore = page.Length == PageSize;
+    }
+}

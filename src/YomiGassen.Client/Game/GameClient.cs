@@ -46,10 +46,19 @@ public sealed class GameClient(HttpClient http, IBrowser browser) : IAsyncDispos
 
     /// <summary>Por qué ha dejado de estar en la última sala, si no fue por decisión propia.</summary>
     public RoomExit Exit { get; private set; }
+    /// <summary>En la cola de la partida rápida.</summary>
+    public bool IsSearching { get; private set; }
+
+    /// <summary>Sala que ha encontrado la partida rápida, hasta que se entra en alguna.</summary>
+    public string? FoundRoom { get; private set; }
+    public string? Token => _guest?.Token;
     public Guid PlayerId => _guest?.PlayerId ?? Guid.Empty;
     public string Name { get; private set; } = "";
 
     public long ServerNowMs => _time.GetUtcNow().ToUnixTimeMilliseconds() + _clockOffsetMs;
+
+    /// <summary>Recupera la identidad guardada, si la hay, sin conectarse ni crear una nueva.</summary>
+    public async Task LoadIdentityAsync() => _guest ??= await LoadGuestAsync();
 
     public async Task LoadNameAsync() => Name = await browser.LoadAsync(NameKey) ?? "";
 
@@ -67,6 +76,25 @@ public sealed class GameClient(HttpClient http, IBrowser browser) : IAsyncDispos
         var error = await Hub.InvokeAsync<RoomError>(nameof(IGameHub.JoinRoom), code, Name);
         _roomCode = error == RoomError.None ? code : null;
         return error;
+    }
+
+    public async Task<RoomError> QuickMatchAsync(string name)
+    {
+        await PrepareAsync(name);
+        var error = await Hub.InvokeAsync<RoomError>(nameof(IGameHub.QuickMatch), Name);
+
+        // El aviso puede llegar antes que esta respuesta.
+        Update(() => IsSearching = error == RoomError.None && FoundRoom is null);
+        return error;
+    }
+
+    public async Task CancelQuickMatchAsync()
+    {
+        Update(() => IsSearching = false);
+        if (Status == ConnectionStatus.Connected)
+        {
+            await Hub.InvokeAsync(nameof(IGameHub.CancelQuickMatch));
+        }
     }
 
     public async Task LeaveRoomAsync()
@@ -107,6 +135,8 @@ public sealed class GameClient(HttpClient http, IBrowser browser) : IAsyncDispos
         Name = name.Trim();
         await browser.SaveAsync(NameKey, Name);
         Exit = RoomExit.None;
+        IsSearching = false;
+        FoundRoom = null;
         if (_connection?.State != HubConnectionState.Connected)
         {
             await ConnectAsync();
@@ -161,6 +191,11 @@ public sealed class GameClient(HttpClient http, IBrowser browser) : IAsyncDispos
         connection.On<SolveView>(nameof(IGameClient.PlayerSolved), m => Update(() => State.Apply(m)));
         connection.On<RoundResult>(nameof(IGameClient.RoundEnded), m => Update(() => State.Apply(m)));
         connection.On<GameResult>(nameof(IGameClient.GameEnded), m => Update(() => State.Apply(m)));
+        connection.On<string>(nameof(IGameClient.MatchFound), code => Update(() =>
+        {
+            IsSearching = false;
+            FoundRoom = code;
+        }));
         connection.On(nameof(IGameClient.RoomClosed), () => LoseRoom(RoomExit.Closed));
         connection.On(nameof(IGameClient.Replaced), () => LoseRoom(RoomExit.Replaced));
 
@@ -180,6 +215,11 @@ public sealed class GameClient(HttpClient http, IBrowser browser) : IAsyncDispos
             && await Hub.InvokeAsync<RoomError>(nameof(IGameHub.JoinRoom), code, Name) != RoomError.None)
         {
             LoseRoom(RoomExit.Closed);
+        }
+
+        if (IsSearching)
+        {
+            await Hub.InvokeAsync<RoomError>(nameof(IGameHub.QuickMatch), Name);
         }
 
         SetStatus(ConnectionStatus.Connected);
@@ -212,6 +252,7 @@ public sealed class GameClient(HttpClient http, IBrowser browser) : IAsyncDispos
     private void LoseRoom(RoomExit reason) => Update(() =>
     {
         _roomCode = null;
+        IsSearching = false;
         Exit = reason;
         State.Clear();
     });
@@ -220,6 +261,11 @@ public sealed class GameClient(HttpClient http, IBrowser browser) : IAsyncDispos
     {
         if (source == _connection)
         {
+            if (status == ConnectionStatus.Disconnected)
+            {
+                IsSearching = false;
+            }
+
             SetStatus(status);
         }
 

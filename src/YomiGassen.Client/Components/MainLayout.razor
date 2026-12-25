@@ -5,6 +5,10 @@
 
 <header class="topbar">
     <a class="brand" href=""><span lang="ja">読み合戦</span> <small>Yomi Gassen</small></a>
+    <nav>
+        <NavLink href="clasificacion">@L["Leaderboard"]</NavLink>
+        <NavLink href="perfil">@L["Profile"]</NavLink>
+    </nav>
     <select aria-label="@L["Language"]" value="@CultureInfo.CurrentUICulture.TwoLetterISOLanguageName" @onchange="ChangeLanguage">
         @foreach (var language in Languages.All)
         {
