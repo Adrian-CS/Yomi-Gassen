@@ -162,6 +162,15 @@ form.join { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--lin
 .chart .tip { position: absolute; top: -8px; padding: 6px 10px; border-radius: 6px; background: var(--paper); color: var(--ink); font-size: .8rem; line-height: 1.3; white-space: nowrap; pointer-events: none; z-index: 1; }
 .chart .tip strong { display: block; font-size: 1rem; }
 
+/* Repetición */
+.replay .karuta { min-height: 190px; }
+.replay .scoreboard li { grid-template-columns: 1fr minmax(0, auto) 4rem; }
+.typed { color: var(--text); margin-right: 8px; overflow-wrap: anywhere; }
+.typed.miss { color: #ffb4a8; margin-right: 0; }
+.controls input { padding: 0; accent-color: var(--gold); }
+.controls .row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.controls .clock { margin-left: auto; color: var(--muted); font-size: .875rem; font-variant-numeric: tabular-nums; }
+
 /* Teclado flick */
 .kb {
   display: grid; grid-template-columns: repeat(5, 1fr); grid-auto-rows: clamp(44px, 7dvh, 60px); gap: 6px;

@@ -62,7 +62,7 @@
   <data name="WaitingRematch" xml:space="preserve"><value>ホストが再戦を始められます。</value></data>
   <data name="LeaveRoom" xml:space="preserve"><value>部屋を出る</value></data>
   <data name="Delete" xml:space="preserve"><value>削除</value></data>
-  <data name="Credits" xml:space="preserve"><value>単語データ: JMdict・KANJIDIC2 ©</value></data>
+  <data name="Credits" xml:space="preserve"><value>単語データ: JMdict・JMnedict・KANJIDIC2 ©</value></data>
   <data name="Error_WrongState" xml:space="preserve"><value>対戦はもう始まっています。</value></data>
   <data name="Error_NotHost" xml:space="preserve"><value>ホストだけが操作できます。</value></data>
   <data name="Error_UnknownPlayer" xml:space="preserve"><value>そのプレイヤーは部屋にいません。</value></data>
@@ -114,4 +114,17 @@
   <data name="MissedWords" xml:space="preserve"><value>苦手な単語</value></data>
   <data name="MissedOf" xml:space="preserve"><value>{1}回中{0}回不正解</value></data>
   <data name="RecentMatches" xml:space="preserve"><value>最近の対戦</value></data>
+  <data name="Category" xml:space="preserve"><value>出題</value></data>
+  <data name="Category_general" xml:space="preserve"><value>一般</value></data>
+  <data name="Category_surname" xml:space="preserve"><value>名字</value></data>
+  <data name="Category_station" xml:space="preserve"><value>駅名</value></data>
+  <data name="Replay" xml:space="preserve"><value>リプレイ</value></data>
+  <data name="WatchReplay" xml:space="preserve"><value>リプレイを見る</value></data>
+  <data name="NoReplay" xml:space="preserve"><value>対戦が保存されていません。終わったばかりなら、数秒後にもう一度お試しください。</value></data>
+  <data name="Play" xml:space="preserve"><value>再生</value></data>
+  <data name="Pause" xml:space="preserve"><value>一時停止</value></data>
+  <data name="Speed" xml:space="preserve"><value>再生速度</value></data>
+  <data name="PreviousRound" xml:space="preserve"><value>前の問題</value></data>
+  <data name="NextRound" xml:space="preserve"><value>次の問題</value></data>
+  <data name="Position_replay" xml:space="preserve"><value>再生位置</value></data>
 </root>

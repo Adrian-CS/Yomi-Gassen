@@ -16,6 +16,16 @@ public sealed record DictionaryEntry(
     int Id, IReadOnlyList<KanjiForm> Kanji, IReadOnlyList<ReadingForm> Readings,
     IReadOnlySet<string> Misc, IReadOnlyList<string> Glosses);
 
+/// <param name="Types">Códigos de JMnedict: surname, station, place, person…</param>
+/// <param name="Translation">Transcripción del nombre.</param>
+public sealed record NameEntry(
+    int Id, IReadOnlyList<string> Kanji, IReadOnlyList<ReadingForm> Readings, IReadOnlySet<string> Types, string? Translation)
+{
+    public IEnumerable<string> ReadingsFor(string surface) => Readings
+        .Where(r => r.RestrictedTo.Count == 0 || r.RestrictedTo.Contains(surface))
+        .Select(r => r.Text);
+}
+
 /// <summary>Lee en streaming los XML de EDRDG, comprimidos con gzip o no.</summary>
 public static class DictionaryReader
 {
@@ -28,11 +38,23 @@ public static class DictionaryReader
                 (int)entry.Element("ent_seq")!,
                 [.. entry.Elements("k_ele").Select(k =>
                     new KanjiForm((string)k.Element("keb")!, Values(k, "ke_inf"), Values(k, "ke_pri")))],
-                [.. entry.Elements("r_ele").Select(r => new ReadingForm(
-                    (string)r.Element("reb")!, Values(r, "re_inf"), Values(r, "re_pri"),
-                    Values(r, "re_restr"), r.Element("re_nokanji") is not null))],
+                Readings(entry),
                 senses.SelectMany(s => Values(s, "misc")).ToHashSet(),
                 [.. senses.Take(1).SelectMany(s => s.Elements("gloss")).Select(g => g.Value)]);
+        }
+    }
+
+    public static IEnumerable<NameEntry> ReadJmnedict(string path)
+    {
+        foreach (var entry in ReadElements(path, "entry"))
+        {
+            var translations = entry.Elements("trans").ToList();
+            yield return new NameEntry(
+                (int)entry.Element("ent_seq")!,
+                [.. entry.Elements("k_ele").Select(k => (string)k.Element("keb")!)],
+                Readings(entry),
+                translations.SelectMany(t => Values(t, "name_type")).ToHashSet(),
+                translations.Select(t => (string?)t.Element("trans_det")).FirstOrDefault());
         }
     }
 
@@ -50,6 +72,11 @@ public static class DictionaryReader
 
         return grades;
     }
+
+    private static List<ReadingForm> Readings(XElement entry) =>
+        [.. entry.Elements("r_ele").Select(r => new ReadingForm(
+            (string)r.Element("reb")!, Values(r, "re_inf"), Values(r, "re_pri"),
+            Values(r, "re_restr"), r.Element("re_nokanji") is not null))];
 
     private static HashSet<string> Values(XElement parent, string name) =>
         parent.Elements(name).Select(e => e.Value).ToHashSet();

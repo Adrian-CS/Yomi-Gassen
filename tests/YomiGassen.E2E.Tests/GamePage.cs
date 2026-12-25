@@ -10,6 +10,7 @@ public sealed class GamePage(IPage page)
     private static readonly Lazy<Dictionary<string, string>> Readings = new(() => File
         .ReadLines(Path.Combine(AppContext.BaseDirectory, "words-sample.jsonl"))
         .Select(line => JsonDocument.Parse(line).RootElement)
+        .Where(word => !word.TryGetProperty("Category", out _)) // solo las generales
         .ToDictionary(
             w => w.GetProperty("Surface").GetString()!,
             w => w.GetProperty("Readings")[0].GetString()!));

@@ -3,6 +3,7 @@ using System.Globalization;
 using System.Resources;
 using YomiGassen.Core.Bots;
 using YomiGassen.Core.Game;
+using YomiGassen.Core.Words;
 
 namespace YomiGassen.Client.Tests;
 
@@ -26,10 +27,11 @@ public class TextsTests
     }
 
     [Fact]
-    public void Every_error_and_difficulty_has_a_text()
+    public void Every_error_difficulty_and_category_has_a_text()
     {
         var keys = Enum.GetValues<RoomError>().Where(e => e != RoomError.None).Select(e => $"Error_{e}")
-            .Concat(Enum.GetValues<BotDifficulty>().Select(d => $"Bot_{d}"));
+            .Concat(Enum.GetValues<BotDifficulty>().Select(d => $"Bot_{d}"))
+            .Concat(WordCategories.All.Select(c => $"Category_{c}"));
         Assert.Empty(keys.Except(Load("").Keys));
     }
 

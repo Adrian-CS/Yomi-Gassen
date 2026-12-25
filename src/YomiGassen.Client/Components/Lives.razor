@@ -1,0 +1,8 @@
+@inject IStringLocalizer<Texts> L
+
+<span class="lives" role="img" aria-label="@L["LivesLeft", Count]">@(new string('♥', Count))<i>@(new string('♥', SurvivalRules.Lives - Count))</i></span>
+
+@code {
+    [Parameter, EditorRequired]
+    public int Count { get; set; }
+}

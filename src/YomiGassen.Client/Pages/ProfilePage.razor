@@ -55,7 +55,7 @@ else
                 {
                     <li>
                         <span>
-                            <span lang="ja"><strong>@word.Surface</strong>@string.Join("・", word.Readings)</span>
+                            <span lang="ja"><strong>@word.Surface</strong>@WordText.Readings(word.Readings)</span>
                             <small lang="en">@word.MeaningEn</small>
                         </span>
                         <small>@L["MissedOf", word.Missed, word.Seen]</small>
@@ -74,6 +74,7 @@ else
                     <span>
                         @L[$"Mode_{match.Mode}"] · @match.Rank/@match.Players.Length
                         <small>@string.Join(", ", match.Players)</small>
+                        <small><a href="repeticion/@match.Id">@L["WatchReplay"]</a></small>
                     </span>
                     <span>
                         @if (match.Change is { } change)

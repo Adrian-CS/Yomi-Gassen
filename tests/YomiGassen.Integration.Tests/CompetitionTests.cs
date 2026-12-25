@@ -72,7 +72,11 @@ public class CompetitionTests(PostgresFixture postgres) : IClassFixture<Postgres
         var code = await ana.CreateRoomAsync(new RoomSettings { Mode = GameMode.Survival, SecondsPerRound = 5 });
         await ben.JoinAsync(code);
         await ben.CallAsync<RoomError>(nameof(IGameHub.SetReady), true);
-        ana.OnRound = r => ana.AnswerAsync(r, _server.Readings[r.Surface]);
+        ana.OnRound = async r =>
+        {
+            await ana.AnswerAsync(r, "<b>漢字</b>"); // no es una lectura: en la repetición no se ve
+            await ana.AnswerAsync(r, _server.Readings[r.Surface]);
+        };
         Assert.Equal(RoomError.None, await ana.CallAsync<RoomError>(nameof(IGameHub.StartGame)));
 
         var result = await ana.WaitForAsync<GameResult>();
@@ -83,5 +87,18 @@ public class CompetitionTests(PostgresFixture postgres) : IClassFixture<Postgres
         var match = await _server.WaitForMatchAsync(result.MatchId);
         Assert.Equal(("survival", null), (match.Mode, match.SeasonId));
         Assert.All(match.Players, p => Assert.Null(p.RatingAfter));
+
+        using var api = _server.CreateApi();
+        var replay = (await api.GetFromJsonAsync<ReplayView>($"{ApiRoutes.Matches}/{result.MatchId}/replay"))!;
+        Assert.Equal(("survival", "general", 3), (replay.Mode, replay.Category, replay.Rounds.Count));
+        Assert.Equal([(ana.Id, 1), (ben.Id, 2)], replay.Players.Select(p => (p.Id, p.Rank)));
+        Assert.All(replay.Rounds, r =>
+        {
+            Assert.Equal([ben.Id], r.Missed);
+            Assert.Equal(["…", _server.Readings[r.Surface]], r.Answers.Select(a => a.Text));
+            Assert.Null(r.Answers[0].Points);
+        });
+        Assert.Equal(result.Standings[0].Score, replay.Rounds.Sum(r => r.Answers.Sum(a => a.Points ?? 0)));
+        Assert.Equal(HttpStatusCode.NotFound, (await api.GetAsync($"{ApiRoutes.Matches}/{Guid.NewGuid()}/replay")).StatusCode);
     }
 }
