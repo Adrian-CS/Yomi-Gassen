@@ -43,5 +43,22 @@ public class PrivateRoomTests(BrowserFixture fixture) : IClassFixture<BrowserFix
         await Expect(host.Page.Locator(".scoreboard .me .lives")).ToHaveAttributeAsync("aria-label", "3 vidas", new() { Timeout = 15_000 });
         await Expect(host.Page.Locator(".scoreboard .me .lives")).ToHaveAttributeAsync("aria-label", "0 vidas", new() { Timeout = 45_000 });
         await Expect(host.Page.GetByText("Resultado final")).ToBeVisibleAsync(new() { Timeout = 15_000 });
+
+        // La partida se guarda en segundo plano: el enlace puede tardar un momento en servir.
+        await host.Page.GetByText("Ver repetición").ClickAsync();
+        var reading = host.Page.Locator(".replay .reading");
+        await Expect(host.Page.Locator(".replay, .panel button").First).ToBeVisibleAsync();
+        if (await host.Page.GetByText("Reintentar").IsVisibleAsync())
+        {
+            await Task.Delay(2000);
+            await host.ClickAsync("Reintentar");
+        }
+
+        await host.ClickAsync("Pausa");
+        await host.Page.GetByLabel("Momento de la partida").PressAsync("End");
+        await Expect(host.Page.Locator(".scoreboard .me .lives")).ToHaveAttributeAsync("aria-label", "0 vidas");
+        await Expect(reading).Not.ToBeEmptyAsync();
+        await host.Page.GetByLabel("Momento de la partida").PressAsync("Home");
+        await Expect(host.Page.Locator(".scoreboard .me .lives")).ToHaveAttributeAsync("aria-label", "3 vidas");
     }
 }

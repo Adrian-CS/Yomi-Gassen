@@ -42,7 +42,7 @@ footer { padding: 16px; text-align: center; color: var(--muted); font-size: .75r
 button, .button, input, select {
   font: inherit; color: inherit; min-height: 44px; border-radius: 8px; border: 1px solid var(--line); background: transparent;
 }
-button, .button { padding: 8px 16px; cursor: pointer; font-weight: 600; text-decoration: none; display: inline-block; }
+button, .button { padding: 8px 16px; white-space: nowrap; cursor: pointer; font-weight: 600; text-decoration: none; display: inline-block; }
 button:hover:not(:disabled) { border-color: var(--muted); }
 button:disabled { opacity: .5; cursor: default; }
 button.primary, a.button.primary { background: var(--seal); border-color: var(--seal); color: #fff; }
@@ -113,6 +113,7 @@ form.join { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--lin
 .standings li { grid-template-columns: 2rem 1fr auto; background: none; border-bottom: 1px solid var(--line); border-radius: 0; padding: 10px 12px; }
 .scoreboard .me, .standings .me { box-shadow: inset 3px 0 var(--gold); }
 .standings { margin-bottom: 20px; }
+.standings small { margin-left: 8px; }
 .score { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
 .gain { color: var(--gold); font-variant-numeric: tabular-nums; }
 .rank { font-weight: 700; color: var(--gold); }
@@ -126,7 +127,7 @@ form.join { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--lin
 @keyframes pulse { 50% { opacity: .5; } }
 
 /* Durante la partida, el menú estorba y un toque sin querer te saca de ella. */
-#app:has(.round, .countdown) .topbar nav { display: none; }
+#app:has(.round:not(.replay), .countdown) .topbar nav { display: none; }
 
 /* Clasificación y perfil */
 .topbar nav { display: flex; gap: 4px; margin-left: auto; }
